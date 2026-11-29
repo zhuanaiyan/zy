@@ -1,0 +1,360 @@
+香港,#genre#
+TVB经典,http://127.0.0.1:58009/live/tvb.ts
+Now新闻,http://127.0.0.1:58009/live/now.ts
+HOY资讯 HD,http://127.0.0.1:58009/live/hoy-hd.ts
+Now直播,http://127.0.0.1:58009/live/now-390.ts
+Now668,http://127.0.0.1:58009/live/now668.ts
+Now财经,http://127.0.0.1:58009/live/now-543.ts
+翡翠台 HD,http://127.0.0.1:58009/live/ch544.ts
+翡翠 PLUS,http://127.0.0.1:58009/live/plus.ts
+ViuTV HD,http://127.0.0.1:58009/live/viutv-hd.ts
+互動新聞 HD,http://127.0.0.1:58009/live/ch547.ts
+明珠台,http://127.0.0.1:58009/live/ch549.ts
+RTHK 32,http://127.0.0.1:58009/live/rthk-32.ts
+TVB 星河,http://127.0.0.1:58009/live/tvb-551.ts
+蓮花衛視,http://127.0.0.1:58009/live/ch556.ts
+星空衛視,http://127.0.0.1:58009/live/ch557.ts
+Channel V,http://127.0.0.1:58009/live/channel-v.ts
+陽光衛視,http://127.0.0.1:58009/live/ch625.ts
+HOY 76 HD,http://127.0.0.1:58009/live/hoy-76-hd.ts
+有线18台,http://127.0.0.1:58009/live/ch10179.ts
+鳳凰香港HD,http://127.0.0.1:58009/live/ch2834150.ts
+VIU6 HD,http://127.0.0.1:58009/live/viu6-hd.ts
+电影,#genre#
+天映電影HD,http://127.0.0.1:58009/live/ch5.ts
+Cinemax HD,http://127.0.0.1:58009/live/cinemax-hd.ts
+靖天映畫 HD,http://127.0.0.1:58009/live/ch225.ts
+壹电影HD,http://127.0.0.1:58009/live/ch231.ts
+AXN HD,http://127.0.0.1:58009/live/axn-hd.ts
+美亚粤语电影 HD,http://127.0.0.1:58009/live/ch305.ts
+HBO HD,http://127.0.0.1:58009/live/hbo-hd.ts
+HBO Hits HD,http://127.0.0.1:58009/live/hbo-hits-hd.ts
+HBO Family HD,http://127.0.0.1:58009/live/hbo-family-hd.ts
+HBO Signature HD,http://127.0.0.1:58009/live/hbo-signature-hd.ts
+Showcase Movie,http://127.0.0.1:58009/live/showcase-movie.ts
+影迷数位电影 HD,http://127.0.0.1:58009/live/ch508.ts
+MCE HD,http://127.0.0.1:58009/live/mce-hd.ts
+Rock Extreme,http://127.0.0.1:58009/live/rock-extreme.ts
+Hits Movie HD,http://127.0.0.1:58009/live/hits-movie-hd.ts
+HITS HD,http://127.0.0.1:58009/live/hits-hd.ts
+美亞電影 HD,http://127.0.0.1:58009/live/ch568.ts
+都市剧场 HD,http://127.0.0.1:58009/live/ch571.ts
+CHC HD,http://127.0.0.1:58009/live/chc-hd.ts
+龍華洋片 HD,http://127.0.0.1:58009/live/ch573.ts
+龍華電影 HD,http://127.0.0.1:58009/live/ch574.ts
+東森電影 HD,http://127.0.0.1:58009/live/ch590.ts
+東森洋片 HD,http://127.0.0.1:58009/live/ch591.ts
+緯來電影 HD,http://127.0.0.1:58009/live/ch605.ts
+AXN台湾 HD,http://127.0.0.1:58009/live/axn-hd-620.ts
+天映電影,http://127.0.0.1:58009/live/ch621.ts
+龍祥電影 HD,http://127.0.0.1:58009/live/ch622.ts
+Warner HD,http://127.0.0.1:58009/live/warner-hd.ts
+好莱坞 HD,http://127.0.0.1:58009/live/ch1741.ts
+AMC HD,http://127.0.0.1:58009/live/amc-hd.ts
+靖天电影 HD,http://127.0.0.1:58009/live/ch10149.ts
+Catchplay HD,http://127.0.0.1:58009/live/catchplay-hd.ts
+Thrill惊悚台,http://127.0.0.1:58009/live/thrill.ts
+CInemaWorld HD,http://127.0.0.1:58009/live/cinemaworld-hd.ts
+CHC家庭 HD,http://127.0.0.1:58009/live/chc-hd-10267.ts
+CHC动作 HD,http://127.0.0.1:58009/live/chc-hd-10268.ts
+采昌 HD,http://127.0.0.1:58009/live/ch2834167.ts
+Kix HD,http://127.0.0.1:58009/live/kix-hd.ts
+日韩,#genre#
+SBS HD,http://127.0.0.1:58009/live/sbs-hd.ts
+KBS 2 HD,http://127.0.0.1:58009/live/kbs-2-hd.ts
+韓國娛樂 HD,http://127.0.0.1:58009/live/ch575.ts
+tvN HD,http://127.0.0.1:58009/live/tvn-hd.ts
+NHK,http://127.0.0.1:58009/live/nhk.ts
+NHK HD,http://127.0.0.1:58009/live/nhk-hd.ts
+NHK 総合 HD,http://127.0.0.1:58009/live/nhk-hd-656.ts
+NHK Eテレ HD,http://127.0.0.1:58009/live/nhk-e-hd.ts
+BS 钓鱼 HD,http://127.0.0.1:58009/live/bs-hd.ts
+KBS HD,http://127.0.0.1:58009/live/kbs-hd.ts
+WOWOWプライム,http://127.0.0.1:58009/live/wowow.ts
+WOWOWライブ,http://127.0.0.1:58009/live/wowow-1011.ts
+WOWOWシネマ,http://127.0.0.1:58009/live/wowow-1012.ts
+MTV日本 HD,http://127.0.0.1:58009/live/mtv-hd-1033.ts
+Music On,http://127.0.0.1:58009/live/music-on.ts
+KBS World,http://127.0.0.1:58009/live/kbs-world.ts
+MBC HD,http://127.0.0.1:58009/live/mbc-hd.ts
+One HD,http://127.0.0.1:58009/live/one-hd.ts
+欧美,#genre#
+Love Nature,http://127.0.0.1:58009/live/love-nature.ts
+Global Trekker HD,http://127.0.0.1:58009/live/global-trekker-hd.ts
+AFC HD,http://127.0.0.1:58009/live/afc-hd.ts
+MTV Live HD,http://127.0.0.1:58009/live/mtv-live-hd.ts
+Aljazeera,http://127.0.0.1:58009/live/aljazeera.ts
+TechStorm HD,http://127.0.0.1:58009/live/techstorm-hd.ts
+Rock Action HD,http://127.0.0.1:58009/live/rock-action-hd.ts
+PET Club HD,http://127.0.0.1:58009/live/pet-club-hd.ts
+Discovery Asia,http://127.0.0.1:58009/live/discovery-asia.ts
+Disovery SC HD,http://127.0.0.1:58009/live/disovery-sc-hd.ts
+EVE HD,http://127.0.0.1:58009/live/eve-hd.ts
+DMAX HD,http://127.0.0.1:58009/live/dmax-hd.ts
+TLC,http://127.0.0.1:58009/live/tlc.ts
+Travel HD,http://127.0.0.1:58009/live/travel-hd.ts
+Food Asia HD,http://127.0.0.1:58009/live/food-asia-hd.ts
+History HD,http://127.0.0.1:58009/live/history-hd.ts
+LUXE HD,http://127.0.0.1:58009/live/luxe-hd.ts
+麦哲伦 HD,http://127.0.0.1:58009/live/ch570.ts
+動物星球,http://127.0.0.1:58009/live/ch628.ts
+Fashion TV,http://127.0.0.1:58009/live/fashion-tv.ts
+DW,http://127.0.0.1:58009/live/ch647.ts
+TV5,http://127.0.0.1:58009/live/tv5.ts
+TVE,http://127.0.0.1:58009/live/tve.ts
+Rai Italia,http://127.0.0.1:58009/live/rai-italia.ts
+Australia,http://127.0.0.1:58009/live/australia.ts
+Lifetime HD,http://127.0.0.1:58009/live/lifetime-hd.ts
+iTV HD,http://127.0.0.1:58009/live/itv-hd.ts
+iTV 2,http://127.0.0.1:58009/live/itv-2.ts
+HGTV HD,http://127.0.0.1:58009/live/hgtv-hd.ts
+Mezzo Live HD,http://127.0.0.1:58009/live/mezzo-live-hd.ts
+iTV 3,http://127.0.0.1:58009/live/itv-3.ts
+iTV 4,http://127.0.0.1:58009/live/itv-4.ts
+Channel 5 HD,http://127.0.0.1:58009/live/channel-5-hd.ts
+Channel 4 HD,http://127.0.0.1:58009/live/channel-4-hd.ts
+犯罪偵查HD,http://127.0.0.1:58009/live/ch2834153.ts
+Discovery,http://127.0.0.1:58009/live/discovery.ts
+INULTRA HD,http://127.0.0.1:58009/live/inultra-hd.ts
+Trace Urban HD,http://127.0.0.1:58009/live/trace-urban-hd.ts
+俄罗斯RTR,http://127.0.0.1:58009/live/rtr.ts
+BBC Cbeeies,http://127.0.0.1:58009/live/bbc-cbeeies.ts
+BBC Earth,http://127.0.0.1:58009/live/bbc-earth.ts
+BBC Lifestyle,http://127.0.0.1:58009/live/bbc-lifestyle.ts
+大陆,#genre#
+第一财经 HD,http://127.0.0.1:58009/live/ch154.ts
+CCTV10 HD,http://127.0.0.1:58009/live/cctv10-hd.ts
+新聞綜合 HD,http://127.0.0.1:58009/live/ch163.ts
+CCTV4 HD,http://127.0.0.1:58009/live/cctv4-hd.ts
+山東卫视HD,http://127.0.0.1:58009/live/ch181.ts
+CCTV3 HD,http://127.0.0.1:58009/live/cctv3-hd.ts
+CCTV13 新闻,http://127.0.0.1:58009/live/cctv13.ts
+CCTV2 HD,http://127.0.0.1:58009/live/cctv2-hd.ts
+天津卫视HD,http://127.0.0.1:58009/live/ch232.ts
+CCTV9 HD,http://127.0.0.1:58009/live/cctv9-hd.ts
+CCTV7 HD,http://127.0.0.1:58009/live/cctv7-hd.ts
+CCTV11 HD,http://127.0.0.1:58009/live/cctv11-hd.ts
+CCTV12 HD,http://127.0.0.1:58009/live/cctv12-hd.ts
+CCTV14 HD,http://127.0.0.1:58009/live/cctv14-hd.ts
+CCTV15 HD,http://127.0.0.1:58009/live/cctv15-hd.ts
+金鹰纪实,http://127.0.0.1:58009/live/ch244.ts
+安徽衛視HD,http://127.0.0.1:58009/live/ch245.ts
+遼寧卫视HD,http://127.0.0.1:58009/live/ch365.ts
+生活時尚 HD,http://127.0.0.1:58009/live/ch366.ts
+湖南衛視HD,http://127.0.0.1:58009/live/ch372.ts
+深圳衛視HD,http://127.0.0.1:58009/live/ch373.ts
+廣東衛視HD,http://127.0.0.1:58009/live/ch374.ts
+上海電視劇HD,http://127.0.0.1:58009/live/ch375.ts
+勁爆體育 HD,http://127.0.0.1:58009/live/ch377.ts
+東方衛視HD,http://127.0.0.1:58009/live/ch378.ts
+浙江衛視HD,http://127.0.0.1:58009/live/ch379.ts
+東方娛樂HD,http://127.0.0.1:58009/live/ch380.ts
+黑龍江衛視HD,http://127.0.0.1:58009/live/ch381.ts
+CCTV5+ HD,http://127.0.0.1:58009/live/cctv5-hd.ts
+CCTV8 HD,http://127.0.0.1:58009/live/cctv8-hd.ts
+CCTV6 HD,http://127.0.0.1:58009/live/cctv6-hd.ts
+乐游 HD,http://127.0.0.1:58009/live/ch386.ts
+CCTV 4K,http://127.0.0.1:58009/live/cctv-4k.ts
+北京衛視HD,http://127.0.0.1:58009/live/ch388.ts
+江蘇衛視HD,http://127.0.0.1:58009/live/ch389.ts
+贵州卫视 HD,http://127.0.0.1:58009/live/ch391.ts
+大湾区卫视,http://127.0.0.1:58009/live/ch403.ts
+珠江台,http://127.0.0.1:58009/live/ch552.ts
+CCTV5 HD,http://127.0.0.1:58009/live/cctv5-hd-710.ts
+CCTV1 HD,http://127.0.0.1:58009/live/cctv1-hd.ts
+CCTV 17 HD,http://127.0.0.1:58009/live/cctv-17-hd.ts
+旅游卫视HD,http://127.0.0.1:58009/live/ch10253.ts
+江西卫视 HD,http://127.0.0.1:58009/live/ch10289.ts
+吉林卫视 HD,http://127.0.0.1:58009/live/ch10290.ts
+河北卫视 HD,http://127.0.0.1:58009/live/ch10291.ts
+体育,#genre#
+五星體育HD,http://127.0.0.1:58009/live/ch157.ts
+風雲足球,http://127.0.0.1:58009/live/ch191.ts
+ESPN HD,http://127.0.0.1:58009/live/espn-hd.ts
+勁爆體育 HD,http://127.0.0.1:58009/live/ch377.ts
+博斯魅力 HD,http://127.0.0.1:58009/live/ch505.ts
+Golf HD,http://127.0.0.1:58009/live/golf-hd.ts
+Euro Sports HD,http://127.0.0.1:58009/live/euro-sports-hd.ts
+ELTA體育1 HD,http://127.0.0.1:58009/live/elta1-hd.ts
+廣東體育 HD,http://127.0.0.1:58009/live/ch553.ts
+DAZN3 HD,http://127.0.0.1:58009/live/dazn3-hd.ts
+博斯無限HD,http://127.0.0.1:58009/live/ch577.ts
+緯來體育HD,http://127.0.0.1:58009/live/ch608.ts
+博斯高球2 HD,http://127.0.0.1:58009/live/2-hd-624.ts
+CCTV5 體育 HD,http://127.0.0.1:58009/live/cctv5-hd-631.ts
+博斯高球HD,http://127.0.0.1:58009/live/ch635.ts
+Skynet HD 1,http://127.0.0.1:58009/live/skynet-hd-1.ts
+Skynet HD 2,http://127.0.0.1:58009/live/skynet-hd-2.ts
+Skynet HD 5,http://127.0.0.1:58009/live/skynet-hd-5.ts
+Skynet HD 6,http://127.0.0.1:58009/live/skynet-hd-6.ts
+J SPORTS 1 HD,http://127.0.0.1:58009/live/j-sports-1-hd.ts
+J SPORTS 2 HD,http://127.0.0.1:58009/live/j-sports-2-hd.ts
+J SPORTS 3 HD,http://127.0.0.1:58009/live/j-sports-3-hd.ts
+J SPORTS 4 HD,http://127.0.0.1:58009/live/j-sports-4-hd.ts
+DAZN1 HD,http://127.0.0.1:58009/live/dazn1-hd.ts
+博斯运动HD,http://127.0.0.1:58009/live/ch10158.ts
+博斯网球 HD,http://127.0.0.1:58009/live/ch10166.ts
+Bein Sports 1 HD,http://127.0.0.1:58009/live/bein-sports-1-hd.ts
+Bein Sports 2 HD,http://127.0.0.1:58009/live/bein-sports-2-hd.ts
+博斯运动2 HD,http://127.0.0.1:58009/live/2-hd-10191.ts
+ELTA體育2 HD,http://127.0.0.1:58009/live/elta2-hd.ts
+DAZN2 HD,http://127.0.0.1:58009/live/dazn2-hd.ts
+ELTA體育3 HD,http://127.0.0.1:58009/live/elta3-hd.ts
+Trace Sport HD,http://127.0.0.1:58009/live/trace-sport-hd.ts
+ELTA體育4 HD,http://127.0.0.1:58009/live/elta4-hd.ts
+台湾,#genre#
+靖洋戲劇 HD,http://127.0.0.1:58009/live/ch223.ts
+霹靂台,http://127.0.0.1:58009/live/ch510.ts
+AsiaTravel HD,http://127.0.0.1:58009/live/asiatravel-hd.ts
+MTV HD,http://127.0.0.1:58009/live/mtv-hd.ts
+臺視HD,http://127.0.0.1:58009/live/ch563.ts
+中視HD,http://127.0.0.1:58009/live/ch564.ts
+民視臺湾 HD,http://127.0.0.1:58009/live/ch565.ts
+公視HD,http://127.0.0.1:58009/live/ch566.ts
+華視HD,http://127.0.0.1:58009/live/ch567.ts
+臺視新闻 HD,http://127.0.0.1:58009/live/ch579.ts
+中視Bravio,http://127.0.0.1:58009/live/bravio.ts
+公視2 HD,http://127.0.0.1:58009/live/2-hd.ts
+民視HD,http://127.0.0.1:58009/live/ch583.ts
+中天綜合HD,http://127.0.0.1:58009/live/ch584.ts
+中天娛樂HD,http://127.0.0.1:58009/live/ch585.ts
+中天新聞HD,http://127.0.0.1:58009/live/ch586.ts
+東森綜合 HD,http://127.0.0.1:58009/live/ch587.ts
+東森戲劇 HD,http://127.0.0.1:58009/live/ch588.ts
+三立臺灣 HD,http://127.0.0.1:58009/live/ch597.ts
+三立都會台 HD,http://127.0.0.1:58009/live/ch598.ts
+壹电视综合,http://127.0.0.1:58009/live/ch599.ts
+八大戲劇 HD,http://127.0.0.1:58009/live/ch601.ts
+八大綜合 HD,http://127.0.0.1:58009/live/ch602.ts
+八大第一台 HD,http://127.0.0.1:58009/live/ch603.ts
+八大娛樂,http://127.0.0.1:58009/live/ch604.ts
+緯來綜合,http://127.0.0.1:58009/live/ch606.ts
+緯來戲劇,http://127.0.0.1:58009/live/ch607.ts
+緯來育樂,http://127.0.0.1:58009/live/ch609.ts
+緯來日本,http://127.0.0.1:58009/live/ch610.ts
+超視 HD,http://127.0.0.1:58009/live/ch611.ts
+囯興衛視,http://127.0.0.1:58009/live/ch612.ts
+JET,http://127.0.0.1:58009/live/jet.ts
+非凡新聞 HD,http://127.0.0.1:58009/live/ch614.ts
+台視綜合台,http://127.0.0.1:58009/live/ch618.ts
+中視经典,http://127.0.0.1:58009/live/ch619.ts
+大愛 HD,http://127.0.0.1:58009/live/ch627.ts
+ELTA HD,http://127.0.0.1:58009/live/elta-hd.ts
+三立戏剧HD,http://127.0.0.1:58009/live/ch10141.ts
+EYE旅游HD,http://127.0.0.1:58009/live/eyehd.ts
+东风卫视HD,http://127.0.0.1:58009/live/ch10153.ts
+爱尔达影剧HD,http://127.0.0.1:58009/live/ch10154.ts
+MOMOTV HD,http://127.0.0.1:58009/live/momotv-hd.ts
+年代Much HD,http://127.0.0.1:58009/live/much-hd.ts
+居家生活频道,http://127.0.0.1:58009/live/ch10190.ts
+三立财经HD,http://127.0.0.1:58009/live/ch10226.ts
+美食星球HD,http://127.0.0.1:58009/live/ch10245.ts
+寰宇HD,http://127.0.0.1:58009/live/ch2834151.ts
+TVBS新闻HD,http://127.0.0.1:58009/live/tvbshd.ts
+ELTV英语学习 HD,http://127.0.0.1:58009/live/eltv-hd.ts
+緯來高清HD,http://127.0.0.1:58009/live/ch2834163.ts
+TVBS歡樂HD,http://127.0.0.1:58009/live/tvbshd-2834169.ts
+新闻,#genre#
+Now新闻,http://127.0.0.1:58009/live/now.ts
+Fox News HD,http://127.0.0.1:58009/live/fox-news-hd.ts
+Euro News HD,http://127.0.0.1:58009/live/euro-news-hd.ts
+HOY资讯 HD,http://127.0.0.1:58009/live/hoy-hd.ts
+Now直播,http://127.0.0.1:58009/live/now-390.ts
+CNN HD,http://127.0.0.1:58009/live/cnn-hd.ts
+BBC HD,http://127.0.0.1:58009/live/bbc-hd.ts
+Sky News HD,http://127.0.0.1:58009/live/sky-news-hd.ts
+Now财经,http://127.0.0.1:58009/live/now-543.ts
+東森新聞HD,http://127.0.0.1:58009/live/ch592.ts
+東森財經 HD,http://127.0.0.1:58009/live/ch593.ts
+三立新聞 HD,http://127.0.0.1:58009/live/ch600.ts
+中視新聞HD,http://127.0.0.1:58009/live/ch615.ts
+民視新聞 HD,http://127.0.0.1:58009/live/ch616.ts
+華視新聞,http://127.0.0.1:58009/live/ch617.ts
+CNBC HD,http://127.0.0.1:58009/live/cnbc-hd.ts
+Blooomberg HD,http://127.0.0.1:58009/live/blooomberg-hd.ts
+France 24,http://127.0.0.1:58009/live/france-24.ts
+Asia News HD,http://127.0.0.1:58009/live/asia-news-hd.ts
+BBC World News,http://127.0.0.1:58009/live/bbc-world-news.ts
+BBC1 HD,http://127.0.0.1:58009/live/bbc1-hd.ts
+BBC2 HD,http://127.0.0.1:58009/live/bbc2-hd.ts
+年代新闻 HD,http://127.0.0.1:58009/live/ch10155.ts
+壹新闻HD,http://127.0.0.1:58009/live/ch10219.ts
+鳳凰衛視HD,http://127.0.0.1:58009/live/ch2834148.ts
+鳳凰資訊HD,http://127.0.0.1:58009/live/ch2834149.ts
+TVBS新闻HD,http://127.0.0.1:58009/live/tvbshd.ts
+TVBS HD,http://127.0.0.1:58009/live/tvbs-hd.ts
+少儿,#genre#
+DreamWork HD,http://127.0.0.1:58009/live/dreamwork-hd.ts
+Momo亲子 HD,http://127.0.0.1:58009/live/momo-hd.ts
+Cartoonito HD,http://127.0.0.1:58009/live/cartoonito-hd.ts
+東森幼幼 HD,http://127.0.0.1:58009/live/ch589.ts
+Animax HD,http://127.0.0.1:58009/live/animax-hd.ts
+CN卡通中文,http://127.0.0.1:58009/live/ch643.ts
+Carton Netork,http://127.0.0.1:58009/live/carton-netork.ts
+Moonbug,http://127.0.0.1:58009/live/moonbug.ts
+Disney,http://127.0.0.1:58009/live/disney.ts
+Nick Asia HD,http://127.0.0.1:58009/live/nick-asia-hd.ts
+Nick Junior,http://127.0.0.1:58009/live/nick-junior.ts
+龙华卡通,http://127.0.0.1:58009/live/ch10241.ts
+金鹰卡通,http://127.0.0.1:58009/live/ch10280.ts
+爱放 HD,http://127.0.0.1:58009/live/ch2834160.ts
+Davinc HD,http://127.0.0.1:58009/live/davinc-hd.ts
+靖洋卡通 HD,http://127.0.0.1:58009/live/ch2834166.ts
+新马菲,#genre#
+TV5 Philippin,http://127.0.0.1:58009/live/tv5-philippin.ts
+Channel 8,http://127.0.0.1:58009/live/channel-8.ts
+Vasantham,http://127.0.0.1:58009/live/vasantham.ts
+Okto,http://127.0.0.1:58009/live/okto.ts
+Suria,http://127.0.0.1:58009/live/suria.ts
+Channel U,http://127.0.0.1:58009/live/channel-u.ts
+Channel 5,http://127.0.0.1:58009/live/channel-5.ts
+News,http://127.0.0.1:58009/live/news.ts
+BNC,http://127.0.0.1:58009/live/bnc.ts
+8 TV,http://127.0.0.1:58009/live/8-tv.ts
+TV3,http://127.0.0.1:58009/live/tv3.ts
+TV1,http://127.0.0.1:58009/live/tv1.ts
+NTN7,http://127.0.0.1:58009/live/ntn7.ts
+TV9,http://127.0.0.1:58009/live/tv9.ts
+GMA-7,http://127.0.0.1:58009/live/gma-7.ts
+欢喜台,http://127.0.0.1:58009/live/ch2834174.ts
+TVB娛樂新聞,http://127.0.0.1:58009/live/tvb-2834185.ts
+Special/ 特别节目,#genre#
+潘多拉玩美 HD,http://127.0.0.1:58009/live/ch2005.ts
+潘多拉粉红 HD,http://127.0.0.1:58009/live/ch2006.ts
+厕所偷拍,http://127.0.0.1:58009/live/ch2007.ts
+黄色直播,http://127.0.0.1:58009/live/ch2009.ts
+Story 6剧情,http://127.0.0.1:58009/live/story-6.ts
+Story 4剧情,http://127.0.0.1:58009/live/story-4.ts
+JStar 极限电影 HD,http://127.0.0.1:58009/live/jstar-hd.ts
+Story 5剧情,http://127.0.0.1:58009/live/story-5.ts
+HOT HD,http://127.0.0.1:58009/live/hot-hd.ts
+Story 7剧情,http://127.0.0.1:58009/live/story-7.ts
+熟女与嫖客,http://127.0.0.1:58009/live/ch2016.ts
+主播与大哥,http://127.0.0.1:58009/live/ch2017.ts
+Story 8剧情,http://127.0.0.1:58009/live/story-8.ts
+Story 1剧情,http://127.0.0.1:58009/live/story-1.ts
+Story 2剧情,http://127.0.0.1:58009/live/story-2.ts
+Story 3剧情,http://127.0.0.1:58009/live/story-3.ts
+Asia HD亚洲无码1,http://127.0.0.1:58009/live/asia-hd1.ts
+Asia HD亚洲无码2,http://127.0.0.1:58009/live/asia-hd2.ts
+Asia HD亚洲无码3,http://127.0.0.1:58009/live/asia-hd3.ts
+Asia HD亚洲无码4,http://127.0.0.1:58009/live/asia-hd4.ts
+Asia HD亚洲无码5,http://127.0.0.1:58009/live/asia-hd5.ts
+European欧美无码4,http://127.0.0.1:58009/live/european4.ts
+Asia HD亚洲无码7,http://127.0.0.1:58009/live/asia-hd7.ts
+Asia HD亚洲无码6,http://127.0.0.1:58009/live/asia-hd6.ts
+European欧美无码1,http://127.0.0.1:58009/live/european1.ts
+European欧美无码2,http://127.0.0.1:58009/live/european2.ts
+European欧美无码3,http://127.0.0.1:58009/live/european3.ts
+香蕉台HD,http://127.0.0.1:58009/live/ch2034.ts
+驚豔成人電影台HD,http://127.0.0.1:58009/live/ch2035.ts
+Hi Play,http://127.0.0.1:58009/live/hi-play.ts
+Happy HD,http://127.0.0.1:58009/live/happy-hd.ts
+彩虹电影 HD,http://127.0.0.1:58009/live/ch2101.ts
+彩虹E台 HD,http://127.0.0.1:58009/live/e-hd.ts
+Sonsee 1松视 HD,http://127.0.0.1:58009/live/sonsee-1-hd.ts
+Sonsee 2松视 HD,http://127.0.0.1:58009/live/sonsee-2-hd.ts
+Sonsee 3松视 HD,http://127.0.0.1:58009/live/sonsee-3-hd.ts
+Sonsee 4松视 HD,http://127.0.0.1:58009/live/sonsee-4-hd.ts
+花花公子,http://127.0.0.1:58009/live/ch2113.ts
+K频道 HD,http://127.0.0.1:58009/live/k-hd.ts
