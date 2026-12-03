@@ -1,0 +1,1971 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="翡翠台(多音轨)" tvg-name="翡翠台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BF%A1%E7%BF%A0%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",翡翠台(多音轨)
+vstc://6000
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",明珠台
+vstc://6001
+#EXTINF:-1 tvg-id="VIU TV(多音轨)" tvg-name="VIU TV(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/VIU%20TV%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",VIU TV(多音轨)
+vstc://6002
+#EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://api.huashijie.tv/vstc-media/logos/RHK%2031.png" group-title="🏵️港澳頻道🏵️",RHK 31
+vstc://6003
+#EXTINF:-1 tvg-id="RHK 32" tvg-name="RHK 32" tvg-logo="https://api.huashijie.tv/vstc-media/logos/RHK%2032.png" group-title="🏵️港澳頻道🏵️",RHK 32
+vstc://6004
+#EXTINF:-1 tvg-id="ViuTV six(多音轨)" tvg-name="ViuTV six(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ViuTV%20six%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",ViuTV six(多音轨)
+vstc://6005
+#EXTINF:-1 tvg-id="TVB PLUS(多音轨)" tvg-name="TVB PLUS(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20PLUS%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB PLUS(多音轨)
+vstc://6006
+#EXTINF:-1 tvg-id="HOY TV76" tvg-name="HOY TV76" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HOY%20TV76.png" group-title="🏵️港澳頻道🏵️",HOY TV76
+vstc://6007
+#EXTINF:-1 tvg-id="HOY TV77(多音轨)" tvg-name="HOY TV77(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HOY%20TV77%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",HOY TV77(多音轨)
+vstc://6008
+#EXTINF:-1 tvg-id="HOY TV78(多音轨)" tvg-name="HOY TV78(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HOY%20TV78%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",HOY TV78(多音轨)
+vstc://6009
+#EXTINF:-1 tvg-id="澳門蓮花HD" tvg-name="澳門蓮花HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1HD.png" group-title="🏵️港澳頻道🏵️",澳門蓮花HD
+vstc://6530
+#EXTINF:-1 tvg-id="澳視澳門HD" tvg-name="澳視澳門HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E8%A6%96%E6%BE%B3%E9%96%80HD.png" group-title="🏵️港澳頻道🏵️",澳視澳門HD
+vstc://6743
+#EXTINF:-1 tvg-id="澳視葡文HD" tvg-name="澳視葡文HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E8%A6%96%E8%91%A1%E6%96%87HD.png" group-title="🏵️港澳頻道🏵️",澳視葡文HD
+vstc://6744
+#EXTINF:-1 tvg-id="澳門體育HD" tvg-name="澳門體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2HD.png" group-title="🏵️港澳頻道🏵️",澳門體育HD
+vstc://6326
+#EXTINF:-1 tvg-id="澳門資訊HD" tvg-name="澳門資訊HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E8%B3%87%E8%A8%8AHD.png" group-title="🏵️港澳頻道🏵️",澳門資訊HD
+vstc://6745
+#EXTINF:-1 tvg-id="澳門綜藝HD" tvg-name="澳門綜藝HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E7%B6%9C%E8%97%9DHD.png" group-title="🏵️港澳頻道🏵️",澳門綜藝HD
+vstc://6746
+#EXTINF:-1 tvg-id="澳門-Macau" tvg-name="澳門-Macau" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80-Macau.png" group-title="🏵️港澳頻道🏵️",澳門-Macau
+vstc://6747
+#EXTINF:-1 tvg-id="翡翠台(澳洲時區)" tvg-name="翡翠台(澳洲時區)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BF%A1%E7%BF%A0%E5%8F%B0%28%E6%BE%B3%E6%B4%B2%E6%99%82%E5%8D%80%29.png" group-title="🏵️港澳頻道🏵️",翡翠台(澳洲時區)
+vstc://6399
+#EXTINF:-1 tvg-id="翡翠台(英國時區)" tvg-name="翡翠台(英國時區)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BF%A1%E7%BF%A0%E5%8F%B0%28%E8%8B%B1%E5%9C%8B%E6%99%82%E5%8D%80%29.png" group-title="🏵️港澳頻道🏵️",翡翠台(英國時區)
+vstc://6400
+#EXTINF:-1 tvg-id="TVB 生活台(多音轨)" tvg-name="TVB 生活台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E7%94%9F%E6%B4%BB%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 生活台(多音轨)
+vstc://6397
+#EXTINF:-1 tvg-id="TVB 功夫台(多音轨)" tvg-name="TVB 功夫台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E5%8A%9F%E5%A4%AB%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 功夫台(多音轨)
+vstc://6394
+#EXTINF:-1 tvg-id="TVB 星河台(多音轨)" tvg-name="TVB 星河台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E6%98%9F%E6%B2%B3%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 星河台(多音轨)
+vstc://6379
+#EXTINF:-1 tvg-id="TVB 18 台" tvg-name="TVB 18 台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%2018%20%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 18 台
+vstc://6378
+#EXTINF:-1 tvg-id="有線 18 台" tvg-name="有線 18 台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9C%89%E7%B7%9A%2018%20%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",有線 18 台
+vstc://6396
+#EXTINF:-1 tvg-id="TVB 88 台(多音轨)" tvg-name="TVB 88 台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%2088%20%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 88 台(多音轨)
+vstc://6398
+#EXTINF:-1 tvg-id="Popc" tvg-name="Popc" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Popc.png" group-title="🏵️港澳頻道🏵️",Popc
+vstc://6010
+#EXTINF:-1 tvg-id="無線新聞台(多音轨)" tvg-name="無線新聞台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%84%A1%E7%B7%9A%E6%96%B0%E8%81%9E%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",無線新聞台(多音轨)
+vstc://6011
+#EXTINF:-1 tvg-id="NOW 新聞台(多音轨)" tvg-name="NOW 新聞台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E6%96%B0%E8%81%9E%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW 新聞台(多音轨)
+vstc://6012
+#EXTINF:-1 tvg-id="NOW 直播台(多音轨)" tvg-name="NOW 直播台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E7%9B%B4%E6%92%AD%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW 直播台(多音轨)
+vstc://6013
+#EXTINF:-1 tvg-id="NOW 財經台(多音轨)" tvg-name="NOW 財經台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E8%B2%A1%E7%B6%93%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW 財經台(多音轨)
+vstc://6014
+#EXTINF:-1 tvg-id="Now 爆谷台(多音轨)" tvg-name="Now 爆谷台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20%E7%88%86%E8%B0%B7%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now 爆谷台(多音轨)
+vstc://6015
+#EXTINF:-1 tvg-id="Now 星影台(多音轨)" tvg-name="Now 星影台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20%E6%98%9F%E5%BD%B1%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now 星影台(多音轨)
+vstc://6016
+#EXTINF:-1 tvg-id="Now 華劇台(多音轨)" tvg-name="Now 華劇台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20%E8%8F%AF%E5%8A%87%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now 華劇台(多音轨)
+vstc://6293
+#EXTINF:-1 tvg-id="MOVIE MOVIE(多音轨)" tvg-name="MOVIE MOVIE(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOVIE%20MOVIE%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",MOVIE MOVIE(多音轨)
+vstc://6713
+#EXTINF:-1 tvg-id="Now Golf 2(多音轨)" tvg-name="Now Golf 2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Golf%202%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now Golf 2(多音轨)
+vstc://6742
+#EXTINF:-1 tvg-id="Now Golf 3(多音轨)" tvg-name="Now Golf 3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Golf%203%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now Golf 3(多音轨)
+vstc://6595
+#EXTINF:-1 tvg-id="NOW  Prime(多音轨)" tvg-name="NOW  Prime(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%20Prime%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW  Prime(多音轨)
+vstc://6017
+#EXTINF:-1 tvg-id="NOW 英超 621(多音轨)" tvg-name="NOW 英超 621(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E8%8B%B1%E8%B6%85%20621%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW 英超 621(多音轨)
+vstc://6018
+#EXTINF:-1 tvg-id="NOW  NBA 641(test)" tvg-name="NOW  NBA 641(test)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%20NBA%20641%28test%29.png" group-title="🏵️港澳頻道🏵️",NOW  NBA 641(test)
+vstc://6529
+#EXTINF:-1 tvg-id="NOW sports 1(多音轨)" tvg-name="NOW sports 1(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%201%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 1(多音轨)
+vstc://6522
+#EXTINF:-1 tvg-id="NOW sports 2(多音轨)" tvg-name="NOW sports 2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%202%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 2(多音轨)
+vstc://6523
+#EXTINF:-1 tvg-id="NOW sports 3(多音轨)" tvg-name="NOW sports 3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%203%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 3(多音轨)
+vstc://6524
+#EXTINF:-1 tvg-id="NOW sports 4(多音轨)" tvg-name="NOW sports 4(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%204%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 4(多音轨)
+vstc://6525
+#EXTINF:-1 tvg-id="NOW sports 5(多音轨)" tvg-name="NOW sports 5(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%205%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 5(多音轨)
+vstc://6526
+#EXTINF:-1 tvg-id="NOW sports 6(多音轨)" tvg-name="NOW sports 6(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%206%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 6(多音轨)
+vstc://6527
+#EXTINF:-1 tvg-id="NOW sports 7(多音轨)" tvg-name="NOW sports 7(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%207%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",NOW sports 7(多音轨)
+vstc://6528
+#EXTINF:-1 tvg-id="Now Sports Plus(多音轨)" tvg-name="Now Sports Plus(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Sports%20Plus%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",Now Sports Plus(多音轨)
+vstc://6418
+#EXTINF:-1 tvg-id="千禧經典台" tvg-name="千禧經典台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%83%E7%A6%A7%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",千禧經典台
+vstc://6019
+#EXTINF:-1 tvg-id="TVB 兒童台(多音轨)" tvg-name="TVB 兒童台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E5%85%92%E7%AB%A5%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 兒童台(多音轨)
+vstc://6020
+#EXTINF:-1 tvg-id="黃金華語劇(多音轨)" tvg-name="黃金華語劇(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BB%83%E9%87%91%E8%8F%AF%E8%AA%9E%E5%8A%87%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",黃金華語劇(多音轨)
+vstc://6021
+#EXTINF:-1 tvg-id="TVB 華語劇(多音轨)" tvg-name="TVB 華語劇(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E8%8F%AF%E8%AA%9E%E5%8A%87%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 華語劇(多音轨)
+vstc://6022
+#EXTINF:-1 tvg-id="TVB 戲曲台(多音轨)" tvg-name="TVB 戲曲台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E6%88%B2%E6%9B%B2%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 戲曲台(多音轨)
+vstc://6023
+#EXTINF:-1 tvg-id="TVB 亞洲劇(多音轨)" tvg-name="TVB 亞洲劇(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E4%BA%9E%E6%B4%B2%E5%8A%87%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",TVB 亞洲劇(多音轨)
+vstc://6024
+#EXTINF:-1 tvg-id="TVB 粵語台" tvg-name="TVB 粵語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E7%B2%B5%E8%AA%9E%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 粵語台
+vstc://6025
+#EXTINF:-1 tvg-id="TVB    EYT" tvg-name="TVB    EYT" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%20%20%20EYT.png" group-title="🏵️港澳頻道🏵️",TVB    EYT
+vstc://6656
+#EXTINF:-1 tvg-id="TVB 獎門人" tvg-name="TVB 獎門人" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E7%8D%8E%E9%96%80%E4%BA%BA.png" group-title="🏵️港澳頻道🏵️",TVB 獎門人
+vstc://6655
+#EXTINF:-1 tvg-id="TVB 識食台" tvg-name="TVB 識食台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E8%AD%98%E9%A3%9F%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 識食台
+vstc://6657
+#EXTINF:-1 tvg-id="TVB 識嘆台" tvg-name="TVB 識嘆台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E8%AD%98%E5%98%86%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 識嘆台
+vstc://6658
+#EXTINF:-1 tvg-id="TVB 音樂台" tvg-name="TVB 音樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E9%9F%B3%E6%A8%82%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 音樂台
+vstc://6659
+#EXTINF:-1 tvg-id="TVB 金曲台" tvg-name="TVB 金曲台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E9%87%91%E6%9B%B2%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 金曲台
+vstc://6660
+#EXTINF:-1 tvg-id="TVB 煲劇台" tvg-name="TVB 煲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E7%85%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 煲劇台
+vstc://6661
+#EXTINF:-1 tvg-id="TVB 劇場台" tvg-name="TVB 劇場台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E5%8A%87%E5%A0%B4%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 劇場台
+vstc://6662
+#EXTINF:-1 tvg-id="TVB 話當年" tvg-name="TVB 話當年" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E8%A9%B1%E7%95%B6%E5%B9%B4.png" group-title="🏵️港澳頻道🏵️",TVB 話當年
+vstc://6663
+#EXTINF:-1 tvg-id="TVB 體育台" tvg-name="TVB 體育台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",TVB 體育台
+vstc://6664
+#EXTINF:-1 tvg-id="黃金翡翠台" tvg-name="黃金翡翠台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BB%83%E9%87%91%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",黃金翡翠台
+vstc://6026
+#EXTINF:-1 tvg-id="鳳凰中文台" tvg-name="鳳凰中文台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",鳳凰中文台
+vstc://6027
+#EXTINF:-1 tvg-id="鳳凰香港台" tvg-name="鳳凰香港台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",鳳凰香港台
+vstc://6028
+#EXTINF:-1 tvg-id="鳳凰資訊台" tvg-name="鳳凰資訊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="🏵️港澳頻道🏵️",鳳凰資訊台
+vstc://6029
+#EXTINF:-1 tvg-id="TVB娛樂新聞" tvg-name="TVB娛樂新聞" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E.png" group-title="🏵️港澳頻道🏵️",TVB娛樂新聞
+vstc://6030
+#EXTINF:-1 tvg-id="美亞電影台(多音轨)" tvg-name="美亞電影台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",美亞電影台(多音轨)
+vstc://6031
+#EXTINF:-1 tvg-id="天映經典頻道(多音轨)" tvg-name="天映經典頻道(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E7%B6%93%E5%85%B8%E9%A0%BB%E9%81%93%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️港澳頻道🏵️",天映經典頻道(多音轨)
+vstc://6032
+#EXTINF:-1 tvg-id="台視" tvg-name="台視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",台視
+vstc://6033
+#EXTINF:-1 tvg-id="中視" tvg-name="中視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",中視
+vstc://6034
+#EXTINF:-1 tvg-id="民視" tvg-name="民視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",民視
+vstc://6035
+#EXTINF:-1 tvg-id="華視" tvg-name="華視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",華視
+vstc://6036
+#EXTINF:-1 tvg-id="公視" tvg-name="公視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AC%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",公視
+vstc://6037
+#EXTINF:-1 tvg-id="公視2" tvg-name="公視2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AC%E8%A6%962.png" group-title="🏵️台灣頻道🏵️",公視2
+vstc://6038
+#EXTINF:-1 tvg-id="公視戲劇台" tvg-name="公視戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AC%E8%A6%96%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",公視戲劇台
+vstc://6039
+#EXTINF:-1 tvg-id="民視第壹台" tvg-name="民視第壹台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E7%AC%AC%E5%A3%B9%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",民視第壹台
+vstc://6040
+#EXTINF:-1 tvg-id="民視台灣台" tvg-name="民視台灣台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",民視台灣台
+vstc://6041
+#EXTINF:-1 tvg-id="民視影劇台" tvg-name="民視影劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",民視影劇台
+vstc://6042
+#EXTINF:-1 tvg-id="民視綜藝台" tvg-name="民視綜藝台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",民視綜藝台
+vstc://6043
+#EXTINF:-1 tvg-id="龍華戲劇台" tvg-name="龍華戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華戲劇台
+vstc://6044
+#EXTINF:-1 tvg-id="龍華影劇台" tvg-name="龍華影劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華影劇台
+vstc://6045
+#EXTINF:-1 tvg-id="龍華偶像台" tvg-name="龍華偶像台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E5%81%B6%E5%83%8F%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華偶像台
+vstc://6046
+#EXTINF:-1 tvg-id="龍華日韓台" tvg-name="龍華日韓台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E6%97%A5%E9%9F%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華日韓台
+vstc://6047
+#EXTINF:-1 tvg-id="龍華經典台" tvg-name="龍華經典台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華經典台
+vstc://6048
+#EXTINF:-1 tvg-id="龍華卡通台" tvg-name="龍華卡通台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華卡通台
+vstc://6049
+#EXTINF:-1 tvg-id="MOMO親子台" tvg-name="MOMO親子台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOMO%E8%A6%AA%E5%AD%90%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",MOMO親子台
+vstc://6050
+#EXTINF:-1 tvg-id="MOMO綜合台" tvg-name="MOMO綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOMO%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",MOMO綜合台
+vstc://6051
+#EXTINF:-1 tvg-id="緯來綜合台" tvg-name="緯來綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來綜合台
+vstc://6052
+#EXTINF:-1 tvg-id="緯來戲劇台" tvg-name="緯來戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來戲劇台
+vstc://6053
+#EXTINF:-1 tvg-id="緯來育樂台" tvg-name="緯來育樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E8%82%B2%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來育樂台
+vstc://6054
+#EXTINF:-1 tvg-id="緯來日本台" tvg-name="緯來日本台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來日本台
+vstc://6055
+#EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來體育台
+vstc://6056
+#EXTINF:-1 tvg-id="緯來精采台" tvg-name="緯來精采台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E7%B2%BE%E9%87%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來精采台
+vstc://6711
+#EXTINF:-1 tvg-id="三立台灣台" tvg-name="三立台灣台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",三立台灣台
+vstc://6057
+#EXTINF:-1 tvg-id="三立戲劇台" tvg-name="三立戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",三立戲劇台
+vstc://6058
+#EXTINF:-1 tvg-id="三立綜合台" tvg-name="三立綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",三立綜合台
+vstc://6059
+#EXTINF:-1 tvg-id="三立都會台" tvg-name="三立都會台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E9%83%BD%E6%9C%83%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",三立都會台
+vstc://6060
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS.png" group-title="🏵️台灣頻道🏵️",TVBS
+vstc://6210
+#EXTINF:-1 tvg-id="TVBS-N HD" tvg-name="TVBS-N HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS-N%20HD.png" group-title="🏵️台灣頻道🏵️",TVBS-N HD
+vstc://6213
+#EXTINF:-1 tvg-id="TVBS asia" tvg-name="TVBS asia" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS%20asia.png" group-title="🏵️台灣頻道🏵️",TVBS asia
+vstc://6395
+#EXTINF:-1 tvg-id="TVBS精采台" tvg-name="TVBS精采台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS%E7%B2%BE%E9%87%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",TVBS精采台
+vstc://6061
+#EXTINF:-1 tvg-id="TVBS-G  HD" tvg-name="TVBS-G  HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS-G%20%20HD.png" group-title="🏵️台灣頻道🏵️",TVBS-G  HD
+vstc://6062
+#EXTINF:-1 tvg-id="ELTA影居台" tvg-name="ELTA影居台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E5%BD%B1%E5%B1%85%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA影居台
+vstc://6063
+#EXTINF:-1 tvg-id="ELTA綜合台" tvg-name="ELTA綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA綜合台
+vstc://6064
+#EXTINF:-1 tvg-id="ELTA日韓台" tvg-name="ELTA日韓台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E6%97%A5%E9%9F%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA日韓台
+vstc://6066
+#EXTINF:-1 tvg-id="EYE 旅遊台" tvg-name="EYE 旅遊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/EYE%20%E6%97%85%E9%81%8A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",EYE 旅遊台
+vstc://6065
+#EXTINF:-1 tvg-id="EYE 戲劇台" tvg-name="EYE 戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/EYE%20%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",EYE 戲劇台
+vstc://6233
+#EXTINF:-1 tvg-id="八大第壹台" tvg-name="八大第壹台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E7%AC%AC%E5%A3%B9%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大第壹台
+vstc://6067
+#EXTINF:-1 tvg-id="八大綜合台" tvg-name="八大綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大綜合台
+vstc://6068
+#EXTINF:-1 tvg-id="八大戲劇台" tvg-name="八大戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大戲劇台
+vstc://6069
+#EXTINF:-1 tvg-id="八大娛樂台" tvg-name="八大娛樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大娛樂台
+vstc://6070
+#EXTINF:-1 tvg-id="八大精彩台" tvg-name="八大精彩台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大精彩台
+vstc://6071
+#EXTINF:-1 tvg-id="八大綜藝台" tvg-name="八大綜藝台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AB%E5%A4%A7%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",八大綜藝台
+vstc://6072
+#EXTINF:-1 tvg-id="采昌影劇台" tvg-name="采昌影劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%87%E6%98%8C%E5%BD%B1%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",采昌影劇台
+vstc://6073
+#EXTINF:-1 tvg-id="華藝綜合台" tvg-name="華藝綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%97%9D%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",華藝綜合台
+vstc://6074
+#EXTINF:-1 tvg-id="靖天日本台" tvg-name="靖天日本台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天日本台
+vstc://6075
+#EXTINF:-1 tvg-id="靖天戲劇台" tvg-name="靖天戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天戲劇台
+vstc://6076
+#EXTINF:-1 tvg-id="靖天國際台" tvg-name="靖天國際台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E5%9C%8B%E9%9A%9B%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天國際台
+vstc://6077
+#EXTINF:-1 tvg-id="靖天歡樂台" tvg-name="靖天歡樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E6%AD%A1%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天歡樂台
+vstc://6078
+#EXTINF:-1 tvg-id="靖天綜合台" tvg-name="靖天綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天綜合台
+vstc://6079
+#EXTINF:-1 tvg-id="靖天資訊台" tvg-name="靖天資訊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天資訊台
+vstc://6080
+#EXTINF:-1 tvg-id="靖天育樂台" tvg-name="靖天育樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E8%82%B2%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天育樂台
+vstc://6081
+#EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天卡通台
+vstc://6082
+#EXTINF:-1 tvg-id="靖洋戲劇台" tvg-name="靖洋戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E6%B4%8B%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖洋戲劇台
+vstc://6083
+#EXTINF:-1 tvg-id="靖洋卡通台" tvg-name="靖洋卡通台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E6%B4%8B%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖洋卡通台
+vstc://6084
+#EXTINF:-1 tvg-id="中視菁采台" tvg-name="中視菁采台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E8%A6%96%E8%8F%81%E9%87%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中視菁采台
+vstc://6085
+#EXTINF:-1 tvg-id="中視經典台" tvg-name="中視經典台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E8%A6%96%E7%B6%93%E5%85%B8%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中視經典台
+vstc://6086
+#EXTINF:-1 tvg-id="台灣戲劇台" tvg-name="台灣戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E7%81%A3%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",台灣戲劇台
+vstc://6087
+#EXTINF:-1 tvg-id="中天綜合台" tvg-name="中天綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中天綜合台
+vstc://6088
+#EXTINF:-1 tvg-id="中天娛樂台" tvg-name="中天娛樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中天娛樂台
+vstc://6089
+#EXTINF:-1 tvg-id="東森戲劇台" tvg-name="東森戲劇台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E6%88%B2%E5%8A%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森戲劇台
+vstc://6090
+#EXTINF:-1 tvg-id="東森綜合台" tvg-name="東森綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森綜合台
+vstc://6091
+#EXTINF:-1 tvg-id="東森超視台" tvg-name="東森超視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E8%B6%85%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森超視台
+vstc://6092
+#EXTINF:-1 tvg-id="東森幼幼台" tvg-name="東森幼幼台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E5%B9%BC%E5%B9%BC%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森幼幼台
+vstc://6093
+#EXTINF:-1 tvg-id="美食星球台" tvg-name="美食星球台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",美食星球台
+vstc://6094
+#EXTINF:-1 tvg-id="亞洲旅遊台" tvg-name="亞洲旅遊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%9E%E6%B4%B2%E6%97%85%E9%81%8A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",亞洲旅遊台
+vstc://6095
+#EXTINF:-1 tvg-id="亞洲美食台" tvg-name="亞洲美食台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%9E%E6%B4%B2%E7%BE%8E%E9%A3%9F%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",亞洲美食台
+vstc://6096
+#EXTINF:-1 tvg-id="高點綜合台" tvg-name="高點綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%AB%98%E9%BB%9E%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",高點綜合台
+vstc://6097
+#EXTINF:-1 tvg-id="台視綜合台" tvg-name="台視綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",台視綜合台
+vstc://6098
+#EXTINF:-1 tvg-id="韓國娛樂台" tvg-name="韓國娛樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9F%93%E5%9C%8B%E5%A8%9B%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",韓國娛樂台
+vstc://6706
+#EXTINF:-1 tvg-id="JET 綜合台" tvg-name="JET 綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/JET%20%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",JET 綜合台
+vstc://6099
+#EXTINF:-1 tvg-id="國興衛視台" tvg-name="國興衛視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9C%8B%E8%88%88%E8%A1%9B%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",國興衛視台
+vstc://6100
+#EXTINF:-1 tvg-id="非凡商業台" tvg-name="非凡商業台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%9E%E5%87%A1%E5%95%86%E6%A5%AD%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",非凡商業台
+vstc://6101
+#EXTINF:-1 tvg-id="第一商業台" tvg-name="第一商業台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E5%95%86%E6%A5%AD%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",第一商業台
+vstc://6102
+#EXTINF:-1 tvg-id="年代MUCH台" tvg-name="年代MUCH台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B9%B4%E4%BB%A3MUCH%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",年代MUCH台
+vstc://6103
+#EXTINF:-1 tvg-id="東風衛視台" tvg-name="東風衛視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E9%A2%A8%E8%A1%9B%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東風衛視台
+vstc://6104
+#EXTINF:-1 tvg-id="霹靂台灣台" tvg-name="霹靂台灣台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9C%B9%E9%9D%82%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",霹靂台灣台
+vstc://6105
+#EXTINF:-1 tvg-id="客家電視台" tvg-name="客家電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AE%A2%E5%AE%B6%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",客家電視台
+vstc://6106
+#EXTINF:-1 tvg-id="金光布袋戲" tvg-name="金光布袋戲" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E5%85%89%E5%B8%83%E8%A2%8B%E6%88%B2.png" group-title="🏵️台灣頻道🏵️",金光布袋戲
+vstc://6107
+#EXTINF:-1 tvg-id="國會頻道1台" tvg-name="國會頻道1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%931%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",國會頻道1台
+vstc://6108
+#EXTINF:-1 tvg-id="國會頻道2台" tvg-name="國會頻道2台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%932%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",國會頻道2台
+vstc://6109
+#EXTINF:-1 tvg-id="原住民電視台" tvg-name="原住民電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",原住民電視台
+vstc://6110
+#EXTINF:-1 tvg-id="豬哥亮歌廳秀" tvg-name="豬哥亮歌廳秀" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%B1%AC%E5%93%A5%E4%BA%AE%E6%AD%8C%E5%BB%B3%E7%A7%80.png" group-title="🏵️台灣頻道🏵️",豬哥亮歌廳秀
+vstc://6111
+#EXTINF:-1 tvg-id="空中英語教室" tvg-name="空中英語教室" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%A9%BA%E4%B8%AD%E8%8B%B1%E8%AA%9E%E6%95%99%E5%AE%A4.png" group-title="🏵️台灣頻道🏵️",空中英語教室
+vstc://6112
+#EXTINF:-1 tvg-id="麥卡貝綜藝台" tvg-name="麥卡貝綜藝台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BA%A5%E5%8D%A1%E8%B2%9D%E7%B6%9C%E8%97%9D%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",麥卡貝綜藝台
+vstc://6614
+#EXTINF:-1 tvg-id="ETtoday綜合台" tvg-name="ETtoday綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ETtoday%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ETtoday綜合台
+vstc://6433
+#EXTINF:-1 tvg-id="ELTV生活英語台" tvg-name="ELTV生活英語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTV%E7%94%9F%E6%B4%BB%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTV生活英語台
+vstc://6113
+#EXTINF:-1 tvg-id="LiveABC互動英語頻道" tvg-name="LiveABC互動英語頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/LiveABC%E4%BA%92%E5%8B%95%E8%8B%B1%E8%AA%9E%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",LiveABC互動英語頻道
+vstc://6115
+#EXTINF:-1 tvg-id="CN卡通" tvg-name="CN卡通" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CN%E5%8D%A1%E9%80%9A.png" group-title="🏵️台灣頻道🏵️",CN卡通
+vstc://6116
+#EXTINF:-1 tvg-id="Animax" tvg-name="Animax" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Animax.png" group-title="🏵️台灣頻道🏵️",Animax
+vstc://6117
+#EXTINF:-1 tvg-id="Nicke Jr(多音轨)" tvg-name="Nicke Jr(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Nicke%20Jr%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",Nicke Jr(多音轨)
+vstc://6118
+#EXTINF:-1 tvg-id="曼迪日本台" tvg-name="曼迪日本台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9B%BC%E8%BF%AA%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",曼迪日本台
+vstc://6586
+#EXTINF:-1 tvg-id="Nickelodeon(多音轨)" tvg-name="Nickelodeon(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Nickelodeon%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",Nickelodeon(多音轨)
+vstc://6119
+#EXTINF:-1 tvg-id="BBCcbeebies(多音轨)" tvg-name="BBCcbeebies(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBCcbeebies%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",BBCcbeebies(多音轨)
+vstc://6120
+#EXTINF:-1 tvg-id="CARTOONITO(多音轨)" tvg-name="CARTOONITO(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CARTOONITO%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",CARTOONITO(多音轨)
+vstc://6121
+#EXTINF:-1 tvg-id="Dreamworks(多音轨)" tvg-name="Dreamworks(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Dreamworks%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",Dreamworks(多音轨)
+vstc://6122
+#EXTINF:-1 tvg-id="人間衛視" tvg-name="人間衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%BA%E9%96%93%E8%A1%9B%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",人間衛視
+vstc://6123
+#EXTINF:-1 tvg-id="大愛一台" tvg-name="大愛一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E6%84%9B%E4%B8%80%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",大愛一台
+vstc://6124
+#EXTINF:-1 tvg-id="大愛二台" tvg-name="大愛二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E6%84%9B%E4%BA%8C%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",大愛二台
+vstc://6125
+#EXTINF:-1 tvg-id="華藏衛視" tvg-name="華藏衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%97%8F%E8%A1%9B%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",華藏衛視
+vstc://6126
+#EXTINF:-1 tvg-id="好消息1台" tvg-name="好消息1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E6%B6%88%E6%81%AF1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",好消息1台
+vstc://6127
+#EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E6%B6%88%E6%81%AF2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",好消息2台
+vstc://6128
+#EXTINF:-1 tvg-id="唯心電視台" tvg-name="唯心電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%94%AF%E5%BF%83%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",唯心電視台
+vstc://6424
+#EXTINF:-1 tvg-id="無上師電視" tvg-name="無上師電視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%84%A1%E4%B8%8A%E5%B8%AB%E9%9B%BB%E8%A6%96.png" group-title="🏵️台灣頻道🏵️",無上師電視
+vstc://6425
+#EXTINF:-1 tvg-id="生命電視台" tvg-name="生命電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%94%9F%E5%91%BD%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",生命電視台
+vstc://6129
+#EXTINF:-1 tvg-id="佛衛慈悲台" tvg-name="佛衛慈悲台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BD%9B%E8%A1%9B%E6%85%88%E6%82%B2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",佛衛慈悲台
+vstc://6130
+#EXTINF:-1 tvg-id="古典音樂台" tvg-name="古典音樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%A4%E5%85%B8%E9%9F%B3%E6%A8%82%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",古典音樂台
+vstc://6131
+#EXTINF:-1 tvg-id="電影原聲台CMusic" tvg-name="電影原聲台CMusic" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9B%BB%E5%BD%B1%E5%8E%9F%E8%81%B2%E5%8F%B0CMusic.png" group-title="🏵️台灣頻道🏵️",電影原聲台CMusic
+vstc://6132
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-name="Mezzo Live HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Mezzo%20Live%20HD.png" group-title="🏵️台灣頻道🏵️",Mezzo Live HD
+vstc://6134
+#EXTINF:-1 tvg-id="FashionBox" tvg-name="FashionBox" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FashionBox.png" group-title="🏵️台灣頻道🏵️",FashionBox
+vstc://6135
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Z.png" group-title="🏵️台灣頻道🏵️",Z
+vstc://6136
+#EXTINF:-1 tvg-id="時尚運動X" tvg-name="時尚運動X" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%99%82%E5%B0%9A%E9%81%8B%E5%8B%95X.png" group-title="🏵️台灣頻道🏵️",時尚運動X
+vstc://6138
+#EXTINF:-1 tvg-id="智林體育台" tvg-name="智林體育台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%99%BA%E6%9E%97%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",智林體育台
+vstc://6139
+#EXTINF:-1 tvg-id="博斯魅力台" tvg-name="博斯魅力台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AD%85%E5%8A%9B%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯魅力台
+vstc://6140
+#EXTINF:-1 tvg-id="博斯網球台" tvg-name="博斯網球台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%B6%B2%E7%90%83%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯網球台
+vstc://6141
+#EXTINF:-1 tvg-id="EURO SPORTS" tvg-name="EURO SPORTS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/EURO%20SPORTS.png" group-title="🏵️台灣頻道🏵️",EURO SPORTS
+vstc://6144
+#EXTINF:-1 tvg-id="TRACE Urban" tvg-name="TRACE Urban" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TRACE%20Urban.png" group-title="🏵️台灣頻道🏵️",TRACE Urban
+vstc://6145
+#EXTINF:-1 tvg-id="Hami體育1台" tvg-name="Hami體育1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Hami%E9%AB%94%E8%82%B21%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",Hami體育1台
+vstc://6325
+#EXTINF:-1 tvg-id="ELTA寵物運動" tvg-name="ELTA寵物運動" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E5%AF%B5%E7%89%A9%E9%81%8B%E5%8B%95.png" group-title="🏵️台灣頻道🏵️",ELTA寵物運動
+vstc://6650
+#EXTINF:-1 tvg-id="ELTA體育MAX1台" tvg-name="ELTA體育MAX1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX1台
+vstc://6634
+#EXTINF:-1 tvg-id="ELTA體育MAX2台" tvg-name="ELTA體育MAX2台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX2台
+vstc://6635
+#EXTINF:-1 tvg-id="ELTA體育MAX3台" tvg-name="ELTA體育MAX3台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX3%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX3台
+vstc://6636
+#EXTINF:-1 tvg-id="ELTA體育MAX4台" tvg-name="ELTA體育MAX4台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX4%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX4台
+vstc://6638
+#EXTINF:-1 tvg-id="ELTA體育MAX5台" tvg-name="ELTA體育MAX5台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX5%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX5台
+vstc://6639
+#EXTINF:-1 tvg-id="ELTA體育MAX6台" tvg-name="ELTA體育MAX6台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX6%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX6台
+vstc://6640
+#EXTINF:-1 tvg-id="ELTA體育MAX7台" tvg-name="ELTA體育MAX7台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX7%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX7台
+vstc://6641
+#EXTINF:-1 tvg-id="ELTA體育MAX8台" tvg-name="ELTA體育MAX8台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX8%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",ELTA體育MAX8台
+vstc://6649
+#EXTINF:-1 tvg-id="ELTA體育台1(多音轨)" tvg-name="ELTA體育台1(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B01%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",ELTA體育台1(多音轨)
+vstc://6146
+#EXTINF:-1 tvg-id="ELTA體育台2(多音轨)" tvg-name="ELTA體育台2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B02%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",ELTA體育台2(多音轨)
+vstc://6147
+#EXTINF:-1 tvg-id="ELTA體育台3(多音轨)" tvg-name="ELTA體育台3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B03%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",ELTA體育台3(多音轨)
+vstc://6148
+#EXTINF:-1 tvg-id="ELTA體育台4(多音轨)" tvg-name="ELTA體育台4(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B04%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",ELTA體育台4(多音轨)
+vstc://6149
+#EXTINF:-1 tvg-id="博斯高球一台" tvg-name="博斯高球一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%B8%80%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯高球一台
+vstc://6142
+#EXTINF:-1 tvg-id="博斯高球二台" tvg-name="博斯高球二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%BA%8C%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯高球二台
+vstc://6143
+#EXTINF:-1 tvg-id="博斯無限一台" tvg-name="博斯無限一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%B8%80%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯無限一台
+vstc://6150
+#EXTINF:-1 tvg-id="博斯無限二台" tvg-name="博斯無限二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%BA%8C%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯無限二台
+vstc://6151
+#EXTINF:-1 tvg-id="博斯運動一台" tvg-name="博斯運動一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯運動一台
+vstc://6152
+#EXTINF:-1 tvg-id="博斯運動二台" tvg-name="博斯運動二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%BA%8C%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",博斯運動二台
+vstc://6153
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%201.png" group-title="🏵️台灣頻道🏵️",DAZN 1
+vstc://6154
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%202.png" group-title="🏵️台灣頻道🏵️",DAZN 2
+vstc://6155
+#EXTINF:-1 tvg-id="DAZN 3" tvg-name="DAZN 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%203.png" group-title="🏵️台灣頻道🏵️",DAZN 3
+vstc://6710
+#EXTINF:-1 tvg-id="Ginx TV電競頻道(多音轨)" tvg-name="Ginx TV電競頻道(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Ginx%20TV%E9%9B%BB%E7%AB%B6%E9%A0%BB%E9%81%93%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️台灣頻道🏵️",Ginx TV電競頻道(多音轨)
+vstc://6156
+#EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-name="TRACE Sport Stars" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TRACE%20Sport%20Stars.png" group-title="🏵️台灣頻道🏵️",TRACE Sport Stars
+vstc://6157
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/AXN.png" group-title="🏵️台灣頻道🏵️",AXN
+vstc://6158
+#EXTINF:-1 tvg-id="壹電影" tvg-name="壹電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A3%B9%E9%9B%BB%E5%BD%B1.png" group-title="🏵️台灣頻道🏵️",壹電影
+vstc://6159
+#EXTINF:-1 tvg-id="HBO  HD" tvg-name="HBO  HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%20%20HD.png" group-title="🏵️台灣頻道🏵️",HBO  HD
+vstc://6160
+#EXTINF:-1 tvg-id="HBO原創" tvg-name="HBO原創" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%8E%9F%E5%89%B5.png" group-title="🏵️台灣頻道🏵️",HBO原創
+vstc://6161
+#EXTINF:-1 tvg-id="HBO強檔" tvg-name="HBO強檔" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%BC%B7%E6%AA%94.png" group-title="🏵️台灣頻道🏵️",HBO強檔
+vstc://6162
+#EXTINF:-1 tvg-id="HBO家庭" tvg-name="HBO家庭" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%AE%B6%E5%BA%AD.png" group-title="🏵️台灣頻道🏵️",HBO家庭
+vstc://6163
+#EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CINEMAX.png" group-title="🏵️台灣頻道🏵️",CINEMAX
+vstc://6164
+#EXTINF:-1 tvg-id="數位電影台" tvg-name="數位電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%95%B8%E4%BD%8D%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",數位電影台
+vstc://6165
+#EXTINF:-1 tvg-id="靖天電影台" tvg-name="靖天電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天電影台
+vstc://6166
+#EXTINF:-1 tvg-id="靖天映畫台" tvg-name="靖天映畫台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",靖天映畫台
+vstc://6167
+#EXTINF:-1 tvg-id="緯來電影台" tvg-name="緯來電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",緯來電影台
+vstc://6169
+#EXTINF:-1 tvg-id="東森洋片台" tvg-name="東森洋片台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森洋片台
+vstc://6170
+#EXTINF:-1 tvg-id="東森電影台" tvg-name="東森電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森電影台
+vstc://6171
+#EXTINF:-1 tvg-id="龍華洋片台" tvg-name="龍華洋片台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華洋片台
+vstc://6172
+#EXTINF:-1 tvg-id="龍華電影台" tvg-name="龍華電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍華電影台
+vstc://6173
+#EXTINF:-1 tvg-id="龍祥電影台" tvg-name="龍祥電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E7%A5%A5%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",龍祥電影台
+vstc://6174
+#EXTINF:-1 tvg-id="美亞電影台" tvg-name="美亞電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",美亞電影台
+vstc://6175
+#EXTINF:-1 tvg-id="amc最愛電影" tvg-name="amc最愛電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/amc%E6%9C%80%E6%84%9B%E9%9B%BB%E5%BD%B1.png" group-title="🏵️台灣頻道🏵️",amc最愛電影
+vstc://6176
+#EXTINF:-1 tvg-id="KIX動作電影" tvg-name="KIX動作電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KIX%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="🏵️台灣頻道🏵️",KIX動作電影
+vstc://6177
+#EXTINF:-1 tvg-id="好萊塢電影台" tvg-name="好萊塢電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E8%90%8A%E5%A1%A2%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",好萊塢電影台
+vstc://6178
+#EXTINF:-1 tvg-id="華納電視頻道" tvg-name="華納電視頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E7%B4%8D%E9%9B%BB%E8%A6%96%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",華納電視頻道
+vstc://6179
+#EXTINF:-1 tvg-id="CinemaWorld" tvg-name="CinemaWorld" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CinemaWorld.png" group-title="🏵️台灣頻道🏵️",CinemaWorld
+vstc://6496
+#EXTINF:-1 tvg-id="CATCHPLAY電影台" tvg-name="CATCHPLAY電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CATCHPLAY%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",CATCHPLAY電影台
+vstc://6180
+#EXTINF:-1 tvg-id="Thrill驚慄電影台" tvg-name="Thrill驚慄電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Thrill%E9%A9%9A%E6%85%84%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",Thrill驚慄電影台
+vstc://6181
+#EXTINF:-1 tvg-id="Tvn" tvg-name="Tvn" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Tvn.png" group-title="🏵️台灣頻道🏵️",Tvn
+vstc://6182
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TLC.png" group-title="🏵️台灣頻道🏵️",TLC
+vstc://6183
+#EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HGTV.png" group-title="🏵️台灣頻道🏵️",HGTV
+vstc://6184
+#EXTINF:-1 tvg-id="INULTRA" tvg-name="INULTRA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/INULTRA.png" group-title="🏵️台灣頻道🏵️",INULTRA
+vstc://6185
+#EXTINF:-1 tvg-id="探索頻道" tvg-name="探索頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",探索頻道
+vstc://6186
+#EXTINF:-1 tvg-id="動物星球" tvg-name="動物星球" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8B%95%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="🏵️台灣頻道🏵️",動物星球
+vstc://6187
+#EXTINF:-1 tvg-id="歷史頻道" tvg-name="歷史頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%AD%B7%E5%8F%B2%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",歷史頻道
+vstc://6188
+#EXTINF:-1 tvg-id="幸福空間" tvg-name="幸福空間" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B9%B8%E7%A6%8F%E7%A9%BA%E9%96%93.png" group-title="🏵️台灣頻道🏵️",幸福空間
+vstc://6189
+#EXTINF:-1 tvg-id="Ci罪案偵緝" tvg-name="Ci罪案偵緝" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Ci%E7%BD%AA%E6%A1%88%E5%81%B5%E7%B7%9D.png" group-title="🏵️台灣頻道🏵️",Ci罪案偵緝
+vstc://6190
+#EXTINF:-1 tvg-id="達文西頻道" tvg-name="達文西頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%81%94%E6%96%87%E8%A5%BF%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",達文西頻道
+vstc://6191
+#EXTINF:-1 tvg-id="麥哲倫頻道" tvg-name="麥哲倫頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BA%A5%E5%93%B2%E5%80%AB%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",麥哲倫頻道
+vstc://6491
+#EXTINF:-1 tvg-id="數位紀實台" tvg-name="數位紀實台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%95%B8%E4%BD%8D%E7%B4%80%E5%AF%A6%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",數位紀實台
+vstc://6597
+#EXTINF:-1 tvg-id="Smart知識台" tvg-name="Smart知識台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Smart%E7%9F%A5%E8%AD%98%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",Smart知識台
+vstc://6192
+#EXTINF:-1 tvg-id="探索頻道ASIA" tvg-name="探索頻道ASIA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93ASIA.png" group-title="🏵️台灣頻道🏵️",探索頻道ASIA
+vstc://6193
+#EXTINF:-1 tvg-id="探索科學頻道" tvg-name="探索科學頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E7%A7%91%E5%AD%B8%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",探索科學頻道
+vstc://6194
+#EXTINF:-1 tvg-id="探索家庭健康" tvg-name="探索家庭健康" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E5%AE%B6%E5%BA%AD%E5%81%A5%E5%BA%B7.png" group-title="🏵️台灣頻道🏵️",探索家庭健康
+vstc://6195
+#EXTINF:-1 tvg-id="探索動力頻道" tvg-name="探索動力頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E5%8B%95%E5%8A%9B%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",探索動力頻道
+vstc://6196
+#EXTINF:-1 tvg-id="CNEX紀實頻道" tvg-name="CNEX紀實頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="🏵️台灣頻道🏵️",CNEX紀實頻道
+vstc://6197
+#EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Lifetime.png" group-title="🏵️台灣頻道🏵️",Lifetime
+vstc://6198
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC%20Earth.png" group-title="🏵️台灣頻道🏵️",BBC Earth
+vstc://6199
+#EXTINF:-1 tvg-id="ROCK Action" tvg-name="ROCK Action" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20Action.png" group-title="🏵️台灣頻道🏵️",ROCK Action
+vstc://6200
+#EXTINF:-1 tvg-id="LOVE NATURE" tvg-name="LOVE NATURE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/LOVE%20NATURE.png" group-title="🏵️台灣頻道🏵️",LOVE NATURE
+vstc://6201
+#EXTINF:-1 tvg-id="PET CLUB TV" tvg-name="PET CLUB TV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/PET%20CLUB%20TV.png" group-title="🏵️台灣頻道🏵️",PET CLUB TV
+vstc://6202
+#EXTINF:-1 tvg-id="ROCK X Stream" tvg-name="ROCK X Stream" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20X%20Stream.png" group-title="🏵️台灣頻道🏵️",ROCK X Stream
+vstc://6203
+#EXTINF:-1 tvg-id="Travel Channel" tvg-name="Travel Channel" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Travel%20Channel.png" group-title="🏵️台灣頻道🏵️",Travel Channel
+vstc://6204
+#EXTINF:-1 tvg-id="Global Trekker" tvg-name="Global Trekker" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Global%20Trekker.png" group-title="🏵️台灣頻道🏵️",Global Trekker
+vstc://6593
+#EXTINF:-1 tvg-id="BBC Lifestyle HD" tvg-name="BBC Lifestyle HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC%20Lifestyle%20HD.png" group-title="🏵️台灣頻道🏵️",BBC Lifestyle HD
+vstc://6206
+#EXTINF:-1 tvg-id="ROCK Entertainment" tvg-name="ROCK Entertainment" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20Entertainment.png" group-title="🏵️台灣頻道🏵️",ROCK Entertainment
+vstc://6207
+#EXTINF:-1 tvg-id="DW" tvg-name="DW" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DW.png" group-title="🏵️台灣頻道🏵️",DW
+vstc://6321
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNN.png" group-title="🏵️台灣頻道🏵️",CNN
+vstc://6208
+#EXTINF:-1 tvg-id="BBC" tvg-name="BBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC.png" group-title="🏵️台灣頻道🏵️",BBC
+vstc://6209
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS.png" group-title="🏵️台灣頻道🏵️",TVBS
+vstc://6210
+#EXTINF:-1 tvg-id="FOX news" tvg-name="FOX news" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FOX%20news.png" group-title="🏵️台灣頻道🏵️",FOX news
+vstc://6137
+#EXTINF:-1 tvg-id="ABC News" tvg-name="ABC News" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ABC%20News.png" group-title="🏵️台灣頻道🏵️",ABC News
+vstc://6320
+#EXTINF:-1 tvg-id="SKY NEWS" tvg-name="SKY NEWS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SKY%20NEWS.png" group-title="🏵️台灣頻道🏵️",SKY NEWS
+vstc://6211
+#EXTINF:-1 tvg-id="TV5Monde" tvg-name="TV5Monde" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV5Monde.png" group-title="🏵️台灣頻道🏵️",TV5Monde
+vstc://6330
+#EXTINF:-1 tvg-id="Euronews" tvg-name="Euronews" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Euronews.png" group-title="🏵️台灣頻道🏵️",Euronews
+vstc://6318
+#EXTINF:-1 tvg-id="FRANCE 24" tvg-name="FRANCE 24" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FRANCE%2024.png" group-title="🏵️台灣頻道🏵️",FRANCE 24
+vstc://6212
+#EXTINF:-1 tvg-id="TVBS-N HD" tvg-name="TVBS-N HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS-N%20HD.png" group-title="🏵️台灣頻道🏵️",TVBS-N HD
+vstc://6213
+#EXTINF:-1 tvg-id="鏡新聞频道" tvg-name="鏡新聞频道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%8F%A1%E6%96%B0%E8%81%9E%E9%A2%91%E9%81%93.png" group-title="🏵️台灣頻道🏵️",鏡新聞频道
+vstc://6331
+#EXTINF:-1 tvg-id="公視新聞台" tvg-name="公視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AC%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",公視新聞台
+vstc://6327
+#EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中天新聞台
+vstc://6214
+#EXTINF:-1 tvg-id="中天新聞二" tvg-name="中天新聞二" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E4%BA%8C.png" group-title="🏵️台灣頻道🏵️",中天新聞二
+vstc://6317
+#EXTINF:-1 tvg-id="非凡新聞台" tvg-name="非凡新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",非凡新聞台
+vstc://6215
+#EXTINF:-1 tvg-id="東森新聞台" tvg-name="東森新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森新聞台
+vstc://6216
+#EXTINF:-1 tvg-id="民視新聞台" tvg-name="民視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",民視新聞台
+vstc://6217
+#EXTINF:-1 tvg-id="年代新聞台" tvg-name="年代新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",年代新聞台
+vstc://6218
+#EXTINF:-1 tvg-id="三立新聞台" tvg-name="三立新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",三立新聞台
+vstc://6219
+#EXTINF:-1 tvg-id="三立 iNEWS" tvg-name="三立 iNEWS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%20iNEWS.png" group-title="🏵️台灣頻道🏵️",三立 iNEWS
+vstc://6220
+#EXTINF:-1 tvg-id="壹電視新聞" tvg-name="壹電視新聞" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A3%B9%E9%9B%BB%E8%A6%96%E6%96%B0%E8%81%9E.png" group-title="🏵️台灣頻道🏵️",壹電視新聞
+vstc://6221
+#EXTINF:-1 tvg-id="台視新聞台" tvg-name="台視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",台視新聞台
+vstc://6222
+#EXTINF:-1 tvg-id="台視財經台" tvg-name="台視財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",台視財經台
+vstc://6223
+#EXTINF:-1 tvg-id="華視新聞台" tvg-name="華視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",華視新聞台
+vstc://6224
+#EXTINF:-1 tvg-id="中視新聞台" tvg-name="中視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中視新聞台
+vstc://6225
+#EXTINF:-1 tvg-id="中天亞洲台" tvg-name="中天亞洲台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E4%BA%9E%E6%B4%B2%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",中天亞洲台
+vstc://6226
+#EXTINF:-1 tvg-id="東森財經台" tvg-name="東森財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",東森財經台
+vstc://6227
+#EXTINF:-1 tvg-id="寰宇財經台" tvg-name="寰宇財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",寰宇財經台
+vstc://6228
+#EXTINF:-1 tvg-id="寰宇新聞台" tvg-name="寰宇新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",寰宇新聞台
+vstc://6229
+#EXTINF:-1 tvg-id="彭博財經台" tvg-name="彭博財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BD%AD%E5%8D%9A%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",彭博財經台
+vstc://6230
+#EXTINF:-1 tvg-id="今日俄羅斯" tvg-name="今日俄羅斯" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BB%8A%E6%97%A5%E4%BF%84%E7%BE%85%E6%96%AF.png" group-title="🏵️台灣頻道🏵️",今日俄羅斯
+vstc://6231
+#EXTINF:-1 tvg-id="半島新聞台" tvg-name="半島新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%8A%E5%B3%B6%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",半島新聞台
+vstc://6232
+#EXTINF:-1 tvg-id="阿裏郎電視台" tvg-name="阿裏郎電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%98%BF%E8%A3%8F%E9%83%8E%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",阿裏郎電視台
+vstc://6234
+#EXTINF:-1 tvg-id="NHK新聞資訊台" tvg-name="NHK新聞資訊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NHK%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",NHK新聞資訊台
+vstc://6235
+#EXTINF:-1 tvg-id="寰宇新聞台灣台" tvg-name="寰宇新聞台灣台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="🏵️台灣頻道🏵️",寰宇新聞台灣台
+vstc://6236
+#EXTINF:-1 tvg-id="CCTV-1 HD" tvg-name="CCTV-1 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-1%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-1 HD
+vstc://6237
+#EXTINF:-1 tvg-id="CCTV-2 HD" tvg-name="CCTV-2 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-2%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-2 HD
+vstc://6238
+#EXTINF:-1 tvg-id="CCTV-3 HD" tvg-name="CCTV-3 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-3%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-3 HD
+vstc://6239
+#EXTINF:-1 tvg-id="CCTV-4 HD" tvg-name="CCTV-4 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-4%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-4 HD
+vstc://6240
+#EXTINF:-1 tvg-id="CCTV-5 HD" tvg-name="CCTV-5 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-5%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-5 HD
+vstc://6241
+#EXTINF:-1 tvg-id="CCTV-6 HD" tvg-name="CCTV-6 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-6%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-6 HD
+vstc://6242
+#EXTINF:-1 tvg-id="CCTV-7 HD" tvg-name="CCTV-7 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-7%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-7 HD
+vstc://6243
+#EXTINF:-1 tvg-id="CCTV-8 HD" tvg-name="CCTV-8 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-8%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-8 HD
+vstc://6244
+#EXTINF:-1 tvg-id="CCTV-9 HD" tvg-name="CCTV-9 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-9%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-9 HD
+vstc://6245
+#EXTINF:-1 tvg-id="CCTV-10 HD" tvg-name="CCTV-10 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-10%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-10 HD
+vstc://6246
+#EXTINF:-1 tvg-id="CCTV-11 HD" tvg-name="CCTV-11 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-11%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-11 HD
+vstc://6247
+#EXTINF:-1 tvg-id="CCTV-12 HD" tvg-name="CCTV-12 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-12%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-12 HD
+vstc://6248
+#EXTINF:-1 tvg-id="CCTV-13 HD" tvg-name="CCTV-13 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-13%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-13 HD
+vstc://6249
+#EXTINF:-1 tvg-id="CCTV-14 HD" tvg-name="CCTV-14 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-14%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-14 HD
+vstc://6250
+#EXTINF:-1 tvg-id="CCTV-15 HD" tvg-name="CCTV-15 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-15%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-15 HD
+vstc://6251
+#EXTINF:-1 tvg-id="CCTV-16 HD" tvg-name="CCTV-16 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-16%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-16 HD
+vstc://6252
+#EXTINF:-1 tvg-id="CCTV-17 HD" tvg-name="CCTV-17 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-17%20HD.png" group-title="🏵️大陸頻道🏵️",CCTV-17 HD
+vstc://6253
+#EXTINF:-1 tvg-id="CCTV-5+HD" tvg-name="CCTV-5+HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-5%2BHD.png" group-title="🏵️大陸頻道🏵️",CCTV-5+HD
+vstc://6254
+#EXTINF:-1 tvg-id="CCTV英語台" tvg-name="CCTV英語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="🏵️大陸頻道🏵️",CCTV英語台
+vstc://6255
+#EXTINF:-1 tvg-id="CCTV法語台" tvg-name="CCTV法語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E6%B3%95%E8%AA%9E%E5%8F%B0.png" group-title="🏵️大陸頻道🏵️",CCTV法語台
+vstc://6256
+#EXTINF:-1 tvg-id="CCTV俄語台" tvg-name="CCTV俄語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E4%BF%84%E8%AA%9E%E5%8F%B0.png" group-title="🏵️大陸頻道🏵️",CCTV俄語台
+vstc://6257
+#EXTINF:-1 tvg-id="CCTV記錄台" tvg-name="CCTV記錄台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E8%A8%98%E9%8C%84%E5%8F%B0.png" group-title="🏵️大陸頻道🏵️",CCTV記錄台
+vstc://6258
+#EXTINF:-1 tvg-id="CCTV阿拉伯" tvg-name="CCTV阿拉伯" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E9%98%BF%E6%8B%89%E4%BC%AF.png" group-title="🏵️大陸頻道🏵️",CCTV阿拉伯
+vstc://6259
+#EXTINF:-1 tvg-id="湖北衛視HD" tvg-name="湖北衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8C%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",湖北衛視HD
+vstc://6260
+#EXTINF:-1 tvg-id="天津衛視HD" tvg-name="天津衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%B4%A5%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",天津衛視HD
+vstc://6261
+#EXTINF:-1 tvg-id="湖南衛視HD" tvg-name="湖南衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",湖南衛視HD
+vstc://6262
+#EXTINF:-1 tvg-id="浙江衛視HD" tvg-name="浙江衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B5%99%E6%B1%9F%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",浙江衛視HD
+vstc://6263
+#EXTINF:-1 tvg-id="深圳衛視HD" tvg-name="深圳衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B7%B1%E5%9C%B3%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",深圳衛視HD
+vstc://6264
+#EXTINF:-1 tvg-id="東方衛視HD" tvg-name="東方衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%96%B9%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",東方衛視HD
+vstc://6265
+#EXTINF:-1 tvg-id="廣東衛視HD" tvg-name="廣東衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",廣東衛視HD
+vstc://6266
+#EXTINF:-1 tvg-id="北京衛視HD" tvg-name="北京衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",北京衛視HD
+vstc://6267
+#EXTINF:-1 tvg-id="江蘇衛視HD" tvg-name="江蘇衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B1%9F%E8%98%87%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",江蘇衛視HD
+vstc://6268
+#EXTINF:-1 tvg-id="山東衛視HD" tvg-name="山東衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B1%B1%E6%9D%B1%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",山東衛視HD
+vstc://6269
+#EXTINF:-1 tvg-id="廣西衛視HD" tvg-name="廣西衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",廣西衛視HD
+vstc://6270
+#EXTINF:-1 tvg-id="重慶衛視HD" tvg-name="重慶衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%8D%E6%85%B6%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",重慶衛視HD
+vstc://6271
+#EXTINF:-1 tvg-id="四川衛視HD" tvg-name="四川衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9B%9B%E5%B7%9D%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",四川衛視HD
+vstc://6272
+#EXTINF:-1 tvg-id="東南衛視HD" tvg-name="東南衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",東南衛視HD
+vstc://6273
+#EXTINF:-1 tvg-id="青海衛視HD" tvg-name="青海衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%92%E6%B5%B7%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",青海衛視HD
+vstc://6274
+#EXTINF:-1 tvg-id="雲南衛視HD" tvg-name="雲南衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9B%B2%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",雲南衛視HD
+vstc://6275
+#EXTINF:-1 tvg-id="貴州衛視HD" tvg-name="貴州衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%B2%B4%E5%B7%9E%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",貴州衛視HD
+vstc://6276
+#EXTINF:-1 tvg-id="寧夏衛視HD" tvg-name="寧夏衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%A7%E5%A4%8F%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",寧夏衛視HD
+vstc://6277
+#EXTINF:-1 tvg-id="安徽衛視HD" tvg-name="安徽衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AE%89%E5%BE%BD%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",安徽衛視HD
+vstc://6278
+#EXTINF:-1 tvg-id="河南衛視HD" tvg-name="河南衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B2%B3%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",河南衛視HD
+vstc://6279
+#EXTINF:-1 tvg-id="陜西衛視HD" tvg-name="陜西衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%99%9C%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",陜西衛視HD
+vstc://6280
+#EXTINF:-1 tvg-id="西藏衛視HD" tvg-name="西藏衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%A5%BF%E8%97%8F%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",西藏衛視HD
+vstc://6281
+#EXTINF:-1 tvg-id="山西衛視HD" tvg-name="山西衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B1%B1%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",山西衛視HD
+vstc://6282
+#EXTINF:-1 tvg-id="新疆衛視HD" tvg-name="新疆衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%96%B0%E7%96%86%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",新疆衛視HD
+vstc://6283
+#EXTINF:-1 tvg-id="海南衛視HD" tvg-name="海南衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B5%B7%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",海南衛視HD
+vstc://6284
+#EXTINF:-1 tvg-id="江西衛視HD" tvg-name="江西衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B1%9F%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",江西衛視HD
+vstc://6285
+#EXTINF:-1 tvg-id="甘肅衛視HD" tvg-name="甘肅衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%94%98%E8%82%85%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",甘肅衛視HD
+vstc://6286
+#EXTINF:-1 tvg-id="河北衛視HD" tvg-name="河北衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B2%B3%E5%8C%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",河北衛視HD
+vstc://6287
+#EXTINF:-1 tvg-id="遼寧衛視HD" tvg-name="遼寧衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%81%BC%E5%AF%A7%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",遼寧衛視HD
+vstc://6288
+#EXTINF:-1 tvg-id="吉林衛視HD" tvg-name="吉林衛視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%90%89%E6%9E%97%E8%A1%9B%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",吉林衛視HD
+vstc://6289
+#EXTINF:-1 tvg-id="黑龍江衛視" tvg-name="黑龍江衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BB%91%E9%BE%8D%E6%B1%9F%E8%A1%9B%E8%A6%96.png" group-title="🏵️大陸頻道🏵️",黑龍江衛視
+vstc://6290
+#EXTINF:-1 tvg-id="內蒙古衛視" tvg-name="內蒙古衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%A7%E8%92%99%E5%8F%A4%E8%A1%9B%E8%A6%96.png" group-title="🏵️大陸頻道🏵️",內蒙古衛視
+vstc://6291
+#EXTINF:-1 tvg-id="廣東珠江HD" tvg-name="廣東珠江HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E7%8F%A0%E6%B1%9FHD.png" group-title="🏵️大陸頻道🏵️",廣東珠江HD
+vstc://6292
+#EXTINF:-1 tvg-id="大灣區衛視" tvg-name="大灣區衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E7%81%A3%E5%8D%80%E8%A1%9B%E8%A6%96.png" group-title="🏵️大陸頻道🏵️",大灣區衛視
+vstc://6294
+#EXTINF:-1 tvg-id="女性時尚HD" tvg-name="女性時尚HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%B3%E6%80%A7%E6%99%82%E5%B0%9AHD.png" group-title="🏵️大陸頻道🏵️",女性時尚HD
+vstc://6295
+#EXTINF:-1 tvg-id="央視精品HD" tvg-name="央視精品HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%AE%E8%A6%96%E7%B2%BE%E5%93%81HD.png" group-title="🏵️大陸頻道🏵️",央視精品HD
+vstc://6296
+#EXTINF:-1 tvg-id="央視台球HD" tvg-name="央視台球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%AE%E8%A6%96%E5%8F%B0%E7%90%83HD.png" group-title="🏵️大陸頻道🏵️",央視台球HD
+vstc://6297
+#EXTINF:-1 tvg-id="第一劇場HD" tvg-name="第一劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E5%8A%87%E5%A0%B4HD.png" group-title="🏵️大陸頻道🏵️",第一劇場HD
+vstc://6298
+#EXTINF:-1 tvg-id="懷舊劇場HD" tvg-name="懷舊劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%87%B7%E8%88%8A%E5%8A%87%E5%A0%B4HD.png" group-title="🏵️大陸頻道🏵️",懷舊劇場HD
+vstc://6299
+#EXTINF:-1 tvg-id="風雲音樂HD" tvg-name="風雲音樂HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E9%9F%B3%E6%A8%82HD.png" group-title="🏵️大陸頻道🏵️",風雲音樂HD
+vstc://6300
+#EXTINF:-1 tvg-id="風雲足球HD" tvg-name="風雲足球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E8%B6%B3%E7%90%83HD.png" group-title="🏵️大陸頻道🏵️",風雲足球HD
+vstc://6301
+#EXTINF:-1 tvg-id="世界地理HD" tvg-name="世界地理HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86HD.png" group-title="🏵️大陸頻道🏵️",世界地理HD
+vstc://6302
+#EXTINF:-1 tvg-id="風雲劇場HD" tvg-name="風雲劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E5%8A%87%E5%A0%B4HD.png" group-title="🏵️大陸頻道🏵️",風雲劇場HD
+vstc://6303
+#EXTINF:-1 tvg-id="廣東體育HD" tvg-name="廣東體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E9%AB%94%E8%82%B2HD.png" group-title="🏵️大陸頻道🏵️",廣東體育HD
+vstc://6304
+#EXTINF:-1 tvg-id="都市劇場HD" tvg-name="都市劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%83%BD%E5%B8%82%E5%8A%87%E5%A0%B4HD.png" group-title="🏵️大陸頻道🏵️",都市劇場HD
+vstc://6305
+#EXTINF:-1 tvg-id="五星體育HD" tvg-name="五星體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%94%E6%98%9F%E9%AB%94%E8%82%B2HD.png" group-title="🏵️大陸頻道🏵️",五星體育HD
+vstc://6306
+#EXTINF:-1 tvg-id="北京體育HD" tvg-name="北京體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E9%AB%94%E8%82%B2HD.png" group-title="🏵️大陸頻道🏵️",北京體育HD
+vstc://6308
+#EXTINF:-1 tvg-id="北京影視HD" tvg-name="北京影視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E5%BD%B1%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",北京影視HD
+vstc://6690
+#EXTINF:-1 tvg-id="優漫卡通HD" tvg-name="優漫卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%84%AA%E6%BC%AB%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️大陸頻道🏵️",優漫卡通HD
+vstc://6588
+#EXTINF:-1 tvg-id="哈哈炫動HD" tvg-name="哈哈炫動HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%93%88%E5%93%88%E7%82%AB%E5%8B%95HD.png" group-title="🏵️大陸頻道🏵️",哈哈炫動HD
+vstc://6589
+#EXTINF:-1 tvg-id="嘉佳卡通HD" tvg-name="嘉佳卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️大陸頻道🏵️",嘉佳卡通HD
+vstc://6309
+#EXTINF:-1 tvg-id="金鷹卡通HD" tvg-name="金鷹卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️大陸頻道🏵️",金鷹卡通HD
+vstc://6310
+#EXTINF:-1 tvg-id="卡酷少兒HD" tvg-name="卡酷少兒HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%85%92HD.png" group-title="🏵️大陸頻道🏵️",卡酷少兒HD
+vstc://6311
+#EXTINF:-1 tvg-id="求索紀錄HD" tvg-name="求索紀錄HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B1%82%E7%B4%A2%E7%B4%80%E9%8C%84HD.png" group-title="🏵️大陸頻道🏵️",求索紀錄HD
+vstc://6205
+#EXTINF:-1 tvg-id="四海釣魚HD" tvg-name="四海釣魚HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9B%9B%E6%B5%B7%E9%87%A3%E9%AD%9AHD.png" group-title="🏵️大陸頻道🏵️",四海釣魚HD
+vstc://6587
+#EXTINF:-1 tvg-id="廣東新聞HD" tvg-name="廣東新聞HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E6%96%B0%E8%81%9EHD.png" group-title="🏵️大陸頻道🏵️",廣東新聞HD
+vstc://6712
+#EXTINF:-1 tvg-id="廣州綜合HD" tvg-name="廣州綜合HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E5%B7%9E%E7%B6%9C%E5%90%88HD.png" group-title="🏵️大陸頻道🏵️",廣州綜合HD
+vstc://6481
+#EXTINF:-1 tvg-id="廣州新聞HD" tvg-name="廣州新聞HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E5%B7%9E%E6%96%B0%E8%81%9EHD.png" group-title="🏵️大陸頻道🏵️",廣州新聞HD
+vstc://6485
+#EXTINF:-1 tvg-id="南國都市HD" tvg-name="南國都市HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%97%E5%9C%8B%E9%83%BD%E5%B8%82HD.png" group-title="🏵️大陸頻道🏵️",南國都市HD
+vstc://6689
+#EXTINF:-1 tvg-id="湖南經視HD" tvg-name="湖南經視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E7%B6%93%E8%A6%96HD.png" group-title="🏵️大陸頻道🏵️",湖南經視HD
+vstc://6651
+#EXTINF:-1 tvg-id="第一財經HD" tvg-name="第一財經HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E8%B2%A1%E7%B6%93HD.png" group-title="🏵️大陸頻道🏵️",第一財經HD
+vstc://6643
+#EXTINF:-1 tvg-id="湖南電影台" tvg-name="湖南電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️大陸頻道🏵️",湖南電影台
+vstc://6642
+#EXTINF:-1 tvg-id="金鷹紀實頻道" tvg-name="金鷹紀實頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="🏵️大陸頻道🏵️",金鷹紀實頻道
+vstc://6645
+#EXTINF:-1 tvg-id="中國電影頻道" tvg-name="中國電影頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png" group-title="🏵️大陸頻道🏵️",中國電影頻道
+vstc://6633
+#EXTINF:-1 tvg-id="CHC影迷電影" tvg-name="CHC影迷電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%BD%B1%E8%BF%B7%E9%9B%BB%E5%BD%B1.png" group-title="🏵️大陸頻道🏵️",CHC影迷電影
+vstc://6312
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="🏵️大陸頻道🏵️",CHC家庭影院
+vstc://6313
+#EXTINF:-1 tvg-id="CHC動作電影" tvg-name="CHC動作電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="🏵️大陸頻道🏵️",CHC動作電影
+vstc://6314
+#EXTINF:-1 tvg-id="高爾夫網球HD" tvg-name="高爾夫網球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%AB%98%E7%88%BE%E5%A4%AB%E7%B6%B2%E7%90%83HD.png" group-title="🏵️大陸頻道🏵️",高爾夫網球HD
+vstc://6315
+#EXTINF:-1 tvg-id="中國教育電視台-1" tvg-name="中國教育電視台-1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%9C%8B%E6%95%99%E8%82%B2%E9%9B%BB%E8%A6%96%E5%8F%B0-1.png" group-title="🏵️大陸頻道🏵️",中國教育電視台-1
+vstc://6316
+#EXTINF:-1 tvg-id="大灣區衛視" tvg-name="大灣區衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E7%81%A3%E5%8D%80%E8%A1%9B%E8%A6%96.png" group-title="🏵️地方頻道🏵️",大灣區衛視
+vstc://6294
+#EXTINF:-1 tvg-id="廣東新聞HD" tvg-name="廣東新聞HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E6%96%B0%E8%81%9EHD.png" group-title="🏵️地方頻道🏵️",廣東新聞HD
+vstc://6712
+#EXTINF:-1 tvg-id="廣州綜合HD" tvg-name="廣州綜合HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E5%B7%9E%E7%B6%9C%E5%90%88HD.png" group-title="🏵️地方頻道🏵️",廣州綜合HD
+vstc://6481
+#EXTINF:-1 tvg-id="廣州新聞HD" tvg-name="廣州新聞HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E5%B7%9E%E6%96%B0%E8%81%9EHD.png" group-title="🏵️地方頻道🏵️",廣州新聞HD
+vstc://6485
+#EXTINF:-1 tvg-id="北京影視HD" tvg-name="北京影視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E5%BD%B1%E8%A6%96HD.png" group-title="🏵️地方頻道🏵️",北京影視HD
+vstc://6690
+#EXTINF:-1 tvg-id="南國都市HD" tvg-name="南國都市HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%97%E5%9C%8B%E9%83%BD%E5%B8%82HD.png" group-title="🏵️地方頻道🏵️",南國都市HD
+vstc://6689
+#EXTINF:-1 tvg-id="湖南經視HD" tvg-name="湖南經視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E7%B6%93%E8%A6%96HD.png" group-title="🏵️地方頻道🏵️",湖南經視HD
+vstc://6651
+#EXTINF:-1 tvg-id="湖南電影台" tvg-name="湖南電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵️地方頻道🏵️",湖南電影台
+vstc://6642
+#EXTINF:-1 tvg-id="第一財經HD" tvg-name="第一財經HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E8%B2%A1%E7%B6%93HD.png" group-title="🏵️地方頻道🏵️",第一財經HD
+vstc://6643
+#EXTINF:-1 tvg-id="快樂垂釣HD" tvg-name="快樂垂釣HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BF%AB%E6%A8%82%E5%9E%82%E9%87%A3HD.png" group-title="🏵️地方頻道🏵️",快樂垂釣HD
+vstc://6644
+#EXTINF:-1 tvg-id="金鷹紀實HD" tvg-name="金鷹紀實HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E7%B4%80%E5%AF%A6HD.png" group-title="🏵️地方頻道🏵️",金鷹紀實HD
+vstc://6645
+#EXTINF:-1 tvg-id="四海釣魚HD" tvg-name="四海釣魚HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9B%9B%E6%B5%B7%E9%87%A3%E9%AD%9AHD.png" group-title="🏵️地方頻道🏵️",四海釣魚HD
+vstc://6587
+#EXTINF:-1 tvg-id="廣東體育HD" tvg-name="廣東體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E9%AB%94%E8%82%B2HD.png" group-title="🏵️地方頻道🏵️",廣東體育HD
+vstc://6304
+#EXTINF:-1 tvg-id="都市劇場HD" tvg-name="都市劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%83%BD%E5%B8%82%E5%8A%87%E5%A0%B4HD.png" group-title="🏵️地方頻道🏵️",都市劇場HD
+vstc://6305
+#EXTINF:-1 tvg-id="五星體育HD" tvg-name="五星體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%94%E6%98%9F%E9%AB%94%E8%82%B2HD.png" group-title="🏵️地方頻道🏵️",五星體育HD
+vstc://6306
+#EXTINF:-1 tvg-id="北京體育HD" tvg-name="北京體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E9%AB%94%E8%82%B2HD.png" group-title="🏵️地方頻道🏵️",北京體育HD
+vstc://6308
+#EXTINF:-1 tvg-id="優漫卡通HD" tvg-name="優漫卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%84%AA%E6%BC%AB%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️地方頻道🏵️",優漫卡通HD
+vstc://6588
+#EXTINF:-1 tvg-id="哈哈炫動HD" tvg-name="哈哈炫動HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%93%88%E5%93%88%E7%82%AB%E5%8B%95HD.png" group-title="🏵️地方頻道🏵️",哈哈炫動HD
+vstc://6589
+#EXTINF:-1 tvg-id="嘉佳卡通HD" tvg-name="嘉佳卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️地方頻道🏵️",嘉佳卡通HD
+vstc://6309
+#EXTINF:-1 tvg-id="金鷹卡通HD" tvg-name="金鷹卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️地方頻道🏵️",金鷹卡通HD
+vstc://6310
+#EXTINF:-1 tvg-id="卡酷少兒HD" tvg-name="卡酷少兒HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%85%92HD.png" group-title="🏵️地方頻道🏵️",卡酷少兒HD
+vstc://6311
+#EXTINF:-1 tvg-id="Z" tvg-name="Z" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Z.png" group-title="🏵️體育頻道🏵️",Z
+vstc://6136
+#EXTINF:-1 tvg-id="NBA" tvg-name="NBA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NBA.png" group-title="🏵️體育頻道🏵️",NBA
+vstc://6457
+#EXTINF:-1 tvg-id="CCTV-5 HD" tvg-name="CCTV-5 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-5%20HD.png" group-title="🏵️體育頻道🏵️",CCTV-5 HD
+vstc://6241
+#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-5%2B.png" group-title="🏵️體育頻道🏵️",CCTV-5+
+vstc://6254
+#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-16.png" group-title="🏵️體育頻道🏵️",CCTV-16
+vstc://6252
+#EXTINF:-1 tvg-id="TVB 18 台" tvg-name="TVB 18 台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%2018%20%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",TVB 18 台
+vstc://6378
+#EXTINF:-1 tvg-id="NOW  Prime(多音轨)" tvg-name="NOW  Prime(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%20Prime%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW  Prime(多音轨)
+vstc://6017
+#EXTINF:-1 tvg-id="澳門體育HD" tvg-name="澳門體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2HD.png" group-title="🏵️體育頻道🏵️",澳門體育HD
+vstc://6326
+#EXTINF:-1 tvg-id="四海釣魚HD" tvg-name="四海釣魚HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%9B%9B%E6%B5%B7%E9%87%A3%E9%AD%9AHD.png" group-title="🏵️體育頻道🏵️",四海釣魚HD
+vstc://6587
+#EXTINF:-1 tvg-id="快樂垂釣HD" tvg-name="快樂垂釣HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BF%AB%E6%A8%82%E5%9E%82%E9%87%A3HD.png" group-title="🏵️體育頻道🏵️",快樂垂釣HD
+vstc://6644
+#EXTINF:-1 tvg-id="央視台球HD" tvg-name="央視台球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%AE%E8%A6%96%E5%8F%B0%E7%90%83HD.png" group-title="🏵️體育頻道🏵️",央視台球HD
+vstc://6297
+#EXTINF:-1 tvg-id="風雲足球HD" tvg-name="風雲足球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E8%B6%B3%E7%90%83HD.png" group-title="🏵️體育頻道🏵️",風雲足球HD
+vstc://6301
+#EXTINF:-1 tvg-id="廣東體育HD" tvg-name="廣東體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BB%A3%E6%9D%B1%E9%AB%94%E8%82%B2HD.png" group-title="🏵️體育頻道🏵️",廣東體育HD
+vstc://6304
+#EXTINF:-1 tvg-id="五星體育HD" tvg-name="五星體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%94%E6%98%9F%E9%AB%94%E8%82%B2HD.png" group-title="🏵️體育頻道🏵️",五星體育HD
+vstc://6306
+#EXTINF:-1 tvg-id="北京體育HD" tvg-name="北京體育HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8C%97%E4%BA%AC%E9%AB%94%E8%82%B2HD.png" group-title="🏵️體育頻道🏵️",北京體育HD
+vstc://6308
+#EXTINF:-1 tvg-id="時尚運動X" tvg-name="時尚運動X" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%99%82%E5%B0%9A%E9%81%8B%E5%8B%95X.png" group-title="🏵️體育頻道🏵️",時尚運動X
+vstc://6138
+#EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",緯來體育台
+vstc://6056
+#EXTINF:-1 tvg-id="智林體育台" tvg-name="智林體育台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%99%BA%E6%9E%97%E9%AB%94%E8%82%B2%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",智林體育台
+vstc://6139
+#EXTINF:-1 tvg-id="博斯魅力台" tvg-name="博斯魅力台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AD%85%E5%8A%9B%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯魅力台
+vstc://6140
+#EXTINF:-1 tvg-id="博斯網球台" tvg-name="博斯網球台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%B6%B2%E7%90%83%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯網球台
+vstc://6141
+#EXTINF:-1 tvg-id="EURO SPORTS" tvg-name="EURO SPORTS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/EURO%20SPORTS.png" group-title="🏵️體育頻道🏵️",EURO SPORTS
+vstc://6144
+#EXTINF:-1 tvg-id="TRACE Urban" tvg-name="TRACE Urban" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TRACE%20Urban.png" group-title="🏵️體育頻道🏵️",TRACE Urban
+vstc://6145
+#EXTINF:-1 tvg-id="Hami體育1台" tvg-name="Hami體育1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Hami%E9%AB%94%E8%82%B21%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",Hami體育1台
+vstc://6325
+#EXTINF:-1 tvg-id="ELTA寵物運動" tvg-name="ELTA寵物運動" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E5%AF%B5%E7%89%A9%E9%81%8B%E5%8B%95.png" group-title="🏵️體育頻道🏵️",ELTA寵物運動
+vstc://6650
+#EXTINF:-1 tvg-id="ELTA體育MAX1台" tvg-name="ELTA體育MAX1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX1%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX1台
+vstc://6634
+#EXTINF:-1 tvg-id="ELTA體育MAX2台" tvg-name="ELTA體育MAX2台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX2%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX2台
+vstc://6635
+#EXTINF:-1 tvg-id="ELTA體育MAX3台" tvg-name="ELTA體育MAX3台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX3%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX3台
+vstc://6636
+#EXTINF:-1 tvg-id="ELTA體育MAX4台" tvg-name="ELTA體育MAX4台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX4%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX4台
+vstc://6638
+#EXTINF:-1 tvg-id="ELTA體育MAX5台" tvg-name="ELTA體育MAX5台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX5%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX5台
+vstc://6639
+#EXTINF:-1 tvg-id="ELTA體育MAX6台" tvg-name="ELTA體育MAX6台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX6%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX6台
+vstc://6640
+#EXTINF:-1 tvg-id="ELTA體育MAX7台" tvg-name="ELTA體育MAX7台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX7%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX7台
+vstc://6641
+#EXTINF:-1 tvg-id="ELTA體育MAX8台" tvg-name="ELTA體育MAX8台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2MAX8%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",ELTA體育MAX8台
+vstc://6649
+#EXTINF:-1 tvg-id="ELTA體育台1(多音轨)" tvg-name="ELTA體育台1(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B01%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",ELTA體育台1(多音轨)
+vstc://6146
+#EXTINF:-1 tvg-id="ELTA體育台2(多音轨)" tvg-name="ELTA體育台2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B02%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",ELTA體育台2(多音轨)
+vstc://6147
+#EXTINF:-1 tvg-id="ELTA體育台3(多音轨)" tvg-name="ELTA體育台3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B03%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",ELTA體育台3(多音轨)
+vstc://6148
+#EXTINF:-1 tvg-id="ELTA體育台4(多音轨)" tvg-name="ELTA體育台4(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTA%E9%AB%94%E8%82%B2%E5%8F%B04%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",ELTA體育台4(多音轨)
+vstc://6149
+#EXTINF:-1 tvg-id="博斯高球一台" tvg-name="博斯高球一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%B8%80%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯高球一台
+vstc://6142
+#EXTINF:-1 tvg-id="博斯高球二台" tvg-name="博斯高球二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%83%E4%BA%8C%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯高球二台
+vstc://6143
+#EXTINF:-1 tvg-id="博斯無限一台" tvg-name="博斯無限一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%B8%80%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯無限一台
+vstc://6150
+#EXTINF:-1 tvg-id="博斯無限二台" tvg-name="博斯無限二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E7%84%A1%E9%99%90%E4%BA%8C%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯無限二台
+vstc://6151
+#EXTINF:-1 tvg-id="博斯運動一台" tvg-name="博斯運動一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯運動一台
+vstc://6152
+#EXTINF:-1 tvg-id="博斯運動二台" tvg-name="博斯運動二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%BA%8C%E5%8F%B0.png" group-title="🏵️體育頻道🏵️",博斯運動二台
+vstc://6153
+#EXTINF:-1 tvg-id="高爾夫網球HD" tvg-name="高爾夫網球HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%AB%98%E7%88%BE%E5%A4%AB%E7%B6%B2%E7%90%83HD.png" group-title="🏵️體育頻道🏵️",高爾夫網球HD
+vstc://6315
+#EXTINF:-1 tvg-id="Now Golf 2(多音轨)" tvg-name="Now Golf 2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Golf%202%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",Now Golf 2(多音轨)
+vstc://6742
+#EXTINF:-1 tvg-id="Now Golf 3(多音轨)" tvg-name="Now Golf 3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Golf%203%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",Now Golf 3(多音轨)
+vstc://6595
+#EXTINF:-1 tvg-id="NOW 英超 621(多音轨)" tvg-name="NOW 英超 621(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E8%8B%B1%E8%B6%85%20621%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW 英超 621(多音轨)
+vstc://6018
+#EXTINF:-1 tvg-id="NOW  NBA 641(test)" tvg-name="NOW  NBA 641(test)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%20NBA%20641%28test%29.png" group-title="🏵️體育頻道🏵️",NOW  NBA 641(test)
+vstc://6529
+#EXTINF:-1 tvg-id="NOW sports 1(多音轨)" tvg-name="NOW sports 1(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%201%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 1(多音轨)
+vstc://6522
+#EXTINF:-1 tvg-id="NOW sports 2(多音轨)" tvg-name="NOW sports 2(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%202%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 2(多音轨)
+vstc://6523
+#EXTINF:-1 tvg-id="NOW sports 3(多音轨)" tvg-name="NOW sports 3(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%203%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 3(多音轨)
+vstc://6524
+#EXTINF:-1 tvg-id="NOW sports 4(多音轨)" tvg-name="NOW sports 4(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%204%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 4(多音轨)
+vstc://6525
+#EXTINF:-1 tvg-id="NOW sports 5(多音轨)" tvg-name="NOW sports 5(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%205%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 5(多音轨)
+vstc://6526
+#EXTINF:-1 tvg-id="NOW sports 6(多音轨)" tvg-name="NOW sports 6(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%206%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 6(多音轨)
+vstc://6527
+#EXTINF:-1 tvg-id="NOW sports 7(多音轨)" tvg-name="NOW sports 7(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20sports%207%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",NOW sports 7(多音轨)
+vstc://6528
+#EXTINF:-1 tvg-id="Now Sports Plus(多音轨)" tvg-name="Now Sports Plus(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Sports%20Plus%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",Now Sports Plus(多音轨)
+vstc://6418
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%201.png" group-title="🏵️體育頻道🏵️",DAZN 1
+vstc://6154
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%202.png" group-title="🏵️體育頻道🏵️",DAZN 2
+vstc://6155
+#EXTINF:-1 tvg-id="DAZN 3" tvg-name="DAZN 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DAZN%203.png" group-title="🏵️體育頻道🏵️",DAZN 3
+vstc://6710
+#EXTINF:-1 tvg-id="Ginx TV電競頻道(多音轨)" tvg-name="Ginx TV電競頻道(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Ginx%20TV%E9%9B%BB%E7%AB%B6%E9%A0%BB%E9%81%93%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️體育頻道🏵️",Ginx TV電競頻道(多音轨)
+vstc://6156
+#EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-name="TRACE Sport Stars" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TRACE%20Sport%20Stars.png" group-title="🏵️體育頻道🏵️",TRACE Sport Stars
+vstc://6157
+#EXTINF:-1 tvg-id="TSN1" tvg-name="TSN1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN1.png" group-title="🏵️體育頻道🏵️",TSN1
+vstc://6719
+#EXTINF:-1 tvg-id="TSN2" tvg-name="TSN2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN2.png" group-title="🏵️體育頻道🏵️",TSN2
+vstc://6720
+#EXTINF:-1 tvg-id="TSN3" tvg-name="TSN3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN3.png" group-title="🏵️體育頻道🏵️",TSN3
+vstc://6721
+#EXTINF:-1 tvg-id="TSN4" tvg-name="TSN4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN4.png" group-title="🏵️體育頻道🏵️",TSN4
+vstc://6722
+#EXTINF:-1 tvg-id="TSN5" tvg-name="TSN5" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN5.png" group-title="🏵️體育頻道🏵️",TSN5
+vstc://6723
+#EXTINF:-1 tvg-id="SNE" tvg-name="SNE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SNE.png" group-title="🏵️體育頻道🏵️",SNE
+vstc://6724
+#EXTINF:-1 tvg-id="GOLF" tvg-name="GOLF" tvg-logo="https://api.huashijie.tv/vstc-media/logos/GOLF.png" group-title="🏵️體育頻道🏵️",GOLF
+vstc://6518
+#EXTINF:-1 tvg-id="SPOTV" tvg-name="SPOTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SPOTV.png" group-title="🏵️體育頻道🏵️",SPOTV
+vstc://6419
+#EXTINF:-1 tvg-id="SPOTV2" tvg-name="SPOTV2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SPOTV2.png" group-title="🏵️體育頻道🏵️",SPOTV2
+vstc://6420
+#EXTINF:-1 tvg-id="W-Sport" tvg-name="W-Sport" tvg-logo="https://api.huashijie.tv/vstc-media/logos/W-Sport.png" group-title="🏵️體育頻道🏵️",W-Sport
+vstc://6727
+#EXTINF:-1 tvg-id="HubPremier1" tvg-name="HubPremier1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubPremier1.png" group-title="🏵️體育頻道🏵️",HubPremier1
+vstc://6411
+#EXTINF:-1 tvg-id="HubPremier2" tvg-name="HubPremier2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubPremier2.png" group-title="🏵️體育頻道🏵️",HubPremier2
+vstc://6412
+#EXTINF:-1 tvg-id="HubSports_1" tvg-name="HubSports_1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_1.png" group-title="🏵️體育頻道🏵️",HubSports_1
+vstc://6404
+#EXTINF:-1 tvg-id="HubSports_2" tvg-name="HubSports_2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_2.png" group-title="🏵️體育頻道🏵️",HubSports_2
+vstc://6405
+#EXTINF:-1 tvg-id="HubSports_3" tvg-name="HubSports_3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_3.png" group-title="🏵️體育頻道🏵️",HubSports_3
+vstc://6406
+#EXTINF:-1 tvg-id="HubSports_4" tvg-name="HubSports_4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_4.png" group-title="🏵️體育頻道🏵️",HubSports_4
+vstc://6407
+#EXTINF:-1 tvg-id="HubSports_5" tvg-name="HubSports_5" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_5.png" group-title="🏵️體育頻道🏵️",HubSports_5
+vstc://6408
+#EXTINF:-1 tvg-id="HubSports_6" tvg-name="HubSports_6" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_6.png" group-title="🏵️體育頻道🏵️",HubSports_6
+vstc://6426
+#EXTINF:-1 tvg-id="HubSports_7" tvg-name="HubSports_7" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_7.png" group-title="🏵️體育頻道🏵️",HubSports_7
+vstc://6427
+#EXTINF:-1 tvg-id="HubSports_8" tvg-name="HubSports_8" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_8.png" group-title="🏵️體育頻道🏵️",HubSports_8
+vstc://6428
+#EXTINF:-1 tvg-id="Fight Sports" tvg-name="Fight Sports" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Fight%20Sports.png" group-title="🏵️體育頻道🏵️",Fight Sports
+vstc://6688
+#EXTINF:-1 tvg-id="Beinsports 1" tvg-name="Beinsports 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%201.png" group-title="🏵️體育頻道🏵️",Beinsports 1
+vstc://6421
+#EXTINF:-1 tvg-id="Beinsports 2" tvg-name="Beinsports 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%202.png" group-title="🏵️體育頻道🏵️",Beinsports 2
+vstc://6422
+#EXTINF:-1 tvg-id="Beinsports 3" tvg-name="Beinsports 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%203.png" group-title="🏵️體育頻道🏵️",Beinsports 3
+vstc://6423
+#EXTINF:-1 tvg-id="TNTSports 1" tvg-name="TNTSports 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%201.png" group-title="🏵️體育頻道🏵️",TNTSports 1
+vstc://6446
+#EXTINF:-1 tvg-id="TNTSports 2" tvg-name="TNTSports 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%202.png" group-title="🏵️體育頻道🏵️",TNTSports 2
+vstc://6447
+#EXTINF:-1 tvg-id="TNTSports 3" tvg-name="TNTSports 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%203.png" group-title="🏵️體育頻道🏵️",TNTSports 3
+vstc://6448
+#EXTINF:-1 tvg-id="TNTSports 4" tvg-name="TNTSports 4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%204.png" group-title="🏵️體育頻道🏵️",TNTSports 4
+vstc://6449
+#EXTINF:-1 tvg-id="Skysports F1" tvg-name="Skysports F1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20F1.png" group-title="🏵️體育頻道🏵️",Skysports F1
+vstc://6440
+#EXTINF:-1 tvg-id="Skysports Mix" tvg-name="Skysports Mix" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Mix.png" group-title="🏵️體育頻道🏵️",Skysports Mix
+vstc://6444
+#EXTINF:-1 tvg-id="Skysports Golf" tvg-name="Skysports Golf" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Golf.png" group-title="🏵️體育頻道🏵️",Skysports Golf
+vstc://6439
+#EXTINF:-1 tvg-id="Skysports News" tvg-name="Skysports News" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20News.png" group-title="🏵️體育頻道🏵️",Skysports News
+vstc://6435
+#EXTINF:-1 tvg-id="Skysports Plus" tvg-name="Skysports Plus" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Plus.png" group-title="🏵️體育頻道🏵️",Skysports Plus
+vstc://6741
+#EXTINF:-1 tvg-id="Skysports Action" tvg-name="Skysports Action" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Action.png" group-title="🏵️體育頻道🏵️",Skysports Action
+vstc://6442
+#EXTINF:-1 tvg-id="Skysports Racing" tvg-name="Skysports Racing" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Racing.png" group-title="🏵️體育頻道🏵️",Skysports Racing
+vstc://6445
+#EXTINF:-1 tvg-id="Skysports Tennis" tvg-name="Skysports Tennis" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Tennis.png" group-title="🏵️體育頻道🏵️",Skysports Tennis
+vstc://6684
+#EXTINF:-1 tvg-id="Skysports Cricket" tvg-name="Skysports Cricket" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Cricket.png" group-title="🏵️體育頻道🏵️",Skysports Cricket
+vstc://6438
+#EXTINF:-1 tvg-id="Skysports Football" tvg-name="Skysports Football" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Football.png" group-title="🏵️體育頻道🏵️",Skysports Football
+vstc://6437
+#EXTINF:-1 tvg-id="Skysports Mainevent" tvg-name="Skysports Mainevent" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Mainevent.png" group-title="🏵️體育頻道🏵️",Skysports Mainevent
+vstc://6436
+#EXTINF:-1 tvg-id="Skysports Premierleague" tvg-name="Skysports Premierleague" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Premierleague.png" group-title="🏵️體育頻道🏵️",Skysports Premierleague
+vstc://6434
+#EXTINF:-1 tvg-id="Футбол" tvg-name="Футбол" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB.png" group-title="🏵️體育頻道🏵️",Футбол
+vstc://6730
+#EXTINF:-1 tvg-id="Матч ТВ" tvg-name="Матч ТВ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%B0%D1%82%D1%87%20%D0%A2%D0%92.png" group-title="🏵️體育頻道🏵️",Матч ТВ
+vstc://6307
+#EXTINF:-1 tvg-id="МАТЧ! БОЕЦ" tvg-name="МАТЧ! БОЕЦ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%91%D0%9E%D0%95%D0%A6.png" group-title="🏵️體育頻道🏵️",МАТЧ! БОЕЦ
+vstc://6734
+#EXTINF:-1 tvg-id="МАТЧ! ИГРА" tvg-name="МАТЧ! ИГРА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%98%D0%93%D0%A0%D0%90.png" group-title="🏵️體育頻道🏵️",МАТЧ! ИГРА
+vstc://6735
+#EXTINF:-1 tvg-id="МАТЧ! АРЕНА" tvg-name="МАТЧ! АРЕНА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%90%D0%A0%D0%95%D0%9D%D0%90.png" group-title="🏵️體育頻道🏵️",МАТЧ! АРЕНА
+vstc://6736
+#EXTINF:-1 tvg-id="МАТЧ! СТРАНА" tvg-name="МАТЧ! СТРАНА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A1%D0%A2%D0%A0%D0%90%D0%9D%D0%90.png" group-title="🏵️體育頻道🏵️",МАТЧ! СТРАНА
+vstc://6737
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 1" tvg-name="МАТЧ! ФУТБОЛ 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%201.png" group-title="🏵️體育頻道🏵️",МАТЧ! ФУТБОЛ 1
+vstc://6738
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 2" tvg-name="МАТЧ! ФУТБОЛ 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%202.png" group-title="🏵️體育頻道🏵️",МАТЧ! ФУТБОЛ 2
+vstc://6739
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 3" tvg-name="МАТЧ! ФУТБОЛ 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%203.png" group-title="🏵️體育頻道🏵️",МАТЧ! ФУТБОЛ 3
+vstc://6740
+#EXTINF:-1 tvg-id="STAR SPORTS1" tvg-name="STAR SPORTS1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORTS1.png" group-title="🏵️體育頻道🏵️",STAR SPORTS1
+vstc://6696
+#EXTINF:-1 tvg-id="STAR SPORTS2" tvg-name="STAR SPORTS2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORTS2.png" group-title="🏵️體育頻道🏵️",STAR SPORTS2
+vstc://6697
+#EXTINF:-1 tvg-id="STAR SPORT SELECT1" tvg-name="STAR SPORT SELECT1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORT%20SELECT1.png" group-title="🏵️體育頻道🏵️",STAR SPORT SELECT1
+vstc://6694
+#EXTINF:-1 tvg-id="STAR SPORT SELECT2" tvg-name="STAR SPORT SELECT2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORT%20SELECT2.png" group-title="🏵️體育頻道🏵️",STAR SPORT SELECT2
+vstc://6695
+#EXTINF:-1 tvg-id="Astro_Arena" tvg-name="Astro_Arena" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arena.png" group-title="🏵️體育頻道🏵️",Astro_Arena
+vstc://6482
+#EXTINF:-1 tvg-id="Astro_Arena2" tvg-name="Astro_Arena2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arena2.png" group-title="🏵️體育頻道🏵️",Astro_Arena2
+vstc://6483
+#EXTINF:-1 tvg-id="Astro_Arenbola" tvg-name="Astro_Arenbola" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arenbola.png" group-title="🏵️體育頻道🏵️",Astro_Arenbola
+vstc://6520
+#EXTINF:-1 tvg-id="Astro_Arenbola2" tvg-name="Astro_Arenbola2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arenbola2.png" group-title="🏵️體育頻道🏵️",Astro_Arenbola2
+vstc://6521
+#EXTINF:-1 tvg-id="Astro_Football" tvg-name="Astro_Football" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Football.png" group-title="🏵️體育頻道🏵️",Astro_Football
+vstc://6513
+#EXTINF:-1 tvg-id="Astro_Badminton" tvg-name="Astro_Badminton" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Badminton.png" group-title="🏵️體育頻道🏵️",Astro_Badminton
+vstc://6512
+#EXTINF:-1 tvg-id="Astro_Sports puls" tvg-name="Astro_Sports puls" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Sports%20puls.png" group-title="🏵️體育頻道🏵️",Astro_Sports puls
+vstc://6516
+#EXTINF:-1 tvg-id="Astro_Premier league1" tvg-name="Astro_Premier league1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Premier%20league1.png" group-title="🏵️體育頻道🏵️",Astro_Premier league1
+vstc://6510
+#EXTINF:-1 tvg-id="Astro_Premier league2" tvg-name="Astro_Premier league2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Premier%20league2.png" group-title="🏵️體育頻道🏵️",Astro_Premier league2
+vstc://6511
+#EXTINF:-1 tvg-id="cmp" tvg-name="cmp" tvg-logo="https://api.huashijie.tv/vstc-media/logos/cmp.png" group-title="🏵電影頻道🏵️",CM+(多音轨)
+vstc://6431
+#EXTINF:-1 tvg-id="MCE" tvg-name="MCE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MCE.png" group-title="🏵電影頻道🏵️",MCE
+vstc://6490
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/AXN.png" group-title="🏵電影頻道🏵️",AXN
+vstc://6158
+#EXTINF:-1 tvg-id="Popc" tvg-name="Popc" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Popc.png" group-title="🏵電影頻道🏵️",Popc
+vstc://6010
+#EXTINF:-1 tvg-id="HITS" tvg-name="HITS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HITS.png" group-title="🏵電影頻道🏵️",HITS
+vstc://6430
+#EXTINF:-1 tvg-id="壹電影" tvg-name="壹電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A3%B9%E9%9B%BB%E5%BD%B1.png" group-title="🏵電影頻道🏵️",壹電影
+vstc://6159
+#EXTINF:-1 tvg-id="HBO  HD" tvg-name="HBO  HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%20%20HD.png" group-title="🏵電影頻道🏵️",HBO  HD
+vstc://6160
+#EXTINF:-1 tvg-id="HBO原創" tvg-name="HBO原創" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%8E%9F%E5%89%B5.png" group-title="🏵電影頻道🏵️",HBO原創
+vstc://6161
+#EXTINF:-1 tvg-id="HBO強檔" tvg-name="HBO強檔" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%BC%B7%E6%AA%94.png" group-title="🏵電影頻道🏵️",HBO強檔
+vstc://6162
+#EXTINF:-1 tvg-id="HBO家庭" tvg-name="HBO家庭" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO%E5%AE%B6%E5%BA%AD.png" group-title="🏵電影頻道🏵️",HBO家庭
+vstc://6163
+#EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CINEMAX.png" group-title="🏵電影頻道🏵️",CINEMAX
+vstc://6164
+#EXTINF:-1 tvg-id="CCTV-6 HD" tvg-name="CCTV-6 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-6%20HD.png" group-title="🏵電影頻道🏵️",CCTV-6 HD
+vstc://6242
+#EXTINF:-1 tvg-id="澳門蓮花HD" tvg-name="澳門蓮花HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1HD.png" group-title="🏵電影頻道🏵️",澳門蓮花HD
+vstc://6530
+#EXTINF:-1 tvg-id="第一劇場HD" tvg-name="第一劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E5%8A%87%E5%A0%B4HD.png" group-title="🏵電影頻道🏵️",第一劇場HD
+vstc://6298
+#EXTINF:-1 tvg-id="懷舊劇場HD" tvg-name="懷舊劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%87%B7%E8%88%8A%E5%8A%87%E5%A0%B4HD.png" group-title="🏵電影頻道🏵️",懷舊劇場HD
+vstc://6299
+#EXTINF:-1 tvg-id="風雲劇場HD" tvg-name="風雲劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E5%8A%87%E5%A0%B4HD.png" group-title="🏵電影頻道🏵️",風雲劇場HD
+vstc://6303
+#EXTINF:-1 tvg-id="都市劇場HD" tvg-name="都市劇場HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%83%BD%E5%B8%82%E5%8A%87%E5%A0%B4HD.png" group-title="🏵電影頻道🏵️",都市劇場HD
+vstc://6305
+#EXTINF:-1 tvg-id="湖南經視HD" tvg-name="湖南經視HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E7%B6%93%E8%A6%96HD.png" group-title="🏵電影頻道🏵️",湖南經視HD
+vstc://6651
+#EXTINF:-1 tvg-id="Now 爆谷台(多音轨)" tvg-name="Now 爆谷台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20%E7%88%86%E8%B0%B7%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",Now 爆谷台(多音轨)
+vstc://6015
+#EXTINF:-1 tvg-id="Now 星影台(多音轨)" tvg-name="Now 星影台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20%E6%98%9F%E5%BD%B1%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",Now 星影台(多音轨)
+vstc://6016
+#EXTINF:-1 tvg-id="CHC影迷電影" tvg-name="CHC影迷電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%BD%B1%E8%BF%B7%E9%9B%BB%E5%BD%B1.png" group-title="🏵電影頻道🏵️",CHC影迷電影
+vstc://6312
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="🏵電影頻道🏵️",CHC家庭影院
+vstc://6313
+#EXTINF:-1 tvg-id="CHC動作電影" tvg-name="CHC動作電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CHC%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="🏵電影頻道🏵️",CHC動作電影
+vstc://6314
+#EXTINF:-1 tvg-id="湖南電影台" tvg-name="湖南電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B9%96%E5%8D%97%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",湖南電影台
+vstc://6642
+#EXTINF:-1 tvg-id="數位電影台" tvg-name="數位電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%95%B8%E4%BD%8D%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",數位電影台
+vstc://6165
+#EXTINF:-1 tvg-id="靖天電影台" tvg-name="靖天電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",靖天電影台
+vstc://6166
+#EXTINF:-1 tvg-id="靖天映畫台" tvg-name="靖天映畫台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB%E5%8F%B0.png" group-title="🏵電影頻道🏵️",靖天映畫台
+vstc://6167
+#EXTINF:-1 tvg-id="天映頻道(SG)" tvg-name="天映頻道(SG)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E9%A0%BB%E9%81%93%28SG%29.png" group-title="🏵電影頻道🏵️",天映頻道(SG)
+vstc://6410
+#EXTINF:-1 tvg-id="天映頻道(ID)" tvg-name="天映頻道(ID)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E9%A0%BB%E9%81%93%28ID%29.png" group-title="🏵電影頻道🏵️",天映頻道(ID)
+vstc://6692
+#EXTINF:-1 tvg-id="天映頻道HD(MYS多音轨)" tvg-name="天映頻道HD(MYS多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E9%A0%BB%E9%81%93HD%28MYS%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",天映頻道HD(MYS多音轨)
+vstc://6168
+#EXTINF:-1 tvg-id="緯來電影台" tvg-name="緯來電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%B7%AF%E4%BE%86%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",緯來電影台
+vstc://6169
+#EXTINF:-1 tvg-id="東森洋片台" tvg-name="東森洋片台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="🏵電影頻道🏵️",東森洋片台
+vstc://6170
+#EXTINF:-1 tvg-id="東森電影台" tvg-name="東森電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",東森電影台
+vstc://6171
+#EXTINF:-1 tvg-id="龍華洋片台" tvg-name="龍華洋片台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E6%B4%8B%E7%89%87%E5%8F%B0.png" group-title="🏵電影頻道🏵️",龍華洋片台
+vstc://6172
+#EXTINF:-1 tvg-id="龍華電影台" tvg-name="龍華電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",龍華電影台
+vstc://6173
+#EXTINF:-1 tvg-id="龍祥電影台" tvg-name="龍祥電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E7%A5%A5%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",龍祥電影台
+vstc://6174
+#EXTINF:-1 tvg-id="美亞電影台" tvg-name="美亞電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",美亞電影台
+vstc://6175
+#EXTINF:-1 tvg-id="HITS now" tvg-name="HITS now" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HITS%20now.png" group-title="🏵電影頻道🏵️",HITS now
+vstc://6648
+#EXTINF:-1 tvg-id="HitsMovies" tvg-name="HitsMovies" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HitsMovies.png" group-title="🏵電影頻道🏵️",HitsMovies
+vstc://6429
+#EXTINF:-1 tvg-id="amc最愛電影" tvg-name="amc最愛電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/amc%E6%9C%80%E6%84%9B%E9%9B%BB%E5%BD%B1.png" group-title="🏵電影頻道🏵️",amc最愛電影
+vstc://6176
+#EXTINF:-1 tvg-id="KIX動作電影" tvg-name="KIX動作電影" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KIX%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="🏵電影頻道🏵️",KIX動作電影
+vstc://6177
+#EXTINF:-1 tvg-id="好萊塢電影台" tvg-name="好萊塢電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E8%90%8A%E5%A1%A2%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",好萊塢電影台
+vstc://6178
+#EXTINF:-1 tvg-id="中國電影頻道" tvg-name="中國電影頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png" group-title="🏵電影頻道🏵️",中國電影頻道
+vstc://6633
+#EXTINF:-1 tvg-id="華納電視頻道" tvg-name="華納電視頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E7%B4%8D%E9%9B%BB%E8%A6%96%E9%A0%BB%E9%81%93.png" group-title="🏵電影頻道🏵️",華納電視頻道
+vstc://6179
+#EXTINF:-1 tvg-id="美亞電影台(多音轨)" tvg-name="美亞電影台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E4%BA%9E%E9%9B%BB%E5%BD%B1%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",美亞電影台(多音轨)
+vstc://6031
+#EXTINF:-1 tvg-id="天映經典頻道(多音轨)" tvg-name="天映經典頻道(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E7%B6%93%E5%85%B8%E9%A0%BB%E9%81%93%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",天映經典頻道(多音轨)
+vstc://6032
+#EXTINF:-1 tvg-id="MOVIE MOVIE(多音轨)" tvg-name="MOVIE MOVIE(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOVIE%20MOVIE%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵電影頻道🏵️",MOVIE MOVIE(多音轨)
+vstc://6713
+#EXTINF:-1 tvg-id="CinemaWorld" tvg-name="CinemaWorld" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CinemaWorld.png" group-title="🏵電影頻道🏵️",CinemaWorld
+vstc://6496
+#EXTINF:-1 tvg-id="CATCHPLAY電影台" tvg-name="CATCHPLAY電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CATCHPLAY%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",CATCHPLAY電影台
+vstc://6180
+#EXTINF:-1 tvg-id="Thrill驚慄電影台" tvg-name="Thrill驚慄電影台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Thrill%E9%A9%9A%E6%85%84%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="🏵電影頻道🏵️",Thrill驚慄電影台
+vstc://6181
+#EXTINF:-1 tvg-id="ROCK Action" tvg-name="ROCK Action" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20Action.png" group-title="🏵電影頻道🏵️",ROCK Action
+vstc://6200
+#EXTINF:-1 tvg-id="ROCK X Stream" tvg-name="ROCK X Stream" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20X%20Stream.png" group-title="🏵電影頻道🏵️",ROCK X Stream
+vstc://6203
+#EXTINF:-1 tvg-id="ROCK Entertainment" tvg-name="ROCK Entertainment" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ROCK%20Entertainment.png" group-title="🏵電影頻道🏵️",ROCK Entertainment
+vstc://6207
+#EXTINF:-1 tvg-id="Tvn" tvg-name="Tvn" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Tvn.png" group-title="🏵️紀實頻道🏵️",Tvn
+vstc://6182
+#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TLC.png" group-title="🏵️紀實頻道🏵️",TLC
+vstc://6183
+#EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HGTV.png" group-title="🏵️紀實頻道🏵️",HGTV
+vstc://6184
+#EXTINF:-1 tvg-id="CCTV-9 HD" tvg-name="CCTV-9 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-9%20HD.png" group-title="🏵️紀實頻道🏵️",CCTV-9 HD
+vstc://6245
+#EXTINF:-1 tvg-id="INULTRA" tvg-name="INULTRA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/INULTRA.png" group-title="🏵️紀實頻道🏵️",INULTRA
+vstc://6185
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="🏵️紀實頻道🏵️",世界地理
+vstc://6302
+#EXTINF:-1 tvg-id="探索頻道" tvg-name="探索頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",探索頻道
+vstc://6186
+#EXTINF:-1 tvg-id="動物星球" tvg-name="動物星球" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8B%95%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="🏵️紀實頻道🏵️",動物星球
+vstc://6187
+#EXTINF:-1 tvg-id="歷史頻道" tvg-name="歷史頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%AD%B7%E5%8F%B2%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",歷史頻道
+vstc://6188
+#EXTINF:-1 tvg-id="幸福空間" tvg-name="幸福空間" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B9%B8%E7%A6%8F%E7%A9%BA%E9%96%93.png" group-title="🏵️紀實頻道🏵️",幸福空間
+vstc://6189
+#EXTINF:-1 tvg-id="求索紀錄HD" tvg-name="求索紀錄HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B1%82%E7%B4%A2%E7%B4%80%E9%8C%84HD.png" group-title="🏵️紀實頻道🏵️",求索紀錄HD
+vstc://6205
+#EXTINF:-1 tvg-id="亞洲旅遊台" tvg-name="亞洲旅遊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%9E%E6%B4%B2%E6%97%85%E9%81%8A%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",亞洲旅遊台
+vstc://6095
+#EXTINF:-1 tvg-id="美食星球台" tvg-name="美食星球台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",美食星球台
+vstc://6094
+#EXTINF:-1 tvg-id="亞洲美食台" tvg-name="亞洲美食台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%9E%E6%B4%B2%E7%BE%8E%E9%A3%9F%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",亞洲美食台
+vstc://6096
+#EXTINF:-1 tvg-id="CCTV記錄台" tvg-name="CCTV記錄台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E8%A8%98%E9%8C%84%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",CCTV記錄台
+vstc://6258
+#EXTINF:-1 tvg-id="Ci罪案偵緝" tvg-name="Ci罪案偵緝" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Ci%E7%BD%AA%E6%A1%88%E5%81%B5%E7%B7%9D.png" group-title="🏵️紀實頻道🏵️",Ci罪案偵緝
+vstc://6190
+#EXTINF:-1 tvg-id="達文西頻道" tvg-name="達文西頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%81%94%E6%96%87%E8%A5%BF%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",達文西頻道
+vstc://6191
+#EXTINF:-1 tvg-id="麥哲倫頻道" tvg-name="麥哲倫頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BA%A5%E5%93%B2%E5%80%AB%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",麥哲倫頻道
+vstc://6491
+#EXTINF:-1 tvg-id="數位紀實台" tvg-name="數位紀實台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%95%B8%E4%BD%8D%E7%B4%80%E5%AF%A6%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",數位紀實台
+vstc://6597
+#EXTINF:-1 tvg-id="Smart知識台" tvg-name="Smart知識台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Smart%E7%9F%A5%E8%AD%98%E5%8F%B0.png" group-title="🏵️紀實頻道🏵️",Smart知識台
+vstc://6192
+#EXTINF:-1 tvg-id="金鷹紀實頻道" tvg-name="金鷹紀實頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",金鷹紀實頻道
+vstc://6645
+#EXTINF:-1 tvg-id="探索頻道ASIA" tvg-name="探索頻道ASIA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E9%A0%BB%E9%81%93ASIA.png" group-title="🏵️紀實頻道🏵️",探索頻道ASIA
+vstc://6193
+#EXTINF:-1 tvg-id="探索科學頻道" tvg-name="探索科學頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E7%A7%91%E5%AD%B8%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",探索科學頻道
+vstc://6194
+#EXTINF:-1 tvg-id="探索家庭健康" tvg-name="探索家庭健康" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E5%AE%B6%E5%BA%AD%E5%81%A5%E5%BA%B7.png" group-title="🏵️紀實頻道🏵️",探索家庭健康
+vstc://6195
+#EXTINF:-1 tvg-id="探索動力頻道" tvg-name="探索動力頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%8E%A2%E7%B4%A2%E5%8B%95%E5%8A%9B%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",探索動力頻道
+vstc://6196
+#EXTINF:-1 tvg-id="CNEX紀實頻道" tvg-name="CNEX紀實頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="🏵️紀實頻道🏵️",CNEX紀實頻道
+vstc://6197
+#EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Lifetime.png" group-title="🏵️紀實頻道🏵️",Lifetime
+vstc://6198
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC%20Earth.png" group-title="🏵️紀實頻道🏵️",BBC Earth
+vstc://6199
+#EXTINF:-1 tvg-id="LOVE NATURE" tvg-name="LOVE NATURE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/LOVE%20NATURE.png" group-title="🏵️紀實頻道🏵️",LOVE NATURE
+vstc://6201
+#EXTINF:-1 tvg-id="PET CLUB TV" tvg-name="PET CLUB TV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/PET%20CLUB%20TV.png" group-title="🏵️紀實頻道🏵️",PET CLUB TV
+vstc://6202
+#EXTINF:-1 tvg-id="Travel Channel" tvg-name="Travel Channel" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Travel%20Channel.png" group-title="🏵️紀實頻道🏵️",Travel Channel
+vstc://6204
+#EXTINF:-1 tvg-id="Global Trekker" tvg-name="Global Trekker" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Global%20Trekker.png" group-title="🏵️紀實頻道🏵️",Global Trekker
+vstc://6593
+#EXTINF:-1 tvg-id="BBC Lifestyle HD" tvg-name="BBC Lifestyle HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC%20Lifestyle%20HD.png" group-title="🏵️紀實頻道🏵️",BBC Lifestyle HD
+vstc://6206
+#EXTINF:-1 tvg-id="CN卡通" tvg-name="CN卡通" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CN%E5%8D%A1%E9%80%9A.png" group-title="🏵️少兒頻道🏵️",CN卡通
+vstc://6116
+#EXTINF:-1 tvg-id="Animax" tvg-name="Animax" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Animax.png" group-title="🏵️少兒頻道🏵️",Animax
+vstc://6117
+#EXTINF:-1 tvg-id="CCTV-14 HD" tvg-name="CCTV-14 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-14%20HD.png" group-title="🏵️少兒頻道🏵️",CCTV-14 HD
+vstc://6250
+#EXTINF:-1 tvg-id="Nicke Jr(多音轨)" tvg-name="Nicke Jr(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Nicke%20Jr%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",Nicke Jr(多音轨)
+vstc://6118
+#EXTINF:-1 tvg-id="BBCcbeebies(多音轨)" tvg-name="BBCcbeebies(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBCcbeebies%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",BBCcbeebies(多音轨)
+vstc://6120
+#EXTINF:-1 tvg-id="Nickelodeon(多音轨)" tvg-name="Nickelodeon(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Nickelodeon%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",Nickelodeon(多音轨)
+vstc://6119
+#EXTINF:-1 tvg-id="CARTOONITO(多音轨)" tvg-name="CARTOONITO(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CARTOONITO%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",CARTOONITO(多音轨)
+vstc://6121
+#EXTINF:-1 tvg-id="Dreamworks(多音轨)" tvg-name="Dreamworks(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Dreamworks%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",Dreamworks(多音轨)
+vstc://6122
+#EXTINF:-1 tvg-id="優漫卡通HD" tvg-name="優漫卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%84%AA%E6%BC%AB%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️少兒頻道🏵️",優漫卡通HD
+vstc://6588
+#EXTINF:-1 tvg-id="哈哈炫動HD" tvg-name="哈哈炫動HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%93%88%E5%93%88%E7%82%AB%E5%8B%95HD.png" group-title="🏵️少兒頻道🏵️",哈哈炫動HD
+vstc://6589
+#EXTINF:-1 tvg-id="嘉佳卡通HD" tvg-name="嘉佳卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️少兒頻道🏵️",嘉佳卡通HD
+vstc://6309
+#EXTINF:-1 tvg-id="金鷹卡通HD" tvg-name="金鷹卡通HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%87%91%E9%B7%B9%E5%8D%A1%E9%80%9AHD.png" group-title="🏵️少兒頻道🏵️",金鷹卡通HD
+vstc://6310
+#EXTINF:-1 tvg-id="卡酷少兒HD" tvg-name="卡酷少兒HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%85%92HD.png" group-title="🏵️少兒頻道🏵️",卡酷少兒HD
+vstc://6311
+#EXTINF:-1 tvg-id="TVB 兒童台(多音轨)" tvg-name="TVB 兒童台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVB%20%E5%85%92%E7%AB%A5%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️少兒頻道🏵️",TVB 兒童台(多音轨)
+vstc://6020
+#EXTINF:-1 tvg-id="龍華卡通台" tvg-name="龍華卡通台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%BE%8D%E8%8F%AF%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",龍華卡通台
+vstc://6049
+#EXTINF:-1 tvg-id="東森幼幼台" tvg-name="東森幼幼台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E5%B9%BC%E5%B9%BC%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",東森幼幼台
+vstc://6093
+#EXTINF:-1 tvg-id="曼迪日本台" tvg-name="曼迪日本台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9B%BC%E8%BF%AA%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",曼迪日本台
+vstc://6586
+#EXTINF:-1 tvg-id="MOMO親子台" tvg-name="MOMO親子台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOMO%E8%A6%AA%E5%AD%90%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",MOMO親子台
+vstc://6050
+#EXTINF:-1 tvg-id="MOMO綜合台" tvg-name="MOMO綜合台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MOMO%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",MOMO綜合台
+vstc://6051
+#EXTINF:-1 tvg-id="空中英語教室" tvg-name="空中英語教室" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%A9%BA%E4%B8%AD%E8%8B%B1%E8%AA%9E%E6%95%99%E5%AE%A4.png" group-title="🏵️少兒頻道🏵️",空中英語教室
+vstc://6112
+#EXTINF:-1 tvg-id="ELTV生活英語台" tvg-name="ELTV生活英語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ELTV%E7%94%9F%E6%B4%BB%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="🏵️少兒頻道🏵️",ELTV生活英語台
+vstc://6113
+#EXTINF:-1 tvg-id="LiveABC互動英語頻道" tvg-name="LiveABC互動英語頻道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/LiveABC%E4%BA%92%E5%8B%95%E8%8B%B1%E8%AA%9E%E9%A0%BB%E9%81%93.png" group-title="🏵️少兒頻道🏵️",LiveABC互動英語頻道
+vstc://6115
+#EXTINF:-1 tvg-id="DW" tvg-name="DW" tvg-logo="https://api.huashijie.tv/vstc-media/logos/DW.png" group-title="🏵️新聞頻道🏵️",DW
+vstc://6321
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNN.png" group-title="🏵️新聞頻道🏵️",CNN
+vstc://6208
+#EXTINF:-1 tvg-id="BBC" tvg-name="BBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BBC.png" group-title="🏵️新聞頻道🏵️",BBC
+vstc://6209
+#EXTINF:-1 tvg-id="CNBC" tvg-name="CNBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNBC.png" group-title="🏵️新聞頻道🏵️",CNBC
+vstc://6517
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS.png" group-title="🏵️新聞頻道🏵️",TVBS
+vstc://6210
+#EXTINF:-1 tvg-id="FOX news" tvg-name="FOX news" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FOX%20news.png" group-title="🏵️新聞頻道🏵️",FOX news
+vstc://6137
+#EXTINF:-1 tvg-id="ABC News" tvg-name="ABC News" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ABC%20News.png" group-title="🏵️新聞頻道🏵️",ABC News
+vstc://6320
+#EXTINF:-1 tvg-id="SKY NEWS" tvg-name="SKY NEWS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SKY%20NEWS.png" group-title="🏵️新聞頻道🏵️",SKY NEWS
+vstc://6211
+#EXTINF:-1 tvg-id="TV5Monde" tvg-name="TV5Monde" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV5Monde.png" group-title="🏵️新聞頻道🏵️",TV5Monde
+vstc://6330
+#EXTINF:-1 tvg-id="Euronews" tvg-name="Euronews" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Euronews.png" group-title="🏵️新聞頻道🏵️",Euronews
+vstc://6318
+#EXTINF:-1 tvg-id="FRANCE 24" tvg-name="FRANCE 24" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FRANCE%2024.png" group-title="🏵️新聞頻道🏵️",FRANCE 24
+vstc://6212
+#EXTINF:-1 tvg-id="TVBS-N HD" tvg-name="TVBS-N HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVBS-N%20HD.png" group-title="🏵️新聞頻道🏵️",TVBS-N HD
+vstc://6213
+#EXTINF:-1 tvg-id="CCTV-13 HD" tvg-name="CCTV-13 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-13%20HD.png" group-title="🏵️新聞頻道🏵️",CCTV-13 HD
+vstc://6249
+#EXTINF:-1 tvg-id="연합뉴스TV" tvg-name="연합뉴스TV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV.png" group-title="🏵️新聞頻道🏵️",연합뉴스TV
+vstc://6322
+#EXTINF:-1 tvg-id="Australia ABC News" tvg-name="Australia ABC News" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Australia%20ABC%20News.png" group-title="🏵️新聞頻道🏵️",Australia ABC News
+vstc://6319
+#EXTINF:-1 tvg-id="Россия-24" tvg-name="Россия-24" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-24.png" group-title="🏵️新聞頻道🏵️",Россия-24
+vstc://6329
+#EXTINF:-1 tvg-id="CCTV英語台" tvg-name="CCTV英語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",CCTV英語台
+vstc://6255
+#EXTINF:-1 tvg-id="CCTV法語台" tvg-name="CCTV法語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E6%B3%95%E8%AA%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",CCTV法語台
+vstc://6256
+#EXTINF:-1 tvg-id="CCTV俄語台" tvg-name="CCTV俄語台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E4%BF%84%E8%AA%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",CCTV俄語台
+vstc://6257
+#EXTINF:-1 tvg-id="CCTV阿拉伯" tvg-name="CCTV阿拉伯" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV%E9%98%BF%E6%8B%89%E4%BC%AF.png" group-title="🏵️新聞頻道🏵️",CCTV阿拉伯
+vstc://6259
+#EXTINF:-1 tvg-id="無線新聞台(多音轨)" tvg-name="無線新聞台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%84%A1%E7%B7%9A%E6%96%B0%E8%81%9E%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️新聞頻道🏵️",無線新聞台(多音轨)
+vstc://6011
+#EXTINF:-1 tvg-id="NOW 新聞台(多音轨)" tvg-name="NOW 新聞台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E6%96%B0%E8%81%9E%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️新聞頻道🏵️",NOW 新聞台(多音轨)
+vstc://6012
+#EXTINF:-1 tvg-id="NOW 直播台(多音轨)" tvg-name="NOW 直播台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E7%9B%B4%E6%92%AD%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️新聞頻道🏵️",NOW 直播台(多音轨)
+vstc://6013
+#EXTINF:-1 tvg-id="NOW 財經台(多音轨)" tvg-name="NOW 財經台(多音轨)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20%E8%B2%A1%E7%B6%93%E5%8F%B0%28%E5%A4%9A%E9%9F%B3%E8%BD%A8%29.png" group-title="🏵️新聞頻道🏵️",NOW 財經台(多音轨)
+vstc://6014
+#EXTINF:-1 tvg-id="鳳凰中文台" tvg-name="鳳凰中文台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",鳳凰中文台
+vstc://6027
+#EXTINF:-1 tvg-id="鳳凰香港台" tvg-name="鳳凰香港台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",鳳凰香港台
+vstc://6028
+#EXTINF:-1 tvg-id="鳳凰資訊台" tvg-name="鳳凰資訊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%B3%B3%E5%87%B0%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",鳳凰資訊台
+vstc://6029
+#EXTINF:-1 tvg-id="鏡新聞频道" tvg-name="鏡新聞频道" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%8F%A1%E6%96%B0%E8%81%9E%E9%A2%91%E9%81%93.png" group-title="🏵️新聞頻道🏵️",鏡新聞频道
+vstc://6331
+#EXTINF:-1 tvg-id="公視新聞台" tvg-name="公視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%85%AC%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",公視新聞台
+vstc://6327
+#EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",中天新聞台
+vstc://6214
+#EXTINF:-1 tvg-id="中天新聞二" tvg-name="中天新聞二" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%E4%BA%8C.png" group-title="🏵️新聞頻道🏵️",中天新聞二
+vstc://6317
+#EXTINF:-1 tvg-id="非凡新聞台" tvg-name="非凡新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",非凡新聞台
+vstc://6215
+#EXTINF:-1 tvg-id="東森新聞台" tvg-name="東森新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",東森新聞台
+vstc://6216
+#EXTINF:-1 tvg-id="民視新聞台" tvg-name="民視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",民視新聞台
+vstc://6217
+#EXTINF:-1 tvg-id="年代新聞台" tvg-name="年代新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%B9%B4%E4%BB%A3%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",年代新聞台
+vstc://6218
+#EXTINF:-1 tvg-id="三立新聞台" tvg-name="三立新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",三立新聞台
+vstc://6219
+#EXTINF:-1 tvg-id="三立 iNEWS" tvg-name="三立 iNEWS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%89%E7%AB%8B%20iNEWS.png" group-title="🏵️新聞頻道🏵️",三立 iNEWS
+vstc://6220
+#EXTINF:-1 tvg-id="壹電視新聞" tvg-name="壹電視新聞" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A3%B9%E9%9B%BB%E8%A6%96%E6%96%B0%E8%81%9E.png" group-title="🏵️新聞頻道🏵️",壹電視新聞
+vstc://6221
+#EXTINF:-1 tvg-id="台視新聞台" tvg-name="台視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",台視新聞台
+vstc://6222
+#EXTINF:-1 tvg-id="台視財經台" tvg-name="台視財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%B0%E8%A6%96%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",台視財經台
+vstc://6223
+#EXTINF:-1 tvg-id="華視新聞台" tvg-name="華視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",華視新聞台
+vstc://6224
+#EXTINF:-1 tvg-id="中視新聞台" tvg-name="中視新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",中視新聞台
+vstc://6225
+#EXTINF:-1 tvg-id="中天亞洲台" tvg-name="中天亞洲台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%B8%AD%E5%A4%A9%E4%BA%9E%E6%B4%B2%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",中天亞洲台
+vstc://6226
+#EXTINF:-1 tvg-id="東森財經台" tvg-name="東森財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",東森財經台
+vstc://6227
+#EXTINF:-1 tvg-id="寰宇財經台" tvg-name="寰宇財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",寰宇財經台
+vstc://6228
+#EXTINF:-1 tvg-id="寰宇新聞台" tvg-name="寰宇新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",寰宇新聞台
+vstc://6229
+#EXTINF:-1 tvg-id="第一頻道台" tvg-name="第一頻道台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E9%A0%BB%E9%81%93%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",第一頻道台
+vstc://6114
+#EXTINF:-1 tvg-id="彭博財經台" tvg-name="彭博財經台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%BD%AD%E5%8D%9A%E8%B2%A1%E7%B6%93%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",彭博財經台
+vstc://6230
+#EXTINF:-1 tvg-id="亞洲新聞台" tvg-name="亞洲新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",亞洲新聞台
+vstc://6453
+#EXTINF:-1 tvg-id="今日俄羅斯" tvg-name="今日俄羅斯" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BB%8A%E6%97%A5%E4%BF%84%E7%BE%85%E6%96%AF.png" group-title="🏵️新聞頻道🏵️",今日俄羅斯
+vstc://6231
+#EXTINF:-1 tvg-id="半島新聞台" tvg-name="半島新聞台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8D%8A%E5%B3%B6%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",半島新聞台
+vstc://6232
+#EXTINF:-1 tvg-id="第一財經HD" tvg-name="第一財經HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%AC%AC%E4%B8%80%E8%B2%A1%E7%B6%93HD.png" group-title="🏵️新聞頻道🏵️",第一財經HD
+vstc://6643
+#EXTINF:-1 tvg-id="阿裏郎電視台" tvg-name="阿裏郎電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%98%BF%E8%A3%8F%E9%83%8E%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",阿裏郎電視台
+vstc://6234
+#EXTINF:-1 tvg-id="NHK新聞資訊台" tvg-name="NHK新聞資訊台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NHK%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",NHK新聞資訊台
+vstc://6235
+#EXTINF:-1 tvg-id="寰宇新聞台灣台" tvg-name="寰宇新聞台灣台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png" group-title="🏵️新聞頻道🏵️",寰宇新聞台灣台
+vstc://6236
+#EXTINF:-1 tvg-id="1_HD" tvg-name="1_HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/1_HD.png" group-title="🏵️音樂佛教🏵️",1_HD
+vstc://6583
+#EXTINF:-1 tvg-id="MTV" tvg-name="MTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MTV.png" group-title="🏵️音樂佛教🏵️",MTV
+vstc://6653
+#EXTINF:-1 tvg-id="MTV(IN)" tvg-name="MTV(IN)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MTV%28IN%29.png" group-title="🏵️音樂佛教🏵️",MTV(IN)
+vstc://6632
+#EXTINF:-1 tvg-id="NOW 70s" tvg-name="NOW 70s" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%2070s.png" group-title="🏵️音樂佛教🏵️",NOW 70s
+vstc://6725
+#EXTINF:-1 tvg-id="NOW 80s" tvg-name="NOW 80s" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%2080s.png" group-title="🏵️音樂佛教🏵️",NOW 80s
+vstc://6726
+#EXTINF:-1 tvg-id="NOW ROCK" tvg-name="NOW ROCK" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20ROCK.png" group-title="🏵️音樂佛教🏵️",NOW ROCK
+vstc://6652
+#EXTINF:-1 tvg-id="Makkah" tvg-name="Makkah" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Makkah.png" group-title="🏵️音樂佛教🏵️",Makkah
+vstc://6324
+#EXTINF:-1 tvg-id="Madinah" tvg-name="Madinah" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Madinah.png" group-title="🏵️音樂佛教🏵️",Madinah
+vstc://6323
+#EXTINF:-1 tvg-id="CCTV-15 HD" tvg-name="CCTV-15 HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CCTV-15%20HD.png" group-title="🏵️音樂佛教🏵️",CCTV-15 HD
+vstc://6251
+#EXTINF:-1 tvg-id="人間衛視" tvg-name="人間衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BA%BA%E9%96%93%E8%A1%9B%E8%A6%96.png" group-title="🏵️音樂佛教🏵️",人間衛視
+vstc://6123
+#EXTINF:-1 tvg-id="法國時裝" tvg-name="法國時裝" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%B3%95%E5%9C%8B%E6%99%82%E8%A3%9D.png" group-title="🏵️音樂佛教🏵️",法國時裝
+vstc://6584
+#EXTINF:-1 tvg-id="大愛一台" tvg-name="大愛一台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E6%84%9B%E4%B8%80%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",大愛一台
+vstc://6124
+#EXTINF:-1 tvg-id="大愛二台" tvg-name="大愛二台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A7%E6%84%9B%E4%BA%8C%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",大愛二台
+vstc://6125
+#EXTINF:-1 tvg-id="華藏衛視" tvg-name="華藏衛視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E8%8F%AF%E8%97%8F%E8%A1%9B%E8%A6%96.png" group-title="🏵️音樂佛教🏵️",華藏衛視
+vstc://6126
+#EXTINF:-1 tvg-id="好消息1台" tvg-name="好消息1台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E6%B6%88%E6%81%AF1%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",好消息1台
+vstc://6127
+#EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A5%BD%E6%B6%88%E6%81%AF2%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",好消息2台
+vstc://6128
+#EXTINF:-1 tvg-id="無上師電視" tvg-name="無上師電視" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%84%A1%E4%B8%8A%E5%B8%AB%E9%9B%BB%E8%A6%96.png" group-title="🏵️音樂佛教🏵️",無上師電視
+vstc://6425
+#EXTINF:-1 tvg-id="生命電視台" tvg-name="生命電視台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%94%9F%E5%91%BD%E9%9B%BB%E8%A6%96%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",生命電視台
+vstc://6129
+#EXTINF:-1 tvg-id="佛衛慈悲台" tvg-name="佛衛慈悲台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BD%9B%E8%A1%9B%E6%85%88%E6%82%B2%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",佛衛慈悲台
+vstc://6130
+#EXTINF:-1 tvg-id="古典音樂台" tvg-name="古典音樂台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%8F%A4%E5%85%B8%E9%9F%B3%E6%A8%82%E5%8F%B0.png" group-title="🏵️音樂佛教🏵️",古典音樂台
+vstc://6131
+#EXTINF:-1 tvg-id="風雲音樂HD" tvg-name="風雲音樂HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%A2%A8%E9%9B%B2%E9%9F%B3%E6%A8%82HD.png" group-title="🏵️音樂佛教🏵️",風雲音樂HD
+vstc://6300
+#EXTINF:-1 tvg-id="電影原聲台CMusic" tvg-name="電影原聲台CMusic" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E9%9B%BB%E5%BD%B1%E5%8E%9F%E8%81%B2%E5%8F%B0CMusic.png" group-title="🏵️音樂佛教🏵️",電影原聲台CMusic
+vstc://6132
+#EXTINF:-1 tvg-id="THTmusic" tvg-name="THTmusic" tvg-logo="https://api.huashijie.tv/vstc-media/logos/THTmusic.png" group-title="🏵️音樂佛教🏵️",THTmusic
+vstc://6443
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-name="Mezzo Live HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Mezzo%20Live%20HD.png" group-title="🏵️音樂佛教🏵️",Mezzo Live HD
+vstc://6134
+#EXTINF:-1 tvg-id="FashionBox" tvg-name="FashionBox" tvg-logo="https://api.huashijie.tv/vstc-media/logos/FashionBox.png" group-title="🏵️音樂佛教🏵️",FashionBox
+vstc://6135
+#EXTINF:-1 tvg-id="World Fashion" tvg-name="World Fashion" tvg-logo="https://api.huashijie.tv/vstc-media/logos/World%20Fashion.png" group-title="🏵️音樂佛教🏵️",World Fashion
+vstc://6582
+#EXTINF:-1 tvg-id="KBS 1" tvg-name="KBS 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%201.png" group-title="🏵️韩国頻道🏵️",KBS 1
+vstc://6458
+#EXTINF:-1 tvg-id="KBS 2" tvg-name="KBS 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%202.png" group-title="🏵️韩国頻道🏵️",KBS 2
+vstc://6459
+#EXTINF:-1 tvg-id="MBC" tvg-name="MBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MBC.png" group-title="🏵️韩国頻道🏵️",MBC
+vstc://6460
+#EXTINF:-1 tvg-id="SBS" tvg-name="SBS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SBS.png" group-title="🏵️韩国頻道🏵️",SBS
+vstc://6461
+#EXTINF:-1 tvg-id="YTN" tvg-name="YTN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/YTN.png" group-title="🏵️韩国頻道🏵️",YTN
+vstc://6463
+#EXTINF:-1 tvg-id="MBN" tvg-name="MBN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MBN.png" group-title="🏵️韩国頻道🏵️",MBN
+vstc://6675
+#EXTINF:-1 tvg-id="OCN" tvg-name="OCN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/OCN.png" group-title="🏵️韩国頻道🏵️",OCN
+vstc://6687
+#EXTINF:-1 tvg-id="Mnet" tvg-name="Mnet" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Mnet.png" group-title="🏵️韩国頻道🏵️",Mnet
+vstc://6681
+#EXTINF:-1 tvg-id="iNet" tvg-name="iNet" tvg-logo="https://api.huashijie.tv/vstc-media/logos/iNet.png" group-title="🏵️韩国頻道🏵️",iNet
+vstc://6679
+#EXTINF:-1 tvg-id="JTBC" tvg-name="JTBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/JTBC.png" group-title="🏵️韩国頻道🏵️",JTBC
+vstc://6462
+#EXTINF:-1 tvg-id="채널A" tvg-name="채널A" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%EC%B1%84%EB%84%90A.png" group-title="🏵️韩国頻道🏵️",채널A
+vstc://6676
+#EXTINF:-1 tvg-id="바둑TV" tvg-name="바둑TV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%EB%B0%94%EB%91%91TV.png" group-title="🏵️韩国頻道🏵️",바둑TV
+vstc://6680
+#EXTINF:-1 tvg-id="TV조선" tvg-name="TV조선" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV%EC%A1%B0%EC%84%A0.png" group-title="🏵️韩国頻道🏵️",TV조선
+vstc://6686
+#EXTINF:-1 tvg-id="SBS골프" tvg-name="SBS골프" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SBS%EA%B3%A8%ED%94%84.png" group-title="🏵️韩国頻道🏵️",SBS골프
+vstc://6678
+#EXTINF:-1 tvg-id="JTBC골프" tvg-name="JTBC골프" tvg-logo="https://api.huashijie.tv/vstc-media/logos/JTBC%EA%B3%A8%ED%94%84.png" group-title="🏵️韩国頻道🏵️",JTBC골프
+vstc://6464
+#EXTINF:-1 tvg-id="KBS스포츠" tvg-name="KBS스포츠" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%EC%8A%A4%ED%8F%AC%EC%B8%A0.png" group-title="🏵️韩国頻道🏵️",KBS스포츠
+vstc://6682
+#EXTINF:-1 tvg-id="SBS스포츠" tvg-name="SBS스포츠" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SBS%EC%8A%A4%ED%8F%AC%EC%B8%A0.png" group-title="🏵️韩国頻道🏵️",SBS스포츠
+vstc://6683
+#EXTINF:-1 tvg-id="MBC스포츠+" tvg-name="MBC스포츠+" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MBC%EC%8A%A4%ED%8F%AC%EC%B8%A0%2B.png" group-title="🏵️韩国頻道🏵️",MBC스포츠+
+vstc://6685
+#EXTINF:-1 tvg-id="KBS드라마" tvg-name="KBS드라마" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%EB%93%9C%EB%9D%BC%EB%A7%88.png" group-title="🏵️韩国頻道🏵️",KBS드라마
+vstc://6471
+#EXTINF:-1 tvg-id="KBS JOY" tvg-name="KBS JOY" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20JOY.png" group-title="🏵️韩国頻道🏵️",KBS JOY
+vstc://6469
+#EXTINF:-1 tvg-id="KBS Life" tvg-name="KBS Life" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20Life.png" group-title="🏵️韩国頻道🏵️",KBS Life
+vstc://6468
+#EXTINF:-1 tvg-id="KBS KIDS" tvg-name="KBS KIDS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20KIDS.png" group-title="🏵️韩国頻道🏵️",KBS KIDS
+vstc://6466
+#EXTINF:-1 tvg-id="KBS Story" tvg-name="KBS Story" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20Story.png" group-title="🏵️韩国頻道🏵️",KBS Story
+vstc://6470
+#EXTINF:-1 tvg-id="KBS WORLD" tvg-name="KBS WORLD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20WORLD.png" group-title="🏵️韩国頻道🏵️",KBS WORLD
+vstc://6467
+#EXTINF:-1 tvg-id="KBS NEWSD" tvg-name="KBS NEWSD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/KBS%20NEWSD.png" group-title="🏵️韩国頻道🏵️",KBS NEWSD
+vstc://6465
+#EXTINF:-1 tvg-id="時代劇専門チャンネル" tvg-name="時代劇専門チャンネル" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%99%82%E4%BB%A3%E5%8A%87%E5%B0%82%E9%96%80%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="🏵️日本頻道🏵️",時代劇専門チャンネル
+vstc://6392
+#EXTINF:-1 tvg-id="日本テレビ" tvg-name="日本テレビ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%97%A5%E6%9C%AC%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",日本テレビ
+vstc://6382
+#EXTINF:-1 tvg-id="フジテレビ" tvg-name="フジテレビ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",フジテレビ
+vstc://6386
+#EXTINF:-1 tvg-id="テレビ東京" tvg-name="テレビ東京" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC.png" group-title="🏵️日本頻道🏵️",テレビ東京
+vstc://6385
+#EXTINF:-1 tvg-id="テレビ朝日" tvg-name="テレビ朝日" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E3%83%86%E3%83%AC%E3%83%93%E6%9C%9D%E6%97%A5.png" group-title="🏵️日本頻道🏵️",テレビ朝日
+vstc://6383
+#EXTINF:-1 tvg-id="ゴルフネットワーク" tvg-name="ゴルフネットワーク" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E3%82%B4%E3%83%AB%E3%83%95%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF.png" group-title="🏵️日本頻道🏵️",ゴルフネットワーク
+vstc://6393
+#EXTINF:-1 tvg-id="WOWOWライブ" tvg-name="WOWOWライブ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/WOWOW%E3%83%A9%E3%82%A4%E3%83%96.png" group-title="🏵️日本頻道🏵️",WOWOWライブ
+vstc://6389
+#EXTINF:-1 tvg-id="WOWOWプラス" tvg-name="WOWOWプラス" tvg-logo="https://api.huashijie.tv/vstc-media/logos/WOWOW%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="🏵️日本頻道🏵️",WOWOWプラス
+vstc://6388
+#EXTINF:-1 tvg-id="WOWOWシネマ" tvg-name="WOWOWシネマ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/WOWOW%E3%82%B7%E3%83%8D%E3%83%9E.png" group-title="🏵️日本頻道🏵️",WOWOWシネマ
+vstc://6390
+#EXTINF:-1 tvg-id="TBSテレビ" tvg-name="TBSテレビ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TBS%E3%83%86%E3%83%AC%E3%83%93.png" group-title="🏵️日本頻道🏵️",TBSテレビ
+vstc://6384
+#EXTINF:-1 tvg-id="NHK総合" tvg-name="NHK総合" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NHK%E7%B7%8F%E5%90%88.png" group-title="🏵️日本頻道🏵️",NHK総合
+vstc://6380
+#EXTINF:-1 tvg-id="NHK Eテレ" tvg-name="NHK Eテレ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NHK%20E%E3%83%86%E3%83%AC.png" group-title="🏵️日本頻道🏵️",NHK Eテレ
+vstc://6381
+#EXTINF:-1 tvg-id="BSプレミアム" tvg-name="BSプレミアム" tvg-logo="https://api.huashijie.tv/vstc-media/logos/BS%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0.png" group-title="🏵️日本頻道🏵️",BSプレミアム
+vstc://6387
+#EXTINF:-1 tvg-id="ＢＳアニマックス" tvg-name="ＢＳアニマックス" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%EF%BC%A2%EF%BC%B3%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9.png" group-title="🏵️日本頻道🏵️",ＢＳアニマックス
+vstc://6391
+#EXTINF:-1 tvg-id="チャンネル銀河" tvg-name="チャンネル銀河" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E9%8A%80%E6%B2%B3.png" group-title="🏵️日本頻道🏵️",チャンネル銀河
+vstc://6691
+#EXTINF:-1 tvg-id="TV1" tvg-name="TV1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV1.png" group-title="🏵️马来頻道🏵️",TV1
+vstc://6472
+#EXTINF:-1 tvg-id="TV2" tvg-name="TV2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV2.png" group-title="🏵️马来頻道🏵️",TV2
+vstc://6473
+#EXTINF:-1 tvg-id="TV3" tvg-name="TV3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV3.png" group-title="🏵️马来頻道🏵️",TV3
+vstc://6474
+#EXTINF:-1 tvg-id="TV9" tvg-name="TV9" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TV9.png" group-title="🏵️马来頻道🏵️",TV9
+vstc://6456
+#EXTINF:-1 tvg-id="TVS" tvg-name="TVS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVS.png" group-title="🏵️马来頻道🏵️",TVS
+vstc://6504
+#EXTINF:-1 tvg-id="8TV" tvg-name="8TV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/8TV.png" group-title="🏵️马来頻道🏵️",8TV
+vstc://6476
+#EXTINF:-1 tvg-id="RTM" tvg-name="RTM" tvg-logo="https://api.huashijie.tv/vstc-media/logos/RTM.png" group-title="🏵️马来頻道🏵️",RTM
+vstc://6478
+#EXTINF:-1 tvg-id="NTV7" tvg-name="NTV7" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NTV7.png" group-title="🏵️马来頻道🏵️",NTV7
+vstc://6475
+#EXTINF:-1 tvg-id="AFN" tvg-name="AFN" tvg-logo="https://api.huashijie.tv/vstc-media/logos/AFN.png" group-title="🏵️马来頻道🏵️",AFN
+vstc://6493
+#EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HBO.png" group-title="🏵️马来頻道🏵️",HBO
+vstc://6498
+#EXTINF:-1 tvg-id="GOLF" tvg-name="GOLF" tvg-logo="https://api.huashijie.tv/vstc-media/logos/GOLF.png" group-title="🏵️马来頻道🏵️",GOLF
+vstc://6518
+#EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HGTV.png" group-title="🏵️马来頻道🏵️",HGTV
+vstc://6499
+#EXTINF:-1 tvg-id="CNBC" tvg-name="CNBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNBC.png" group-title="🏵️马来頻道🏵️",CNBC
+vstc://6517
+#EXTINF:-1 tvg-id="Suntv" tvg-name="Suntv" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Suntv.png" group-title="🏵️马来頻道🏵️",Suntv
+vstc://6502
+#EXTINF:-1 tvg-id="愛奇藝" tvg-name="愛奇藝" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%84%9B%E5%A5%87%E8%97%9D.png" group-title="🏵️马来頻道🏵️",愛奇藝
+vstc://6495
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="🏵️马来頻道🏵️",翡翠台
+vstc://6503
+#EXTINF:-1 tvg-id="欢喜台" tvg-name="欢喜台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E6%AC%A2%E5%96%9C%E5%8F%B0.png" group-title="🏵️马来頻道🏵️",欢喜台
+vstc://6505
+#EXTINF:-1 tvg-id="TVokey" tvg-name="TVokey" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TVokey.png" group-title="🏵️马来頻道🏵️",TVokey
+vstc://6479
+#EXTINF:-1 tvg-id="Starvijay" tvg-name="Starvijay" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Starvijay.png" group-title="🏵️马来頻道🏵️",Starvijay
+vstc://6500
+#EXTINF:-1 tvg-id="ZEEcinema" tvg-name="ZEEcinema" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ZEEcinema.png" group-title="🏵️马来頻道🏵️",ZEEcinema
+vstc://6497
+#EXTINF:-1 tvg-id="Discovery" tvg-name="Discovery" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Discovery.png" group-title="🏵️马来頻道🏵️",Discovery
+vstc://6488
+#EXTINF:-1 tvg-id="Tvalhijrah" tvg-name="Tvalhijrah" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Tvalhijrah.png" group-title="🏵️马来頻道🏵️",Tvalhijrah
+vstc://6480
+#EXTINF:-1 tvg-id="Discoveryasia" tvg-name="Discoveryasia" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Discoveryasia.png" group-title="🏵️马来頻道🏵️",Discoveryasia
+vstc://6489
+#EXTINF:-1 tvg-id="Astro_QJ" tvg-name="Astro_QJ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_QJ.png" group-title="🏵️马来頻道🏵️",Astro_QJ
+vstc://6508
+#EXTINF:-1 tvg-id="Astro_Boo" tvg-name="Astro_Boo" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Boo.png" group-title="🏵️马来頻道🏵️",Astro_Boo
+vstc://6501
+#EXTINF:-1 tvg-id="Astro_Aod" tvg-name="Astro_Aod" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Aod.png" group-title="🏵️马来頻道🏵️",Astro_Aod
+vstc://6492
+#EXTINF:-1 tvg-id="Astro_Aec" tvg-name="Astro_Aec" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Aec.png" group-title="🏵️马来頻道🏵️",Astro_Aec
+vstc://6509
+#EXTINF:-1 tvg-id="Astro_Ria" tvg-name="Astro_Ria" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Ria.png" group-title="🏵️马来頻道🏵️",Astro_Ria
+vstc://6515
+#EXTINF:-1 tvg-id="Astro_Aura" tvg-name="Astro_Aura" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Aura.png" group-title="🏵️马来頻道🏵️",Astro_Aura
+vstc://6484
+#EXTINF:-1 tvg-id="Astro_Rania" tvg-name="Astro_Rania" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Rania.png" group-title="🏵️马来頻道🏵️",Astro_Rania
+vstc://6486
+#EXTINF:-1 tvg-id="Astro_Awani" tvg-name="Astro_Awani" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Awani.png" group-title="🏵️马来頻道🏵️",Astro_Awani
+vstc://6487
+#EXTINF:-1 tvg-id="Astro_Ceria" tvg-name="Astro_Ceria" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Ceria.png" group-title="🏵️马来頻道🏵️",Astro_Ceria
+vstc://6507
+#EXTINF:-1 tvg-id="Astro_Oasis" tvg-name="Astro_Oasis" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Oasis.png" group-title="🏵️马来頻道🏵️",Astro_Oasis
+vstc://6506
+#EXTINF:-1 tvg-id="Astro_Citra" tvg-name="Astro_Citra" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Citra.png" group-title="🏵️马来頻道🏵️",Astro_Citra
+vstc://6514
+#EXTINF:-1 tvg-id="Astro_Prima" tvg-name="Astro_Prima" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Prima.png" group-title="🏵️马来頻道🏵️",Astro_Prima
+vstc://6519
+#EXTINF:-1 tvg-id="Astro_Arena" tvg-name="Astro_Arena" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arena.png" group-title="🏵️马来頻道🏵️",Astro_Arena
+vstc://6482
+#EXTINF:-1 tvg-id="Astro_Arena2" tvg-name="Astro_Arena2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arena2.png" group-title="🏵️马来頻道🏵️",Astro_Arena2
+vstc://6483
+#EXTINF:-1 tvg-id="Astro_Vellithirai" tvg-name="Astro_Vellithirai" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Vellithirai.png" group-title="🏵️马来頻道🏵️",Astro_Vellithirai
+vstc://6494
+#EXTINF:-1 tvg-id="Astro_Arenbola" tvg-name="Astro_Arenbola" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arenbola.png" group-title="🏵️马来頻道🏵️",Astro_Arenbola
+vstc://6520
+#EXTINF:-1 tvg-id="Astro_Arenbola2" tvg-name="Astro_Arenbola2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Arenbola2.png" group-title="🏵️马来頻道🏵️",Astro_Arenbola2
+vstc://6521
+#EXTINF:-1 tvg-id="Astro_Football" tvg-name="Astro_Football" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Football.png" group-title="🏵️马来頻道🏵️",Astro_Football
+vstc://6513
+#EXTINF:-1 tvg-id="Astro_Badminton" tvg-name="Astro_Badminton" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Badminton.png" group-title="🏵️马来頻道🏵️",Astro_Badminton
+vstc://6512
+#EXTINF:-1 tvg-id="Astro_Sports puls" tvg-name="Astro_Sports puls" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Sports%20puls.png" group-title="🏵️马来頻道🏵️",Astro_Sports puls
+vstc://6516
+#EXTINF:-1 tvg-id="Astro_Premier league1" tvg-name="Astro_Premier league1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Premier%20league1.png" group-title="🏵️马来頻道🏵️",Astro_Premier league1
+vstc://6510
+#EXTINF:-1 tvg-id="Astro_Premier league2" tvg-name="Astro_Premier league2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Astro_Premier%20league2.png" group-title="🏵️马来頻道🏵️",Astro_Premier league2
+vstc://6511
+#EXTINF:-1 tvg-id="ZEETV" tvg-name="ZEETV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ZEETV.png" group-title="🏵️印度頻道🏵️",ZEETV
+vstc://6709
+#EXTINF:-1 tvg-id="STAR MAA" tvg-name="STAR MAA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20MAA.png" group-title="🏵️印度頻道🏵️",STAR MAA
+vstc://6704
+#EXTINF:-1 tvg-id="MTV India" tvg-name="MTV India" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MTV%20India.png" group-title="🏵️印度頻道🏵️",MTV India
+vstc://6632
+#EXTINF:-1 tvg-id="STAR Puls" tvg-name="STAR Puls" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20Puls.png" group-title="🏵️印度頻道🏵️",STAR Puls
+vstc://6693
+#EXTINF:-1 tvg-id="STAR GOLD" tvg-name="STAR GOLD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20GOLD.png" group-title="🏵️印度頻道🏵️",STAR GOLD
+vstc://6700
+#EXTINF:-1 tvg-id="STAR GOLD2" tvg-name="STAR GOLD2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20GOLD2.png" group-title="🏵️印度頻道🏵️",STAR GOLD2
+vstc://6701
+#EXTINF:-1 tvg-id="STAR MOVIE" tvg-name="STAR MOVIE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20MOVIE.png" group-title="🏵️印度頻道🏵️",STAR MOVIE
+vstc://6698
+#EXTINF:-1 tvg-id="STAR VIJAY" tvg-name="STAR VIJAY" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20VIJAY.png" group-title="🏵️印度頻道🏵️",STAR VIJAY
+vstc://6707
+#EXTINF:-1 tvg-id="STAR BHARAT" tvg-name="STAR BHARAT" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20BHARAT.png" group-title="🏵️印度頻道🏵️",STAR BHARAT
+vstc://6705
+#EXTINF:-1 tvg-id="STAR SPORTS1" tvg-name="STAR SPORTS1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORTS1.png" group-title="🏵️印度頻道🏵️",STAR SPORTS1
+vstc://6696
+#EXTINF:-1 tvg-id="STAR SPORTS2" tvg-name="STAR SPORTS2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORTS2.png" group-title="🏵️印度頻道🏵️",STAR SPORTS2
+vstc://6697
+#EXTINF:-1 tvg-id="STAR MOVIES SLT" tvg-name="STAR MOVIES SLT" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20MOVIES%20SLT.png" group-title="🏵️印度頻道🏵️",STAR MOVIES SLT
+vstc://6699
+#EXTINF:-1 tvg-id="STAR MAA MOVIES" tvg-name="STAR MAA MOVIES" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20MAA%20MOVIES.png" group-title="🏵️印度頻道🏵️",STAR MAA MOVIES
+vstc://6703
+#EXTINF:-1 tvg-id="STAR GOLD SELECT" tvg-name="STAR GOLD SELECT" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20GOLD%20SELECT.png" group-title="🏵️印度頻道🏵️",STAR GOLD SELECT
+vstc://6702
+#EXTINF:-1 tvg-id="STAR VIJAY Super" tvg-name="STAR VIJAY Super" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20VIJAY%20Super.png" group-title="🏵️印度頻道🏵️",STAR VIJAY Super
+vstc://6708
+#EXTINF:-1 tvg-id="STAR SPORT SELECT1" tvg-name="STAR SPORT SELECT1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORT%20SELECT1.png" group-title="🏵️印度頻道🏵️",STAR SPORT SELECT1
+vstc://6694
+#EXTINF:-1 tvg-id="STAR SPORT SELECT2" tvg-name="STAR SPORT SELECT2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/STAR%20SPORT%20SELECT2.png" group-title="🏵️印度頻道🏵️",STAR SPORT SELECT2
+vstc://6695
+#EXTINF:-1 tvg-id="TNTSports 1" tvg-name="TNTSports 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%201.png" group-title="🏵️英國頻道🏵️",TNTSports 1
+vstc://6446
+#EXTINF:-1 tvg-id="TNTSports 2" tvg-name="TNTSports 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%202.png" group-title="🏵️英國頻道🏵️",TNTSports 2
+vstc://6447
+#EXTINF:-1 tvg-id="TNTSports 3" tvg-name="TNTSports 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%203.png" group-title="🏵️英國頻道🏵️",TNTSports 3
+vstc://6448
+#EXTINF:-1 tvg-id="TNTSports 4" tvg-name="TNTSports 4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TNTSports%204.png" group-title="🏵️英國頻道🏵️",TNTSports 4
+vstc://6449
+#EXTINF:-1 tvg-id="Skysports F1" tvg-name="Skysports F1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20F1.png" group-title="🏵️英國頻道🏵️",Skysports F1
+vstc://6440
+#EXTINF:-1 tvg-id="Skysports Mix" tvg-name="Skysports Mix" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Mix.png" group-title="🏵️英國頻道🏵️",Skysports Mix
+vstc://6444
+#EXTINF:-1 tvg-id="Skysports Golf" tvg-name="Skysports Golf" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Golf.png" group-title="🏵️英國頻道🏵️",Skysports Golf
+vstc://6439
+#EXTINF:-1 tvg-id="Skysports News" tvg-name="Skysports News" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20News.png" group-title="🏵️英國頻道🏵️",Skysports News
+vstc://6435
+#EXTINF:-1 tvg-id="Skysports Plus" tvg-name="Skysports Plus" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Plus.png" group-title="🏵️英國頻道🏵️",Skysports Plus
+vstc://6741
+#EXTINF:-1 tvg-id="Skysports Action" tvg-name="Skysports Action" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Action.png" group-title="🏵️英國頻道🏵️",Skysports Action
+vstc://6442
+#EXTINF:-1 tvg-id="Skysports Racing" tvg-name="Skysports Racing" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Racing.png" group-title="🏵️英國頻道🏵️",Skysports Racing
+vstc://6445
+#EXTINF:-1 tvg-id="Skysports Tennis" tvg-name="Skysports Tennis" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Tennis.png" group-title="🏵️英國頻道🏵️",Skysports Tennis
+vstc://6684
+#EXTINF:-1 tvg-id="Skysports Cricket" tvg-name="Skysports Cricket" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Cricket.png" group-title="🏵️英國頻道🏵️",Skysports Cricket
+vstc://6438
+#EXTINF:-1 tvg-id="Skysports Football" tvg-name="Skysports Football" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Football.png" group-title="🏵️英國頻道🏵️",Skysports Football
+vstc://6437
+#EXTINF:-1 tvg-id="Skysports Mainevent" tvg-name="Skysports Mainevent" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Mainevent.png" group-title="🏵️英國頻道🏵️",Skysports Mainevent
+vstc://6436
+#EXTINF:-1 tvg-id="Skysports Premierleague" tvg-name="Skysports Premierleague" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Skysports%20Premierleague.png" group-title="🏵️英國頻道🏵️",Skysports Premierleague
+vstc://6434
+#EXTINF:-1 tvg-id="3 เอชดี" tvg-name="3 เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/3%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",3 เอชดี
+vstc://6607
+#EXTINF:-1 tvg-id="5 เอชดี" tvg-name="5 เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/5%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",5 เอชดี
+vstc://6594
+#EXTINF:-1 tvg-id="7 เอชดี" tvg-name="7 เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/7%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",7 เอชดี
+vstc://6609
+#EXTINF:-1 tvg-id="เจเคเอ็น 18" tvg-name="เจเคเอ็น 18" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%80%E0%B8%88%E0%B9%80%E0%B8%84%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%2018.png" group-title="🏵️泰國頻道🏵️",เจเคเอ็น 18
+vstc://6597
+#EXTINF:-1 tvg-id="เนชั่น ชาแนล" tvg-name="เนชั่น ชาแนล" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99%20%E0%B8%8A%E0%B8%B2%E0%B9%81%E0%B8%99%E0%B8%A5.png" group-title="🏵️泰國頻道🏵️",เนชั่น ชาแนล
+vstc://6598
+#EXTINF:-1 tvg-id="เวิร์คพอยท์" tvg-name="เวิร์คพอยท์" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%80%E0%B8%A7%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%84%E0%B8%9E%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B9%8C.png" group-title="🏵️泰國頻道🏵️",เวิร์คพอยท์
+vstc://6599
+#EXTINF:-1 tvg-id="เอ็นบีที 2 เอชดี" tvg-name="เอ็นบีที 2 เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%B5%E0%B8%97%E0%B8%B5%202%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",เอ็นบีที 2 เอชดี
+vstc://6591
+#EXTINF:-1 tvg-id="เอ็มคอท เอชดี 30" tvg-name="เอ็มคอท เอชดี 30" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B8%84%E0%B8%AD%E0%B8%97%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5%2030.png" group-title="🏵️泰國頻道🏵️",เอ็มคอท เอชดี 30
+vstc://6604
+#EXTINF:-1 tvg-id="ไทไชโย" tvg-name="ไทไชโย" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%84%E0%B8%97%E0%B9%84%E0%B8%8A%E0%B9%82%E0%B8%A2.png" group-title="🏵️泰國頻道🏵️",ไทไชโย
+vstc://6615
+#EXTINF:-1 tvg-id="โมโน 29" tvg-name="โมโน 29" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%82%E0%B8%A1%E0%B9%82%E0%B8%99%2029.png" group-title="🏵️泰國頻道🏵️",โมโน 29
+vstc://6603
+#EXTINF:-1 tvg-id="ไทยพีบีเอส เอชดี" tvg-name="ไทยพีบีเอส เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%9E%E0%B8%B5%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",ไทยพีบีเอส เอชดี
+vstc://6592
+#EXTINF:-1 tvg-id="ไทยรัฐทีวี เอชดี" tvg-name="ไทยรัฐทีวี เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",ไทยรัฐทีวี เอชดี
+vstc://6606
+#EXTINF:-1 tvg-id="ทรู ปลูกปัญญา" tvg-name="ทรู ปลูกปัญญา" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%97%E0%B8%A3%E0%B8%B9%20%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2.png" group-title="🏵️泰國頻道🏵️",ทรู ปลูกปัญญา
+vstc://6628
+#EXTINF:-1 tvg-id="ยาตีมทีวี" tvg-name="ยาตีมทีวี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%A2%E0%B8%B2%E0%B8%95%E0%B8%B5%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",ยาตีมทีวี
+vstc://6623
+#EXTINF:-1 tvg-id="จีเอ็มเอ็ม 25" tvg-name="จีเอ็มเอ็ม 25" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%88%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%2025.png" group-title="🏵️泰國頻道🏵️",จีเอ็มเอ็ม 25
+vstc://6601
+#EXTINF:-1 tvg-id="ช่อง 8" tvg-name="ช่อง 8" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%208.png" group-title="🏵️泰國頻道🏵️",ช่อง 8
+vstc://6602
+#EXTINF:-1 tvg-id="ซีเอ็นเอ็น" tvg-name="ซีเอ็นเอ็น" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%8B%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99.png" group-title="🏵️泰國頻道🏵️",ซีเอ็นเอ็น
+vstc://6624
+#EXTINF:-1 tvg-id="ทรูโฟร์ยู" tvg-name="ทรูโฟร์ยู" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%97%E0%B8%A3%E0%B8%B9%E0%B9%82%E0%B8%9F%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B8%B9.png" group-title="🏵️泰國頻道🏵️",ทรูโฟร์ยู
+vstc://6600
+#EXTINF:-1 tvg-id="ทีพีทีวี" tvg-name="ทีพีทีวี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%97%E0%B8%B5%E0%B8%9E%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",ทีพีทีวี
+vstc://6619
+#EXTINF:-1 tvg-id="ท็อปนิวส์" tvg-name="ท็อปนิวส์" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B9%8C.png" group-title="🏵️泰國頻道🏵️",ท็อปนิวส์
+vstc://6625
+#EXTINF:-1 tvg-id="ทีเอ็นเอ็น" tvg-name="ทีเอ็นเอ็น" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%97%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99.png" group-title="🏵️泰國頻道🏵️",ทีเอ็นเอ็น
+vstc://6596
+#EXTINF:-1 tvg-id="ไวท์แชนแนล" tvg-name="ไวท์แชนแนล" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B9%84%E0%B8%A7%E0%B8%97%E0%B9%8C%E0%B9%81%E0%B8%8A%E0%B8%99%E0%B9%81%E0%B8%99%E0%B8%A5.png" group-title="🏵️泰國頻道🏵️",ไวท์แชนแนล
+vstc://6630
+#EXTINF:-1 tvg-id="การ์ตูนคลับแชนเนล" tvg-name="การ์ตูนคลับแชนเนล" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B9%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B9%81%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%A5.png" group-title="🏵️泰國頻道🏵️",การ์ตูนคลับแชนเนล
+vstc://6627
+#EXTINF:-1 tvg-id="บูมเมอแรง" tvg-name="บูมเมอแรง" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%9A%E0%B8%B9%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B9%81%E0%B8%A3%E0%B8%87.png" group-title="🏵️泰國頻道🏵️",บูมเมอแรง
+vstc://6622
+#EXTINF:-1 tvg-id="พีพีทีวี เอชดี" tvg-name="พีพีทีวี เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%9E%E0%B8%B5%E0%B8%9E%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",พีพีทีวี เอชดี
+vstc://6610
+#EXTINF:-1 tvg-id="ราม่า แชลเนล" tvg-name="ราม่า แชลเนล" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20%E0%B9%81%E0%B8%8A%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B8%A5.png" group-title="🏵️泰國頻道🏵️",ราม่า แชลเนล
+vstc://6617
+#EXTINF:-1 tvg-id="วัน เอชดี 31" tvg-name="วัน เอชดี 31" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%A7%E0%B8%B1%E0%B8%99%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5%2031.png" group-title="🏵️泰國頻道🏵️",วัน เอชดี 31
+vstc://6605
+#EXTINF:-1 tvg-id="ธรรมะทีวี" tvg-name="ธรรมะทีวี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",ธรรมะทีวี
+vstc://6611
+#EXTINF:-1 tvg-id="อมรินทร์ ทีวี เอชดี" tvg-name="อมรินทร์ ทีวี เอชดี" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E0%B8%AD%E0%B8%A1%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%20%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5%20%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5.png" group-title="🏵️泰國頻道🏵️",อมรินทร์ ทีวี เอชดี
+vstc://6608
+#EXTINF:-1 tvg-id="CBC" tvg-name="CBC" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CBC.png" group-title="🏵️加拿大頻道🏵️",CBC
+vstc://6621
+#EXTINF:-1 tvg-id="CTV" tvg-name="CTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CTV.png" group-title="🏵️加拿大頻道🏵️",CTV
+vstc://6616
+#EXTINF:-1 tvg-id="GLB" tvg-name="GLB" tvg-logo="https://api.huashijie.tv/vstc-media/logos/GLB.png" group-title="🏵️加拿大頻道🏵️",GLB
+vstc://6618
+#EXTINF:-1 tvg-id="SN1" tvg-name="SN1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SN1.png" group-title="🏵️加拿大頻道🏵️",SN1
+vstc://6629
+#EXTINF:-1 tvg-id="SNE" tvg-name="SNE" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SNE.png" group-title="🏵️加拿大頻道🏵️",SNE
+vstc://6724
+#EXTINF:-1 tvg-id="MLB" tvg-name="MLB" tvg-logo="https://api.huashijie.tv/vstc-media/logos/MLB.png" group-title="🏵️加拿大頻道🏵️",MLB
+vstc://6612
+#EXTINF:-1 tvg-id="TSN1" tvg-name="TSN1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN1.png" group-title="🏵️加拿大頻道🏵️",TSN1
+vstc://6719
+#EXTINF:-1 tvg-id="TSN2" tvg-name="TSN2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN2.png" group-title="🏵️加拿大頻道🏵️",TSN2
+vstc://6720
+#EXTINF:-1 tvg-id="TSN3" tvg-name="TSN3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN3.png" group-title="🏵️加拿大頻道🏵️",TSN3
+vstc://6721
+#EXTINF:-1 tvg-id="TSN4" tvg-name="TSN4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN4.png" group-title="🏵️加拿大頻道🏵️",TSN4
+vstc://6722
+#EXTINF:-1 tvg-id="TSN5" tvg-name="TSN5" tvg-logo="https://api.huashijie.tv/vstc-media/logos/TSN5.png" group-title="🏵️加拿大頻道🏵️",TSN5
+vstc://6723
+#EXTINF:-1 tvg-id="SN360" tvg-name="SN360" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SN360.png" group-title="🏵️加拿大頻道🏵️",SN360
+vstc://6620
+#EXTINF:-1 tvg-id="НТВ" tvg-name="НТВ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9D%D0%A2%D0%92.png" group-title="🏵️俄羅斯頻道🏵️",НТВ
+vstc://6728
+#EXTINF:-1 tvg-id="1_HD" tvg-name="1_HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/1_HD.png" group-title="🏵️俄羅斯頻道🏵️",1_HD
+vstc://6583
+#EXTINF:-1 tvg-id="везда" tvg-name="везда" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.png" group-title="🏵️俄羅斯頻道🏵️",везда
+vstc://6729
+#EXTINF:-1 tvg-id="Футбол" tvg-name="Футбол" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB.png" group-title="🏵️俄羅斯頻道🏵️",Футбол
+vstc://6730
+#EXTINF:-1 tvg-id="ULTRA HD" tvg-name="ULTRA HD" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ULTRA%20HD.png" group-title="🏵️俄羅斯頻道🏵️",ULTRA HD
+vstc://6731
+#EXTINF:-1 tvg-id="Hollywood" tvg-name="Hollywood" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Hollywood.png" group-title="🏵️俄羅斯頻道🏵️",Hollywood
+vstc://6733
+#EXTINF:-1 tvg-id="Star Cinema" tvg-name="Star Cinema" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Star%20Cinema.png" group-title="🏵️俄羅斯頻道🏵️",Star Cinema
+vstc://6732
+#EXTINF:-1 tvg-id="Матч ТВ" tvg-name="Матч ТВ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%B0%D1%82%D1%87%20%D0%A2%D0%92.png" group-title="🏵️俄羅斯頻道🏵️",Матч ТВ
+vstc://6307
+#EXTINF:-1 tvg-id="МАТЧ! БОЕЦ" tvg-name="МАТЧ! БОЕЦ" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%91%D0%9E%D0%95%D0%A6.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! БОЕЦ
+vstc://6734
+#EXTINF:-1 tvg-id="МАТЧ! ИГРА" tvg-name="МАТЧ! ИГРА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%98%D0%93%D0%A0%D0%90.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! ИГРА
+vstc://6735
+#EXTINF:-1 tvg-id="МАТЧ! АРЕНА" tvg-name="МАТЧ! АРЕНА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%90%D0%A0%D0%95%D0%9D%D0%90.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! АРЕНА
+vstc://6736
+#EXTINF:-1 tvg-id="МАТЧ! СТРАНА" tvg-name="МАТЧ! СТРАНА" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A1%D0%A2%D0%A0%D0%90%D0%9D%D0%90.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! СТРАНА
+vstc://6737
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 1" tvg-name="МАТЧ! ФУТБОЛ 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%201.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! ФУТБОЛ 1
+vstc://6738
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 2" tvg-name="МАТЧ! ФУТБОЛ 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%202.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! ФУТБОЛ 2
+vstc://6739
+#EXTINF:-1 tvg-id="МАТЧ! ФУТБОЛ 3" tvg-name="МАТЧ! ФУТБОЛ 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%D0%9C%D0%90%D0%A2%D0%A7%21%20%D0%A4%D0%A3%D0%A2%D0%91%D0%9E%D0%9B%203.png" group-title="🏵️俄羅斯頻道🏵️",МАТЧ! ФУТБОЛ 3
+vstc://6740
+#EXTINF:-1 tvg-id="cmp" tvg-name="cmp" tvg-logo="https://api.huashijie.tv/vstc-media/logos/cmp.png" group-title="🏵️新加坡頻道🏵️",CM+(多音轨)
+vstc://6431
+#EXTINF:-1 tvg-id="E樂" tvg-name="E樂" tvg-logo="https://api.huashijie.tv/vstc-media/logos/E%E6%A8%82.png" group-title="🏵️新加坡頻道🏵️",E樂(多音轨)
+vstc://6432
+#EXTINF:-1 tvg-id="佳樂" tvg-name="佳樂" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E4%BD%B3%E6%A8%82.png" group-title="🏵️新加坡頻道🏵️",佳樂(多音轨)
+vstc://6646
+#EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://api.huashijie.tv/vstc-media/logos/CNA.png" group-title="🏵️新加坡頻道🏵️",CNA
+vstc://6453
+#EXTINF:-1 tvg-id="Suria" tvg-name="Suria" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Suria.png" group-title="🏵️新加坡頻道🏵️",Suria
+vstc://6454
+#EXTINF:-1 tvg-id="SPOTV" tvg-name="SPOTV" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SPOTV.png" group-title="🏵️新加坡頻道🏵️",SPOTV
+vstc://6419
+#EXTINF:-1 tvg-id="SPOTV2" tvg-name="SPOTV2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/SPOTV2.png" group-title="🏵️新加坡頻道🏵️",SPOTV2
+vstc://6420
+#EXTINF:-1 tvg-id="Now Jelli" tvg-name="Now Jelli" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Now%20Jelli.png" group-title="🏵️新加坡頻道🏵️",Now Jelli
+vstc://6647
+#EXTINF:-1 tvg-id="HITS" tvg-name="HITS" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HITS.png" group-title="🏵️新加坡頻道🏵️",HITS
+vstc://6430
+#EXTINF:-1 tvg-id="NOW 70s" tvg-name="NOW 70s" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%2070s.png" group-title="🏵️新加坡頻道🏵️",NOW 70s
+vstc://6725
+#EXTINF:-1 tvg-id="NOW 80s" tvg-name="NOW 80s" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%2080s.png" group-title="🏵️新加坡頻道🏵️",NOW 80s
+vstc://6726
+#EXTINF:-1 tvg-id="W-Sport" tvg-name="W-Sport" tvg-logo="https://api.huashijie.tv/vstc-media/logos/W-Sport.png" group-title="🏵️新加坡頻道🏵️",W-Sport
+vstc://6727
+#EXTINF:-1 tvg-id="NOW ROCK" tvg-name="NOW ROCK" tvg-logo="https://api.huashijie.tv/vstc-media/logos/NOW%20ROCK.png" group-title="🏵️新加坡頻道🏵️",NOW ROCK
+vstc://6652
+#EXTINF:-1 tvg-id="HITS now" tvg-name="HITS now" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HITS%20now.png" group-title="🏵️新加坡頻道🏵️",HITS now
+vstc://6648
+#EXTINF:-1 tvg-id="HitsMovies" tvg-name="HitsMovies" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HitsMovies.png" group-title="🏵️新加坡頻道🏵️",HitsMovies
+vstc://6429
+#EXTINF:-1 tvg-id="Vasantham" tvg-name="Vasantham" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Vasantham.png" group-title="🏵️新加坡頻道🏵️",Vasantham
+vstc://6455
+#EXTINF:-1 tvg-id="Channel5" tvg-name="Channel5" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Channel5.png" group-title="🏵️新加坡頻道🏵️",Channel5
+vstc://6450
+#EXTINF:-1 tvg-id="Channel8" tvg-name="Channel8" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Channel8.png" group-title="🏵️新加坡頻道🏵️",Channel8
+vstc://6451
+#EXTINF:-1 tvg-id="ChannelU" tvg-name="ChannelU" tvg-logo="https://api.huashijie.tv/vstc-media/logos/ChannelU.png" group-title="🏵️新加坡頻道🏵️",ChannelU
+vstc://6452
+#EXTINF:-1 tvg-id="天映頻道(SG)" tvg-name="天映頻道(SG)" tvg-logo="https://api.huashijie.tv/vstc-media/logos/%E5%A4%A9%E6%98%A0%E9%A0%BB%E9%81%93%28SG%29.png" group-title="🏵️新加坡頻道🏵️",天映頻道(SG)
+vstc://6410
+#EXTINF:-1 tvg-id="HUB 都會台" tvg-name="HUB 都會台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HUB%20%E9%83%BD%E6%9C%83%E5%8F%B0.png" group-title="🏵️新加坡頻道🏵️",HUB 都會台
+vstc://6403
+#EXTINF:-1 tvg-id="HUB 娛家台" tvg-name="HUB 娛家台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HUB%20%E5%A8%9B%E5%AE%B6%E5%8F%B0.png" group-title="🏵️新加坡頻道🏵️",HUB 娛家台
+vstc://6409
+#EXTINF:-1 tvg-id="HUB 如意台" tvg-name="HUB 如意台" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HUB%20%E5%A6%82%E6%84%8F%E5%8F%B0.png" group-title="🏵️新加坡頻道🏵️",HUB 如意台
+vstc://6677
+#EXTINF:-1 tvg-id="HubPremier1" tvg-name="HubPremier1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubPremier1.png" group-title="🏵️新加坡頻道🏵️",HubPremier1
+vstc://6411
+#EXTINF:-1 tvg-id="HubPremier2" tvg-name="HubPremier2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubPremier2.png" group-title="🏵️新加坡頻道🏵️",HubPremier2
+vstc://6412
+#EXTINF:-1 tvg-id="HubSports_1" tvg-name="HubSports_1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_1.png" group-title="🏵️新加坡頻道🏵️",HubSports_1
+vstc://6404
+#EXTINF:-1 tvg-id="HubSports_2" tvg-name="HubSports_2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_2.png" group-title="🏵️新加坡頻道🏵️",HubSports_2
+vstc://6405
+#EXTINF:-1 tvg-id="HubSports_3" tvg-name="HubSports_3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_3.png" group-title="🏵️新加坡頻道🏵️",HubSports_3
+vstc://6406
+#EXTINF:-1 tvg-id="HubSports_4" tvg-name="HubSports_4" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_4.png" group-title="🏵️新加坡頻道🏵️",HubSports_4
+vstc://6407
+#EXTINF:-1 tvg-id="HubSports_5" tvg-name="HubSports_5" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_5.png" group-title="🏵️新加坡頻道🏵️",HubSports_5
+vstc://6408
+#EXTINF:-1 tvg-id="HubSports_6" tvg-name="HubSports_6" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_6.png" group-title="🏵️新加坡頻道🏵️",HubSports_6
+vstc://6426
+#EXTINF:-1 tvg-id="HubSports_7" tvg-name="HubSports_7" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_7.png" group-title="🏵️新加坡頻道🏵️",HubSports_7
+vstc://6427
+#EXTINF:-1 tvg-id="HubSports_8" tvg-name="HubSports_8" tvg-logo="https://api.huashijie.tv/vstc-media/logos/HubSports_8.png" group-title="🏵️新加坡頻道🏵️",HubSports_8
+vstc://6428
+#EXTINF:-1 tvg-id="Fight Sports" tvg-name="Fight Sports" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Fight%20Sports.png" group-title="🏵️新加坡頻道🏵️",Fight Sports
+vstc://6688
+#EXTINF:-1 tvg-id="Beinsports 1" tvg-name="Beinsports 1" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%201.png" group-title="🏵️新加坡頻道🏵️",Beinsports 1
+vstc://6421
+#EXTINF:-1 tvg-id="Beinsports 2" tvg-name="Beinsports 2" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%202.png" group-title="🏵️新加坡頻道🏵️",Beinsports 2
+vstc://6422
+#EXTINF:-1 tvg-id="Beinsports 3" tvg-name="Beinsports 3" tvg-logo="https://api.huashijie.tv/vstc-media/logos/Beinsports%203.png" group-title="🏵️新加坡頻道🏵️",Beinsports 3
+vstc://6423
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",XXL
+vstc://6531
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",OX-AX
+vstc://6533
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",XY Mix
+vstc://6534
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Shalun
+vstc://6535
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",XY Plus
+vstc://6536
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Erox HD
+vstc://6537
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",KinoXXX
+vstc://6538
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",O-la-la
+vstc://6539
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Babes TV
+vstc://6540
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV 2
+vstc://6541
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV 3
+vstc://6542
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV 4
+vstc://6543
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Red Lips
+vstc://6544
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Gay-porno
+vstc://6572
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Dorcel TV
+vstc://6548
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Playboy TV
+vstc://6549
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Private TV
+vstc://6550
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Hustler HD
+vstc://6551
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV BBW
+vstc://6552
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV Anal
+vstc://6553
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Blue Hustler
+vstc://6555
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV Teens
+vstc://6556
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Russkaia Noch
+vstc://6557
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV Parody
+vstc://6558
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV Lesbian
+vstc://6559
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Penthouse Gold
+vstc://6560
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Barely Legal TV
+vstc://6561
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",French Lover TV
+vstc://6562
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",FAP TV Compilation
+vstc://6563
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Brazzers TV Europe
+vstc://6564
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Penthouse Quickies
+vstc://6565
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",HOT
+vstc://6580
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",HAPPY
+vstc://6578
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",Hiplay
+vstc://6581
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",松視1台
+vstc://6566
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",松視2台
+vstc://6567
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",松視3台
+vstc://6568
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",松視4台
+vstc://6441
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",彩虹E台
+vstc://6575
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",彩虹電影
+vstc://6573
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",樂活頻道
+vstc://6574
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",香蕉台HD
+vstc://6571
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",驚豔台HD
+vstc://6570
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",彩虹K頻道
+vstc://6579
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",潘朵啦玩美台
+vstc://6569
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",潘朵啦粉紅台
+vstc://6576
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="🏵️測試頻道🏵️",極限电影台
+vstc://6577
